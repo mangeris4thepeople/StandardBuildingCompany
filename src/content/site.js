@@ -35,7 +35,12 @@ export const SOCIAL = [
   { name: 'LinkedIn', key: 'linkedin', url: 'https://www.linkedin.com/company/standardbuildingcompany/' },
   { name: 'Facebook', key: 'facebook', url: 'https://www.facebook.com/profile.php?id=61595003715696' },
   { name: 'X', key: 'x', url: 'https://x.com/StandardBldgCo' },
+  { name: 'Thumbtack', key: 'thumbtack', url: 'https://www.thumbtack.com/co/loveland/general-contractors/standard-building-company/service/597255911557922828' },
 ];
+
+// Thumbtack pro profile. Linked from the contact section on every page so homeowners
+// can request a quote there, and listed in sameAs so search engines tie the two together.
+export const THUMBTACK = SOCIAL.find((s) => s.key === 'thumbtack');
 
 export const GROUPS = {
   residential: {

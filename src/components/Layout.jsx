@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { SITE, GROUPS, PROCESS, SOCIAL } from '../content/site.js';
+import { SITE, GROUPS, PROCESS, SOCIAL, THUMBTACK } from '../content/site.js';
 import { SERVICES, CORE_SERVICES, AREAS, AREA_REGIONS } from '../content/pages.js';
 import { track } from '../track.js';
 
@@ -26,6 +26,9 @@ const SOCIAL_ICONS = {
   ),
   x: (
     <path transform="translate(2.4 2.4) scale(0.8)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+  ),
+  thumbtack: (
+    <path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z" />
   ),
   facebook: (
     <path d="M13.5 21v-7.6h2.56l.38-2.97H13.5V8.53c0-.86.24-1.45 1.47-1.45h1.57V4.43c-.27-.04-1.2-.12-2.29-.12-2.27 0-3.82 1.38-3.82 3.93v2.19H7.87v2.97h2.56V21z" />
@@ -407,6 +410,21 @@ export function Contact({
             <a href={`mailto:${SITE.email}`} className="contact__email">{SITE.email}</a>
             <p className="contact__location">{SITE.addressDisplay}</p>
             <p className="contact__location">Serving Northern Colorado and the mountain towns</p>
+            <a
+              href={THUMBTACK.url}
+              className="contact__thumbtack"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => track('thumbtack_click', { link_url: THUMBTACK.url, placement: 'contact' })}
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+                {SOCIAL_ICONS.thumbtack}
+              </svg>
+              <span>
+                <strong>Prefer Thumbtack?</strong>
+                <em>Request a quote from Standard Building Company there</em>
+              </span>
+            </a>
           </div>
           <div className="contact__form-wrap">
             {status === 'sent' ? (
