@@ -9,7 +9,7 @@ export const POSTS = [
     slug: 'kitchen-remodel-cost-northern-colorado',
     title: 'Kitchen Remodel Cost in Northern Colorado: 2026 Ranges',
     description:
-      'What a kitchen remodel costs in Loveland, Fort Collins, and Northern Colorado in 2026: ranges by scope, what moves the number, and how to budget before design.',
+      'What a kitchen remodel costs in Loveland, Fort Collins, and Northern Colorado in 2026: ranges by scope, what moves the number, and how to budget.',
     h1: 'What a Kitchen Remodel Costs in Northern Colorado in 2026',
     lede: 'Realistic ranges for Loveland, Fort Collins, and the rest of Northern Colorado, what moves the number, and how to set a budget before anyone draws a plan.',
     published: '2026-10-22',
@@ -47,7 +47,7 @@ export const POSTS = [
     slug: 'basement-finish-permits-loveland-fort-collins',
     title: 'Basement Finish Permits in Loveland and Fort Collins',
     description:
-      'Do you need a permit to finish a basement in Loveland or Fort Collins? Yes. What it covers, egress and ceiling rules, inspections, timelines, and skipping it.',
+      'Do you need a permit to finish a basement in Loveland or Fort Collins? Yes. What it covers, egress and ceiling rules, inspections, and timelines.',
     h1: 'Basement Finishing Permits in Loveland and Fort Collins: What You Need to Know',
     lede: 'Yes, you need one. Here is what the permit covers, the rules that trip people up, how long review takes, and why finishing a basement without one costs more in the end.',
     published: '2026-10-22',
@@ -88,7 +88,7 @@ export const POSTS = [
     slug: 'adu-rules-larimer-county-cities',
     title: 'ADU Rules in Loveland, Fort Collins, and Larimer County',
     description:
-      'ADU rules in Loveland, Fort Collins, Berthoud, Windsor, and Larimer County after Colorado\'s 2024 ADU law: what is allowed, what to check, and what an ADU costs.',
+      'ADU rules in Loveland, Fort Collins, Berthoud, Windsor, and Larimer County after Colorado\'s 2024 ADU law: what is allowed, what to check, and costs.',
     h1: 'ADU Rules in Larimer County Cities: What Changed and What to Check',
     lede: 'Colorado now requires most Front Range cities to allow accessory dwelling units. Each city still sets the details. Here is what to check before you design one in Loveland, Fort Collins, Berthoud, Windsor, or the county.',
     published: '2026-10-22',
@@ -130,7 +130,7 @@ export const POSTS = [
     slug: 'remodeling-mountain-towns-colorado',
     title: 'Remodeling in Colorado Mountain Towns: What Is Different',
     description:
-      'Remodeling in Vail, Avon, Aspen, Steamboat, Winter Park, Copper Mountain, or Estes Park: design review, snow loads, HOAs, logistics, and how we run the job.',
+      'Remodeling in Vail, Avon, Aspen, Steamboat, Winter Park, Copper Mountain, or Estes Park: design review, snow loads, HOAs, logistics, and how we work.',
     h1: 'Remodeling in Colorado Mountain Towns: What Is Different and How We Handle It',
     lede: 'A kitchen in Vail is not a kitchen in Loveland with a longer drive. Design review, snow loads, HOA rules, short seasons, and logistics change the project. Here is how we plan for them.',
     published: '2026-10-22',

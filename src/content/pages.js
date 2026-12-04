@@ -73,7 +73,7 @@ const home = {
   // title targets design-build across the region instead of competing with it.
   title: 'Design-Build Remodeling Contractor | Loveland & Northern CO',
   description:
-    'Residential design-build contractor based in Loveland, CO. Kitchen and bath remodels, basements, additions, custom homes, and ADUs across Northern Colorado.',
+    'Residential design-build contractor in Loveland, CO. Kitchen and bath remodels, basements, additions, custom homes, and ADUs across Northern Colorado.',
   priority: '1.0',
 };
 
@@ -84,7 +84,7 @@ const hubs = [
     path: GROUPS.residential.path,
     title: 'Home Remodeling & Design-Build Services | Northern Colorado',
     description:
-      'Design-build services in Loveland and Northern Colorado: whole-home, kitchen, and bath remodels, basement finishes, additions, custom homes, ADUs, decks, and design.',
+      'Design-build services in Loveland and Northern Colorado: whole-home, kitchen, and bath remodels, basements, additions, custom homes, ADUs, and decks.',
     h1: 'Design-Build and Remodeling Services in Northern Colorado',
     lede: 'Whole-home remodels, kitchens, baths, basements, additions, custom homes, and ADUs, designed and built by one accountable contractor.',
     intro: [
@@ -112,7 +112,7 @@ const localBasements = AREAS.map((a) => ({
   slug: a.slug,
   path: `/basement-finishing/${a.slug}/`,
   title: `Basement Finishing ${a.name}, CO | Standard Building`.slice(0, 60),
-  description: `Basement finishing in ${a.name}, CO. Bedrooms, bathrooms, egress windows, permits, inspections, and written estimates from Standard Building Company.`,
+  description: `Basement finishing in ${a.name}, CO. Bedrooms, bathrooms, egress windows, permits, inspections, and written estimates from Standard Building.`,
   h1: `Basement Finishing in ${a.name}, CO`,
   lede: `Planning a finished basement in ${a.name}? We handle design, permits, subcontractors, inspections, and the final walkthrough.`,
   priority: '0.6',
@@ -137,7 +137,7 @@ const areasHub = {
   path: '/service-areas/',
   title: 'Service Areas: Northern Colorado & Mountain Towns | SBC',
   description:
-    'Design-build contractor serving Loveland, Fort Collins, Greeley, Longmont, Windsor, Estes Park, Vail, Avon, Aspen, Winter Park, Copper Mountain, and Steamboat.',
+    'Design-build contractor serving Loveland, Fort Collins, Greeley, Longmont, Windsor, Estes Park, Vail, Avon, Aspen, Winter Park, and Steamboat.',
   h1: 'Northern Colorado and Mountain Town Service Areas',
   lede: 'Based in Loveland and working across the northern Front Range and into the mountain towns of Eagle, Pitkin, Grand, Summit, and Routt counties.',
   priority: '0.8',
@@ -159,7 +159,7 @@ const insightsHub = {
   path: '/insights/',
   title: 'Remodeling Insights for Northern Colorado | SBC Loveland',
   description:
-    'Cost guides, permit explainers, and planning advice for remodeling, additions, ADUs, and custom homes in Loveland, Fort Collins, and the Colorado mountain towns.',
+    'Cost guides, permit explainers, and planning advice for remodels, additions, ADUs, and custom homes in Loveland, Fort Collins, and Colorado mountain towns.',
   h1: 'Remodeling Insights for Northern Colorado Homeowners',
   lede: 'Cost ranges, permit rules, and planning advice written by the people who draw and build the projects.',
   priority: '0.7',

@@ -8,7 +8,7 @@ export const LOCAL_SERVICES = [
     area: 'loveland-co',
     title: 'Kitchen Remodeling in Loveland, CO | Standard Building',
     description:
-      'Kitchen remodeling in Loveland, CO: opened-up layouts, cabinets, countertops, islands, and lighting. Designed, permitted, and built by a Loveland contractor.',
+      'Kitchen remodeling in Loveland, CO: opened-up layouts, cabinets, countertops, islands, and lighting. Designed, permitted, and built by a Loveland firm.',
     h1: 'Kitchen Remodeling in Loveland, CO',
     lede: 'From opening up a mid-century galley kitchen near Lake Loveland to upgrading a builder-grade kitchen on the east side, designed, permitted, and built by a contractor based on East 3rd Street.',
     sections: [
@@ -153,7 +153,7 @@ export const LOCAL_SERVICES = [
     area: 'loveland-co',
     title: 'Concrete Contractor in Loveland, CO | Standard Building Co.',
     description:
-      'Concrete contractor in Loveland, CO: driveways, patios, sidewalks, shop slabs, and replacement of heaved or cracked concrete, built for clay soil and freeze-thaw.',
+      'Concrete contractor in Loveland, CO: driveways, patios, sidewalks, shop slabs, and cracked or heaved concrete replaced for clay soil and freeze-thaw.',
     h1: 'Concrete Contractor in Loveland, CO',
     lede: 'Driveways, patios, sidewalks, garage and shop slabs, and replacement of heaved concrete in Loveland, placed on a prepared base and built for clay soil and freeze-thaw.',
     sections: [

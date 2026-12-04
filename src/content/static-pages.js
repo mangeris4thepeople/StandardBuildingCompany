@@ -8,7 +8,7 @@ export const DESIGN_BUILD_PAGE = {
   path: '/design-build/',
   title: 'Design-Build Contractor in Northern Colorado | SBC Loveland',
   description:
-    'Residential design-build in Loveland, Fort Collins, and Northern Colorado. One firm designs, prices, permits, and builds your remodel, addition, ADU, or custom home.',
+    'Residential design-build in Loveland, Fort Collins, and Northern Colorado. One firm designs, prices, permits, and builds your remodel, addition, or ADU.',
   h1: 'Design-Build Remodeling and Custom Homes in Northern Colorado',
   lede: 'One firm, one contract, one accountable person from the first sketch to the final walkthrough. That is design-build, and it is how Standard Building Company works.',
   eyebrow: 'How we work',
@@ -183,7 +183,7 @@ export const ABOUT_PAGE = {
   path: '/about/',
   title: 'About Standard Building Company | Loveland, CO Design-Build',
   description:
-    'Standard Building Company is a residential design-build contractor founded in 2020 in Loveland, CO, led from the field, serving Northern Colorado and the mountains.',
+    'Standard Building Company is a residential design-build contractor founded in 2020 in Loveland, CO, serving Northern Colorado and the mountain towns.',
   h1: 'About Standard Building Company',
   lede: 'A Loveland design-build contractor, founded in 2020, led from the field, building for homeowners across Northern Colorado and the mountain towns.',
   eyebrow: 'About',
@@ -262,7 +262,7 @@ export const FAQ_PAGE = {
   path: '/faq/',
   title: 'Home Remodeling and Building FAQ | Standard Building Co.',
   description:
-    'Answers on kitchen, bath, and basement remodels, additions, custom homes, permits, pricing, and building in each Northern Colorado and mountain town we serve.',
+    'Answers on kitchen, bath, and basement remodels, additions, custom homes, permits, pricing, and building in the Northern Colorado towns we serve.',
   h1: 'Frequently asked questions',
   lede: 'Every answer from our service and area pages in one place, with a link to the page each one came from.',
   eyebrow: 'FAQ',

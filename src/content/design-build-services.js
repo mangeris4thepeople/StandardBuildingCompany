@@ -8,7 +8,7 @@ export const DESIGN_BUILD = [
     card: 'Gut renovations, floor plan changes, and full updates of older homes, designed and built by one firm.',
     title: 'Home Remodeling in Loveland, CO | Standard Building',
     description:
-      'Whole-home remodeling in Loveland, Fort Collins, and Northern Colorado. Floor plan changes, systems upgrades, and full renovations by one design-build firm.',
+      'Whole-house remodeling in Loveland, Fort Collins, and Northern Colorado. Layout changes, systems upgrades, and full renovations by one design-build firm.',
     h1: 'Whole-Home Remodeling in Northern Colorado',
     lede: 'When the kitchen, the baths, the floor plan, and the systems all need to change at once, one design-build contractor plans the whole house and builds it in the right order.',
     intro: [
@@ -95,7 +95,7 @@ export const DESIGN_BUILD = [
     card: 'New homes on your lot in Northern Colorado and the mountain towns, from site plan to keys.',
     title: 'Custom Home Builder in Loveland, CO | Standard Building',
     description:
-      'Custom home builder in Loveland, Fort Collins, Berthoud, and the Colorado mountain towns. New homes on your lot: design, permits, and construction by one firm.',
+      'Custom home builder in Loveland, Fort Collins, Berthoud, and Colorado mountain towns. New homes on your lot: design, permits, and construction.',
     h1: 'Custom Home Builder in Loveland and Northern Colorado',
     lede: 'A new home on your lot, designed and built by one firm: site evaluation, architectural design, engineering, permitting, and construction under one contract.',
     intro: [
@@ -180,7 +180,7 @@ export const DESIGN_BUILD = [
     card: 'Concept drawings, permit sets, engineering, and the submittal itself, done by the firm that will build it.',
     title: 'Architectural Design & Permitting in Northern Colorado',
     description:
-      'Residential architectural design and permit drawings in Loveland, Fort Collins, and Northern Colorado. Concept plans, permit sets, engineering, and submittals.',
+      'Residential architectural design and permit drawings in Loveland, Fort Collins, and Northern Colorado: concept plans, permit sets, and engineering.',
     h1: 'Architectural Design and Permitting in Northern Colorado',
     lede: 'Drawings that a building department will approve and a crew can build from, produced by the same firm that will price and build the project.',
     intro: [

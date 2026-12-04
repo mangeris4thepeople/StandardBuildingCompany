@@ -7,7 +7,7 @@ export const RESIDENTIAL = [
     card: 'Cabinets, countertops, tile, lighting, and layout changes, managed by one contractor.',
     title: 'Kitchen Remodeling in Northern Colorado | Standard Building',
     description:
-      'Kitchen remodeling in Loveland, Fort Collins, and Northern Colorado. Cabinets, countertops, backsplashes, flooring, lighting, and layout changes by one contractor.',
+      'Kitchen remodeling in Loveland, Fort Collins, and Northern Colorado. Cabinets, countertops, backsplashes, flooring, lighting, and layout changes.',
     h1: 'Kitchen Remodeling in Loveland and Northern Colorado',
     lede: 'From a cabinet and countertop refresh to taking out a wall and moving the sink, handled by one contractor from demolition to the last piece of trim.',
     intro: [
@@ -62,7 +62,7 @@ export const RESIDENTIAL = [
     card: 'Custom tile showers, tub conversions, vanities, and aging-in-place upgrades.',
     title: 'Bathroom Remodeling in Northern Colorado | Standard Building',
     description:
-      'Bathroom remodeling in Loveland, Fort Collins, and Northern Colorado. Custom tile showers, tub-to-shower conversions, vanities, flooring, and accessible upgrades.',
+      'Bathroom remodeling in Loveland, Fort Collins, and Northern Colorado. Walk-in and curbless showers, tub-to-shower conversions, vanities, and flooring.',
     h1: 'Bathroom Remodeling in Loveland and Northern Colorado',
     lede: 'Walk-in and curbless tile showers, tub-to-shower conversions, new vanities and flooring, and accessible bathrooms built to stay dry behind the tile.',
     intro: [
@@ -124,7 +124,7 @@ export const RESIDENTIAL = [
     card: 'Bedrooms, bathrooms, wet bars, and theaters, with egress and permits handled.',
     title: 'Basement Finishing in Loveland, CO | Standard Building Company',
     description:
-      'Basement finishing in Loveland, Fort Collins, Windsor, and Northern Colorado. Bedrooms, bathrooms, wet bars, home theaters, egress windows, permits, and inspections.',
+      'Basement finishing in Loveland, Fort Collins, Windsor, and Northern Colorado. Bedrooms, bathrooms, wet bars, egress windows, permits, and inspections.',
     h1: 'Basement Finishing in Northern Colorado',
     lede: 'Turn an unfinished basement into bedrooms, a bathroom, a family room, or a bar, with the framing, egress, and permits done right for Front Range soils.',
     intro: [
@@ -180,7 +180,7 @@ export const RESIDENTIAL = [
     card: 'Room additions, second stories, bump-outs, and primary suites, designed and built by one firm.',
     title: 'Home Additions in Northern Colorado | Standard Building Co.',
     description:
-      'Home additions in Loveland, Fort Collins, Berthoud, and Northern Colorado. Room additions, second stories, primary suites, and bump-outs, designed and permitted.',
+      'Home additions in Loveland, Fort Collins, and Berthoud. Room additions, second stories, primary suites, and bump-outs, designed and permitted.',
     h1: 'Home Additions in Northern Colorado',
     lede: 'Room additions, second stories, and primary suites for owners who like where they live and need the house to catch up.',
     intro: [
@@ -256,7 +256,7 @@ export const RESIDENTIAL = [
     card: 'Hardwood, luxury vinyl plank, tile, laminate, carpet, and garage floor coatings.',
     title: 'Flooring Installation in Loveland, CO | Standard Building Company',
     description:
-      'Flooring installation in Loveland and Northern Colorado. Hardwood, luxury vinyl plank, tile, laminate, carpet, hardwood refinishing, and epoxy garage floors.',
+      'Flooring installation in Loveland and Northern Colorado: hardwood, luxury vinyl plank, tile, laminate, carpet, refinishing, and epoxy garage floors.',
     h1: 'Flooring Installation in Northern Colorado',
     lede: 'Hardwood, luxury vinyl plank, tile, laminate, and carpet, installed over a subfloor that has been properly prepared.',
     intro: [
@@ -306,7 +306,7 @@ export const RESIDENTIAL = [
     card: 'Interior and exterior painting, drywall, finish carpentry, doors, and custom built-ins.',
     title: 'Painting & Drywall in Loveland, CO | Standard Building Company',
     description:
-      'Interior and exterior painting, drywall installation and repair, trim carpentry, doors, and custom built-ins in Loveland, Fort Collins, and Northern Colorado.',
+      'Interior and exterior painting, drywall installation and repair, trim carpentry, doors, and built-ins in Loveland, Fort Collins, and Northern Colorado.',
     h1: 'Painting, Drywall, and Trim Carpentry',
     lede: 'The finish work everyone sees: smooth walls, clean paint lines, tight trim, and built-ins that look like they came with the house.',
     intro: [
@@ -361,7 +361,7 @@ export const RESIDENTIAL = [
     card: 'Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fences.',
     title: 'Deck Builder in Loveland, CO | Standard Building Company',
     description:
-      'Deck builder in Loveland, Fort Collins, and Northern Colorado. Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fence installation.',
+      'Deck builder in Loveland, Fort Collins, and Northern Colorado. Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fences.',
     h1: 'Decks, Fences, and Outdoor Living in Northern Colorado',
     lede: 'Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fences built for Colorado sun, snow, and wind.',
     intro: [
@@ -416,7 +416,7 @@ export const RESIDENTIAL = [
     card: 'Driveways, patios, sidewalks, garage slabs, and retaining walls.',
     title: 'Concrete Contractor in Northern Colorado | Standard Building',
     description:
-      'Concrete contractor in Loveland and Northern Colorado. Driveways, patios, sidewalks, garage and shop slabs, foundations, and retaining walls built for freeze-thaw.',
+      'Concrete contractor in Loveland and Northern Colorado: driveways, patios, sidewalks, slabs, foundations, and retaining walls built for freeze-thaw.',
     h1: 'Concrete Driveways, Patios, and Flatwork',
     lede: 'Driveways, patios, sidewalks, slabs, and retaining walls placed on a properly prepared base and finished to handle Colorado freeze-thaw.',
     intro: [
@@ -524,7 +524,7 @@ export const RESIDENTIAL = [
     card: 'Accessory dwelling units, garage apartments, detached garages, shops, and pole barns, designed and permitted.',
     title: 'ADU Builder in Northern Colorado | Standard Building Company',
     description:
-      'ADU and garage builder in Loveland, Fort Collins, and Northern Colorado. Accessory dwelling units, garage apartments, detached garages, shops, and pole barns.',
+      'ADU and garage builder in Loveland, Fort Collins, and Northern Colorado. Accessory dwelling units, garage apartments, detached garages, and shops.',
     h1: 'ADUs, Garages, and Outbuildings in Northern Colorado',
     lede: 'Accessory dwelling units, garage apartments, detached garages, shops, and pole barns, from zoning check and design through permit and finished building.',
     intro: [
@@ -580,7 +580,7 @@ export const RESIDENTIAL = [
     card: 'Small repairs, new-home punch lists, builder warranty work, and upgrades.',
     title: 'Handyman Services in Loveland, CO | Standard Building Company',
     description:
-      'Handyman services, new-home punch list completion, builder warranty repairs, and new construction upgrades in Loveland, Fort Collins, and Northern Colorado.',
+      'Handyman services, new-home punch lists, builder warranty repairs, and new construction upgrades in Loveland, Fort Collins, and Northern Colorado.',
     h1: 'Handyman, Punch List, and Warranty Repairs',
     lede: 'Small repairs, new-home punch lists, and the list of things that never got finished, handled by a general contractor instead of a rotating cast of trades.',
     intro: [
