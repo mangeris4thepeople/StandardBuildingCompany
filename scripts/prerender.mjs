@@ -40,7 +40,9 @@ function fill(path) {
   const html = rendered.html;
   const head = `${rendered.head}\n    ${preloads}`;
   if (!html || html.length < 500) throw new Error(`Prerender produced almost no HTML for ${path}`);
-  return template.replace('<!--app-head-->', head).replace('<!--app-html-->', html);
+  // Function replacers on purpose: with a string replacement, String.replace reads "$$" as an escape
+  // for one "$", which silently turned the schema priceRange "$$" into "$" in the published HTML.
+  return template.replace('<!--app-head-->', () => head).replace('<!--app-html-->', () => html);
 }
 
 for (const page of PAGES) {

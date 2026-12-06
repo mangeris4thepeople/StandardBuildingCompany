@@ -1,10 +1,11 @@
 import React from 'react';
 import { SITE, GROUPS, OTHER_AREAS, COMMERCIAL_REFERRAL } from '../content/site.js';
-import { SERVICES, CORE_SERVICES, AREAS, AREA_REGIONS, findService } from '../content/pages.js';
+import { SERVICES, CORE_SERVICES, AREAS, AREA_REGIONS, BASEMENT_AREAS, findService } from '../content/pages.js';
 import { POSTS } from '../content/posts.js';
 import { STATIC_PAGES } from '../content/static-pages.js';
 import { trailFor } from '../content/head.js';
 import { LOCAL_SERVICES } from '../content/local-services.js';
+import { BASEMENT_LOCAL } from '../content/basement-local.js';
 import { PageHero, ServiceCards, ProcessSteps, SideCta, SideLinks, Contact, Tabs, Faq } from './Layout.jsx';
 
 // Lowercase a service name for use mid-sentence, keeping acronyms like ADUs.
@@ -357,7 +358,17 @@ export function ServicePage({ page }) {
                 </ul>
               </>
             )}
-            {page.slug === 'basement-finishing' && <ul className="link-list">{AREAS.map(a => <li key={a.slug}><a href={`/basement-finishing/${a.slug}/`}>Basement Finishing in {a.name}, CO</a></li>)}</ul>}
+            {POSTS.some((p) => p.related.includes(page.slug)) && (
+              <>
+                <h2>Guides for this kind of project</h2>
+                <ul className="link-list">
+                  {POSTS.filter((p) => p.related.includes(page.slug)).map((p) => (
+                    <li key={p.slug}><a href={`/insights/${p.slug}/`}>{p.title}</a><span>{p.description}</span></li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {page.slug === 'basement-finishing' && <ul className="link-list">{AREAS.filter((a) => BASEMENT_AREAS.has(a.slug)).map(a => <li key={a.slug}><a href={`/basement-finishing/${a.slug}/`}>Basement Finishing in {a.name}, CO</a></li>)}</ul>}
             <p>
               Standard Building Company is based in Loveland and provides {lc(s.short)} across Northern Colorado, including {linkList(AREA_REGIONS[0].areas)}.
             </p>
@@ -509,7 +520,11 @@ export function AreaPage({ page }) {
 
             <PriceSchedule location={a.name} slug={a.slug} />
             <h2>Basement finishing in {a.name}</h2>
-            <p>Planning a bedroom, family room, home office, or bathroom downstairs? Read our <a href={`/basement-finishing/${a.slug}/`}>{a.name} basement finishing guide</a> for permitting considerations, planning steps, and pricing factors.</p>
+            {BASEMENT_AREAS.has(a.slug) ? (
+              <p>Planning a bedroom, family room, home office, or bathroom downstairs? Read our <a href={`/basement-finishing/${a.slug}/`}>{a.name} basement finishing guide</a> for permitting considerations, planning steps, and pricing factors.</p>
+            ) : (
+              <p>Planning a bedroom, family room, home office, or bathroom on the lower level? See our <a href="/services/basement-finishing/">basement finishing service page</a> for scope, egress, and permitting, and <a href="/contact/">ask us for a locally scoped estimate</a>.</p>
+            )}
             {LOCAL_SERVICES.some((l) => l.area === a.slug) && (
               <>
                 <h2>{a.name} project guides</h2>
@@ -664,30 +679,31 @@ export function PricingPage({ page }) {
 
 export function LocalBasementPage({ page }) {
   const area = AREAS.find((a) => a.slug === page.slug);
-  if (!area) return <NotFoundPage />;
+  const local = BASEMENT_LOCAL.find((b) => b.area === page.slug);
+  if (!area || !local) return <NotFoundPage />;
+  const otherTowns = AREAS.filter((a) => BASEMENT_AREAS.has(a.slug) && a.slug !== area.slug);
   return (
     <>
       <PageHero eyebrow={area.county} title={page.h1} lede={page.lede} trail={trailFor(page)} />
       <section className="page-body">
         <div className="container page-body__inner">
           <article className="prose">
-            <h2>Plan a basement finish in {area.name}</h2>
-            <p>Standard Building Company is based in Loveland and coordinates basement finishing work for homeowners in {area.name}. Whether you need a family room, bedroom, bathroom, office, or multi-use space, the first step is reviewing the existing structure and your goals.</p>
-            <p>We evaluate ceiling heights, moisture conditions, insulation, electrical capacity, HVAC distribution, stairways, and emergency escape openings before finalizing the scope. Qualified subcontractors perform the field work under our project management.</p>
-            <h2>Permits and local requirements</h2>
-            <p>{area.permits}</p>
-            <p>Bedroom egress, smoke and carbon-monoxide alarms, ventilation, electrical and plumbing work must be evaluated for the specific property and applicable codes. We confirm requirements with the authority having jurisdiction before construction.</p>
+            {local.sections.map((sec) => (
+              <React.Fragment key={sec.heading}>
+                <h2>{sec.heading}</h2>
+                {sec.body.map((para, i) => <p key={i}>{para}</p>)}
+              </React.Fragment>
+            ))}
             <PriceSchedule location={area.name} slug={area.slug} />
-            <h2>What affects basement finishing cost in {area.name}?</h2>
-            <p>Size, bathroom rough-ins, egress modifications, moisture remediation, soundproofing, cabinetry, and finish selections all affect cost. See our <a href="/pricing/">pricing and estimating guide</a> for how we develop a written scope and estimate.</p>
-            <h2>Related {area.name} resources</h2>
-            <p>Read our <a href={area.path}>{area.linkLabel || `${area.name} remodeling and permitting guide`}</a>, our <a href="/services/basement-finishing/">full basement finishing service page</a>, and our <a href="/insights/basement-finish-permits-loveland-fort-collins/">guide to basement finish permits in Loveland and Fort Collins</a>.</p>
-            <h2>Questions before starting</h2>
-            <Faq items={[
-              {q:`Do I need a permit to finish a basement in ${area.name}?`,a:'Finishing habitable space typically involves permits and inspections. The applicable jurisdiction depends on the property address and scope; we verify it before work begins.'},
-              {q:'Can I add a bedroom or bathroom?',a:'Often, subject to egress, plumbing, ceiling height, ventilation, and applicable building code requirements. We evaluate the existing conditions before pricing.'},
-              {q:'Can you give me a fixed price from square footage alone?',a:'Not reliably. We need the scope, site conditions, and material selections to prepare a meaningful estimate.'},
-            ]} />
+            <h2>Questions from {area.name} homeowners</h2>
+            <Faq items={local.faqs} />
+            <h2>Keep reading</h2>
+            <p>See our <a href="/services/basement-finishing/">full basement finishing service page</a>, our <a href={area.path}>{area.linkLabel || `${area.name} remodeling and permitting guide`}</a>, our <a href="/insights/basement-finish-permits-loveland-fort-collins/">guide to basement finish permits</a>, and what to know about <a href="/insights/radon-basement-finishing-northern-colorado/">radon before finishing a basement</a>.</p>
+            <ul className="link-list">
+              {otherTowns.map((a) => (
+                <li key={a.slug}><a href={`/basement-finishing/${a.slug}/`}>Basement Finishing in {a.name}, CO</a></li>
+              ))}
+            </ul>
           </article>
           <aside className="side"><SideCta /><SideLinks title="Other service areas" links={areaLinks} /></aside>
         </div>

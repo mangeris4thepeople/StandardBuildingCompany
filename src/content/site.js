@@ -20,7 +20,8 @@ export const SITE = {
   geo: { latitude: 40.3978, longitude: -105.075 },
   // Office hours for schema and Google Business Profile.
   hours: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '17:00' },
-  logo: '/og-image.png',
+  // Square brand mark (stacked STANDARD / BUILDING wordmark) for the schema logo. The wide og-image is for link previews.
+  logo: '/icon-512.png',
   formEndpoint: '/api/contact/',
   formFallback: 'https://formspree.io/f/mnjkjabl',
   ogImage: '/og-image.png',

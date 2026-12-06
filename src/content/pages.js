@@ -7,6 +7,7 @@ import { CITIES } from './cities.js';
 import { STATIC_PAGES } from './static-pages.js';
 import { POSTS } from './posts.js';
 import { LOCAL_SERVICES } from './local-services.js';
+import { BASEMENT_LOCAL } from './basement-local.js';
 
 // Core design-build services lead the list; trade and small-job services follow.
 const SERVICE_ORDER = [
@@ -105,18 +106,24 @@ const pricing = {
   priority: '0.7',
 };
 
-// Each location receives its own basement finishing landing page, with a local
-// permit discussion and links to the city page and full service description.
-const localBasements = AREAS.map((a) => ({
-  type: 'local-basement',
-  slug: a.slug,
-  path: `/basement-finishing/${a.slug}/`,
-  title: `Basement Finishing ${a.name}, CO | Standard Building`.slice(0, 60),
-  description: `Basement finishing in ${a.name}, CO. Bedrooms, bathrooms, egress windows, permits, inspections, and written estimates from Standard Building.`,
-  h1: `Basement Finishing in ${a.name}, CO`,
-  lede: `Planning a finished basement in ${a.name}? We handle design, permits, subcontractors, inspections, and the final walkthrough.`,
-  priority: '0.6',
-}));
+// Basement finishing pages for the Front Range towns, each with copy written for that town in
+// basement-local.js. Towns without an entry there get no page, so no two of these share their content.
+const localBasements = BASEMENT_LOCAL.map((b) => {
+  const a = AREAS.find((x) => x.slug === b.area);
+  return {
+    type: 'local-basement',
+    slug: a.slug,
+    path: `/basement-finishing/${a.slug}/`,
+    title: `Basement Finishing ${a.name}, CO | Standard Building`.slice(0, 60),
+    description: b.description,
+    h1: `Basement Finishing in ${a.name}, CO`,
+    lede: b.lede,
+    priority: '0.7',
+  };
+});
+
+// Slugs of the towns that have a basement finishing page, for internal links.
+export const BASEMENT_AREAS = new Set(BASEMENT_LOCAL.map((b) => b.area));
 
 // Town-specific service pages: /<service>/<area>/. Content lives in local-services.js.
 export const LOCAL_SERVICE_PAGES = LOCAL_SERVICES.map((l) => ({

@@ -13,6 +13,96 @@
       "permanent": true
     },
     {
+      "source": "/services/roofing",
+      "destination": "https://standardroofingcompany.net/services/roof-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/services/roofing/",
+      "destination": "https://standardroofingcompany.net/services/roof-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/residential/roofing",
+      "destination": "https://standardroofingcompany.net/services/roof-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/residential/roofing/",
+      "destination": "https://standardroofingcompany.net/services/roof-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/vail-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/vail-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/avon-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/avon-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/aspen-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/aspen-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/winter-park-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/winter-park-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/copper-mountain-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/copper-mountain-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/steamboat-springs-co",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/steamboat-springs-co/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
+      "source": "/basement-finishing/",
+      "destination": "/services/basement-finishing/",
+      "permanent": true
+    },
+    {
       "source": "/services/roofing-coordination",
       "destination": "https://standardroofingcompany.net/services/roof-replacement",
       "permanent": true
@@ -85,6 +175,16 @@
     {
       "source": "/areas/",
       "destination": "/service-areas/",
+      "permanent": true
+    },
+    {
+      "source": "/areas/:slug",
+      "destination": "/service-areas/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/areas/:slug/",
+      "destination": "/service-areas/:slug/",
       "permanent": true
     },
     {

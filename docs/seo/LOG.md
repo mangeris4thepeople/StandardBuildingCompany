@@ -1,0 +1,30 @@
+# SEO log: Standard Building Company
+
+Newest entry first. One entry per working session.
+
+## 2026-12-06 (daytime session with Doug, reviewed by Fable)
+
+Numbers (Google Search Console, last 28 days, Nov 7 to Dec 4): 9 clicks, 10.4K impressions, CTR 0.1%, average position 26.9. Indexed 70, not indexed 22 (19 page with redirect, 3 not found). External links: 48, all from the three sister sites. No manual actions.
+
+Changes
+
+1. Basement city pages. The 16 /basement-finishing/<town>/ pages shared 93 to 95 percent of their text (one template, town name swapped). The 10 Front Range pages now carry copy written for that town in src/content/basement-local.js, plus Service and FAQPage schema; word-level similarity between any two is now 0.66 or lower. The 6 mountain-town versions (Vail, Avon, Aspen, Winter Park, Copper Mountain, Steamboat Springs) were removed and 308 to /services/basement-finishing/. Evidence for keeping the Front Range pages: "basement finishing loveland" position 13.3, "timnath basement remodeling" 13.8, "berthoud basement finishing" 6.8, "johnstown basement finishing contractor" 7.2.
+2. Schema. scripts/prerender.mjs passed the head block to String.replace as a string, where "$$" is an escape for one "$", so the published priceRange was "$" while the source said "$$". Now uses function replacers. Schema logo now points at the square wordmark /icon-512.png (512 x 512) instead of the 1200 x 630 share image.
+3. Redirects. Added 308s for /services/roofing/ and /residential/roofing/ (were 404) to the Standard Roofing roof replacement page, /areas/<town>/ to /service-areas/<town>/, and /basement-finishing/ to the service page. The three 404s in Search Console (/about, /contact, /why-sbc, last crawled July and August 2026) already resolve; validation requested.
+4. New Insights articles: radon and basement finishing, curbless showers in existing homes, new-home punch list and builder warranty. Service pages now list the guides related to them.
+
+Sources for new factual statements
+
+- Radon share of Colorado homes, 4 pCi/L action level, second leading cause of lung cancer: https://cdphe.colorado.gov/hm/understanding-radon
+- Larimer County average 7.8 pCi/L, national average 1.3, highest tested 1,147, test in winter, test before and after renovations, test kit sources: https://www.larimer.gov/health/safety-sanitation-programs/radon
+- EPA fix at 4 pCi/L, consider fixing between 2 and 4, no known safe level: https://www.epa.gov/radon/what-epas-action-level-radon-and-what-does-it-mean
+- Colorado radon professional licensing, effective July 1, 2022: https://dora.colorado.gov/press-release/radon-professional-licensure-now-required-in-colorado and https://www.larimer.gov/building/regulation-radon-professionals-effective-july-1-2022
+- Builder warranty coverage periods, exclusions, and put-it-in-writing advice: https://consumer.ftc.gov/articles/warranties-new-homes
+- Shower liner test, 2 inches of water for 15 minutes (IRC P2503.6): https://www.jaspector.com/codes/irc-2021/ch25-plumbing-administration/shower-pan-liner-inspection-test/
+- Local facts on the basement pages (permit offices, counties, utilities, housing stock, HOA review, floodplain) restate what src/content/cities.js and the existing basement permit article already publish.
+
+Next 3 candidates
+
+1. Outside links. Every external link is from a sister site. Citations and profiles on Houzz, BBB, the Loveland Chamber, and trade directories are the highest-impact open item.
+2. Photos. No page has an image. Real project photos (Doug to supply) for service pages and a gallery.
+3. Home additions in Loveland: "home additions loveland" sits near position 30 on about 135 impressions a month and has no town page.

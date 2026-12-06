@@ -4,6 +4,7 @@ import { ALL_SERVICES, AREAS, findService, absoluteUrl } from './pages.js';
 import { POSTS, AUTHOR } from './posts.js';
 import { STATIC_PAGES } from './static-pages.js';
 import { LOCAL_SERVICES } from './local-services.js';
+import { BASEMENT_LOCAL } from './basement-local.js';
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -19,7 +20,7 @@ function business() {
     alternateName: 'SBC',
     description: SITE.description,
     url: `${SITE.url}/`,
-    logo: { '@type': 'ImageObject', url: SITE.url + SITE.logo, width: 1200, height: 630 },
+    logo: { '@type': 'ImageObject', url: SITE.url + SITE.logo, width: 512, height: 512 },
     image: SITE.url + SITE.ogImage,
     telephone: SITE.phoneE164,
     email: SITE.email,
@@ -148,6 +149,29 @@ function graphFor(page) {
         name: f.q,
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
+    });
+  }
+
+  if (page.type === 'local-basement') {
+    const b = BASEMENT_LOCAL.find((x) => x.area === page.slug);
+    const a = AREAS.find((c) => c.slug === page.slug);
+    graph.push({
+      '@type': 'Service',
+      '@id': `${absoluteUrl(page.path)}#service`,
+      name: page.h1,
+      serviceType: 'Basement Finishing',
+      description: page.description,
+      url: absoluteUrl(page.path),
+      provider: { '@id': BUSINESS_ID },
+      areaServed: {
+        '@type': 'City',
+        name: `${a.name}, CO`,
+        containedInPlace: { '@type': 'AdministrativeArea', name: `${a.county}, CO` },
+      },
+    });
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: b.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     });
   }
 
