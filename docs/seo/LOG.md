@@ -13,6 +13,9 @@ Changes
 3. Redirects. Added 308s for /services/roofing/ and /residential/roofing/ (were 404) to the Standard Roofing roof replacement page, /areas/<town>/ to /service-areas/<town>/, and /basement-finishing/ to the service page. The three 404s in Search Console (/about, /contact, /why-sbc, last crawled July and August 2026) already resolve; validation requested.
 4. New Insights articles: radon and basement finishing, curbless showers in existing homes, new-home punch list and builder warranty. Service pages now list the guides related to them.
 
+5. Search Console: validation started Dec 6 for the three Not found (404) URLs. "Page with redirect" (19) is expected behavior for the old /commercial/ and /residential/ URLs and needs no action.
+6. A separate weekly scheduled task (Tuesdays, 2:41 PM Mountain) now publishes one new researched article per company site. It reads this log for topic candidates, so keep "Next 3 candidates" current.
+
 Sources for new factual statements
 
 - Radon share of Colorado homes, 4 pCi/L action level, second leading cause of lung cancer: https://cdphe.colorado.gov/hm/understanding-radon
