@@ -178,7 +178,7 @@ export const RESIDENTIAL = [
     name: 'Home Additions',
     short: 'Home Additions',
     card: 'Room additions, second stories, bump-outs, and primary suites, designed and built by one firm.',
-    title: 'Home Additions in Northern Colorado | Standard Building Co.',
+    title: 'Home Additions in Loveland, CO | Standard Building Company',
     description:
       'Home additions in Loveland, Fort Collins, and Berthoud. Room additions, second stories, primary suites, and bump-outs, designed and permitted.',
     h1: 'Home Additions in Northern Colorado',

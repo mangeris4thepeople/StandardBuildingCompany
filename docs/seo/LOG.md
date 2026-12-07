@@ -2,6 +2,22 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-07 (nightly sprint, day 4 of 45)
+
+Numbers (Google Search Console, URL-prefix property, last 7 days, data to Dec 5): 1 click, 3.85K impressions, average position 28.3. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links. Tier B (GSC 7d average position): basement finishing loveland 11.3, whole house remodel loveland 37.0 (3 impressions; 28d page-level 7.0 on /services/whole-home-remodels/), curbless shower remodel loveland 6.5, timnath basement remodeling 7.4, home remodeling loveland co 10.0. Tier C general contractor loveland co 46.8.
+
+Change
+
+1. /services/home-additions/ title is now "Home Additions in Loveland, CO | Standard Building Company" (was "Home Additions in Northern Colorado | Standard Building Co."). Evidence: GSC 28d shows "home additions loveland" (28 impressions, position 17.4) and "home addition loveland" (16, 21.2) landing on /services/whole-home-remodels/, the only service page with Loveland in its title, instead of the home additions page. The page copy already says the firm designs and builds additions across Loveland, so no new factual claim.
+
+Not changed: /services/basement-finishing/ ranks for the Loveland basement searches (28d 358 impressions on basement finishing queries at 22.2) while /basement-finishing/loveland-co/ shows no basement impressions yet; its new copy went live Dec 6, so it is left to be recrawled before any title change.
+
+Next 3 candidates
+
+1. Basement Loveland: the service page title and /basement-finishing/loveland-co/ title are near duplicates; decide which page owns "basement finishing loveland" once the Dec 6 local copy has been recrawled (Berthoud and Timnath local pages rank 5.1 and 6.7).
+2. Outside links and citations (all 48 external links are from sister sites).
+3. Home additions: "home addition contractors near me" (14, 7.0) and similar sit on the whole-home page; recheck after the title change whether /services/home-additions/ picks them up.
+
 ## 2026-12-06 (daytime session with Doug, reviewed by Fable)
 
 Numbers (Google Search Console, last 28 days, Nov 7 to Dec 4): 9 clicks, 10.4K impressions, CTR 0.1%, average position 26.9. Indexed 70, not indexed 22 (19 page with redirect, 3 not found). External links: 48, all from the three sister sites. No manual actions.
