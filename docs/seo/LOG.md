@@ -8,7 +8,7 @@ Numbers (Google Search Console, URL-prefix property, last 7 days, data to Dec 5)
 
 Change
 
-1. /services/home-additions/ title is now "Home Additions in Loveland, CO | Standard Building Company" (was "Home Additions in Northern Colorado | Standard Building Co."). Evidence: GSC 28d shows "home additions loveland" (28 impressions, position 17.4) and "home addition loveland" (16, 21.2) landing on /services/whole-home-remodels/, the only service page with Loveland in its title, instead of the home additions page. The page copy already says the firm designs and builds additions across Loveland, so no new factual claim.
+1. /services/home-additions/ title is now "Home Additions in Loveland, CO | Standard Building Company" (was "Home Additions in Northern Colorado | Standard Building Co."). Evidence: GSC 28d shows "home additions loveland" (28 impressions, position 17.4) and "home addition loveland" (16, 21.2) landing on /services/whole-home-remodels/ (title "Home Remodeling in Loveland, CO") instead of the home additions page, whose title did not name Loveland. The page copy already says the firm designs and builds additions across Loveland, so no new factual claim.
 
 Not changed: /services/basement-finishing/ ranks for the Loveland basement searches (28d 358 impressions on basement finishing queries at 22.2) while /basement-finishing/loveland-co/ shows no basement impressions yet; its new copy went live Dec 6, so it is left to be recrawled before any title change.
 
