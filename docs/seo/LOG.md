@@ -2,6 +2,22 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-11 (nightly sprint, day 8 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read Dec 11): last 7 days 2 clicks, 3.97K impressions, CTR 0.1%, average position 24.7; last 28 days 9 clicks, 12.1K impressions, CTR 0.1%, average position 26.3. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 1.8. Tier B (GSC 7d average position): basement finishing loveland 10.5 (26 impressions), curbless shower remodel loveland 5.0, timnath basement remodeling 6.3, home remodeling loveland co 9.9, whole house remodel loveland no 7d impressions ("whole house remodel loveland co" 2 at 2.0). Tier C general contractor loveland co 42.8.
+
+Change
+
+1. /services/basement-finishing/ h1 is now "Basement Finishing in Loveland and Northern Colorado" (was "Basement Finishing in Northern Colorado"), so the h1 matches the page title "Basement Finishing in Loveland, CO". Evidence: this page, not /basement-finishing/loveland-co/, is the one Google ranks for the Loveland basement searches (GSC 28d, queries containing "basement finishing loveland": service page 217 impressions at 11.2, Loveland page 14 at 12.4). GSC 7d: "basement finishing loveland co" 81 impressions at 8.9, "loveland basement finishing companies" 30 at 11.3, "basement finishing loveland" 26 at 10.5. The page copy already names Loveland, so no new factual claim.
+
+Not changed: /services/home-additions/ (retitled Dec 7) now draws 37 impressions at 33.2 in 7 days for "addition" searches; left to settle. "building contractor <town>" searches land on the area pages (28d: Windsor 165 impressions at 12.8, Berthoud 72 at 9.6, Johnstown 171 at 24.4) with the same template, so wording is not what holds Johnstown back.
+
+Next 3 candidates
+
+1. Basement Loveland: if the service page does not reach page one by Dec 18, compare it with /basement-finishing/loveland-co/ again and decide whether the local page should carry the Loveland title.
+2. Johnstown: "building contractor johnstown" 34 impressions at 19.1 (7d) on /service-areas/johnstown-co/; look for true local facts the page does not yet cover.
+3. Outside links and citations (all external links are from sister sites).
+
 ## 2026-12-07 (nightly sprint, day 4 of 45)
 
 Numbers (Google Search Console, URL-prefix property, last 7 days, data to Dec 5): 1 click, 3.85K impressions, average position 28.3. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links. Tier B (GSC 7d average position): basement finishing loveland 11.3, whole house remodel loveland 37.0 (3 impressions; 28d page-level 7.0 on /services/whole-home-remodels/), curbless shower remodel loveland 6.5, timnath basement remodeling 7.4, home remodeling loveland co 10.0. Tier C general contractor loveland co 46.8.
