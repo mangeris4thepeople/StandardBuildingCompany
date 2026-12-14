@@ -185,10 +185,12 @@ export const BASEMENT_LOCAL = [
         body: [
           'The Town of Johnstown and the Town of Milliken each issue their own building permits, so the address decides which town reviews the work. Johnstown spans Weld and Larimer counties, and we handle the submittal and inspections for whichever jurisdiction applies.',
           'Many of the newer neighborhoods have homeowner associations with design review for exterior projects. A basement finish is interior, but an added egress window and window well are exterior, so we check the rules before one is cut.',
+          'Inside Johnstown, the Town\'s municipal code adopts the 2024 International Residential Code, with the 2024 International Energy Conservation Code in place of its energy chapter, and the 2023 National Electrical Code. The Town\'s amendments require carbon monoxide detection within 15 feet of each separate sleeping area and on each level, apply the emergency escape opening rules to all windows located in basements, and call for an insulation inspection before wall coverings are installed.',
         ],
       },
     ],
     faqs: [
+      { q: 'What building code applies to a basement finish in Johnstown?', a: 'The Town of Johnstown has adopted the 2024 International Residential Code, the 2024 International Energy Conservation Code, and the 2023 National Electrical Code, with local amendments. For a basement, those amendments cover carbon monoxide detection near sleeping areas and on each level, escape openings for basement windows, and an insulation inspection before drywall. A Milliken address is reviewed by the Town of Milliken under its own adopted codes.' },
       { q: 'Should I finish the basement while my builder warranty is active?', a: 'You can, but report any open warranty items first. Once walls and flooring are in, problems with the slab or the plumbing are harder to see and harder to fix. We look at what is still covered before starting.' },
       { q: 'Does Johnstown or Milliken issue my permit?', a: 'Whichever town the property is in. Each has its own building permit process, and we handle the submittal and inspections for either one.' },
       { q: 'Can you add a second basement bedroom?', a: 'Yes. Each bedroom needs its own emergency escape opening, so a second bedroom usually means cutting a new egress window into the foundation wall and adding a window well.' },

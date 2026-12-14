@@ -284,7 +284,7 @@ export const CITIES = [
       'Open plains exposure means wind and hail are design factors for roofs, decks, and fences.',
     ],
     permits:
-      'The Town of Johnstown and the Town of Milliken each issue their own building permits. We handle the submittal and inspections for whichever jurisdiction your project is in.',
+      'The Town of Johnstown and the Town of Milliken each issue their own building permits. Johnstown has adopted the 2024 International Residential Code and the 2024 International Building Code, with the 2024 International Energy Conservation Code and the 2023 National Electrical Code. We handle the submittal and inspections for whichever jurisdiction your project is in.',
     faqs: [
       { q: 'Do you work in Milliken as well as Johnstown?', a: 'Yes. We work in both towns and in the surrounding parts of Weld and Larimer counties.' },
       { q: 'Can you replace the flooring in my new home?', a: 'Yes. We replace builder-grade carpet and vinyl with hardwood, luxury vinyl plank, or tile, and handle the trim and transitions.' },

@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-14 (nightly sprint, day 11 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read Dec 14, data to Dec 12): last 7 days 4 clicks, 3.98K impressions, CTR 0.1%, average position 23.9; last 28 days 9 clicks, 12.5K impressions, CTR 0.1%, average position 26.1. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 2.0. Tier B (GSC 7d average position): basement finishing loveland 9.3 (22 impressions), curbless shower remodel loveland 3.9, timnath basement remodeling 6.7, home remodeling loveland co 9.3, whole house remodel loveland no 7d impressions. Tier C general contractor loveland co 44.6.
+
+Changes
+
+1. /basement-finishing/johnstown-co/: the permit section now states what the Town of Johnstown code adopts (2024 International Residential Code, 2024 International Energy Conservation Code in place of the IRC energy chapter, 2023 National Electrical Code) and the Town amendments that matter in a basement (carbon monoxide detection within 15 feet of each separate sleeping area and on each level, emergency escape opening rules applied to all windows located in basements, insulation inspection before wall coverings are installed). New FAQ "What building code applies to a basement finish in Johnstown?" (also in FAQPage JSON-LD). Evidence: GSC 7d "johnstown basement remodel" 19 impressions at 9.1, "johnstown basement finishing" 16 at 10.2.
+2. /service-areas/johnstown-co/: permits paragraph now names the adopted 2024 IRC, 2024 IBC, 2024 IECC and 2023 NEC. Evidence: GSC 7d "building contractor johnstown" 37 impressions at 17.2 (previous log candidate 2: true local facts the page did not cover).
+
+Sources (Town of Johnstown municipal code, read Dec 14):
+- Residential code, 2024 IRC, IECC replacement of Chapter 11, CO detection, basement windows, insulation inspection: https://ecode360.com/50454037
+- Building code, 2024 IBC: https://ecode360.com/50454056
+- Electrical code, 2023 NEC: https://ecode360.com/48626763
+
+Not changed: Milliken. Its building pages were only available as stored copies of unknown date (code list showing 2018 editions), so no Milliken code edition is stated.
+
+Next 3 candidates
+
+1. Basement Loveland: "basement finishing loveland co" 71 impressions at 7.9 and "basement finishing loveland" 22 at 9.3 are now on page one; "loveland basement finishing companies" 32 at 10.7 and "loveland basement remodel" 17 at 10.8 are just off it. Recheck Dec 18 as planned.
+2. Windsor: "general contractor windsor co" 28 at 24.5, "building contractor windsor" 21 at 19.9 on /service-areas/windsor-co/; the same sourced code facts pattern (Town of Windsor building permits page) may help.
+3. Outside links and citations (all external links are from sister sites).
+
 ## 2026-12-11 (nightly sprint, day 8 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read Dec 11): last 7 days 2 clicks, 3.97K impressions, CTR 0.1%, average position 24.7; last 28 days 9 clicks, 12.1K impressions, CTR 0.1%, average position 26.3. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 1.8. Tier B (GSC 7d average position): basement finishing loveland 10.5 (26 impressions), curbless shower remodel loveland 5.0, timnath basement remodeling 6.3, home remodeling loveland co 9.9, whole house remodel loveland no 7d impressions ("whole house remodel loveland co" 2 at 2.0). Tier C general contractor loveland co 42.8.
