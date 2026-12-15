@@ -2,6 +2,25 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-15 (weekly content)
+
+Published: "Home Addition Permits in Loveland and Larimer County", https://www.standardbuildingcompany.net/insights/home-addition-permits-loveland-larimer-county/
+
+Why this topic: /services/home-additions/ draws "addition" searches (37 impressions at 33.2 in 7 days, Dec 11 entry) and the site had no article on additions. The basement permit article is the pattern; this one answers the same permit questions for additions. Related to home-additions, architectural-design-permitting and whole-home-remodels, so those service pages now list it.
+
+Not stated on purpose: Loveland adopted code editions and Loveland setback numbers (the city code page did not load and the only setback table found was a 2018 draft). No existing article was stale (the kitchen cost article says 2026, still current).
+
+Sources (read Dec 15):
+- Loveland permit required for additions, homeowner affidavit, 20 to 30 working days per review round: https://lovgov.org/services/development-services/building-division/permitting
+- Loveland addition guide (submittal list, plot plan and floor plan contents, main breaker, communicating opening, engineered foundation letter, 10 business days, 90 day pick up): https://lovgov.org/home/showpublisheddocument/59055/638264106999870000
+- Loveland enclosed patio guide (heated or habitable rooms are an addition, stamped drawings, frost protected foundation): https://lovgov.org/home/showpublisheddocument/47190/636840221713630000
+- Loveland packets directing setback questions to Planning: https://www.lovgov.org/home/showpublisheddocument/61979/639102243632930000
+- Larimer County permit required to add onto a building: https://www.larimer.gov/building/codes/permit-requirements
+- Larimer County FAQ (stop work order, double fees, setback problem, contractor usually obtains permit, licensing programs): https://www.larimer.gov/building/faq
+- Larimer County residential guide (plan set, applicant, parcel number, six week review, engineered foundation or soils report, verify setbacks, setback certification): https://www.larimer.gov/sites/default/files/uploads/2022/residential_guide_book.pdf
+- Larimer County site plan requirements (distances, easements including eaves and window wells, no aerial photos, setbacks vary by zoning district): https://www.larimer.gov/sites/default/files/site-plan.pdf
+- Larimer County structural design sheet (frost depth 30 inches, ground snow load by elevation): https://www.larimer.gov/sites/default/files/uploads/2022/structural_design_information_0.pdf
+
 ## 2026-12-14 (nightly sprint, day 11 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read Dec 14, data to Dec 12): last 7 days 4 clicks, 3.98K impressions, CTR 0.1%, average position 23.9; last 28 days 9 clicks, 12.5K impressions, CTR 0.1%, average position 26.1. Live sitemap crawl: 65 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 2.0. Tier B (GSC 7d average position): basement finishing loveland 9.3 (22 impressions), curbless shower remodel loveland 3.9, timnath basement remodeling 6.7, home remodeling loveland co 9.3, whole house remodel loveland no 7d impressions. Tier C general contractor loveland co 44.6.
