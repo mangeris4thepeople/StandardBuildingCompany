@@ -17,8 +17,8 @@ Sources (read Dec 15):
 - Loveland packets directing setback questions to Planning: https://www.lovgov.org/home/showpublisheddocument/61979/639102243632930000
 - Larimer County permit required to add onto a building: https://www.larimer.gov/building/codes/permit-requirements
 - Larimer County FAQ (stop work order, double fees, setback problem, contractor usually obtains permit, licensing programs): https://www.larimer.gov/building/faq
-- Larimer County residential guide (plan set, applicant, parcel number, six week review, engineered foundation or soils report, verify setbacks, setback certification): https://www.larimer.gov/sites/default/files/uploads/2022/residential_guide_book.pdf
-- Larimer County site plan requirements (distances, easements including eaves and window wells, no aerial photos, setbacks vary by zoning district): https://www.larimer.gov/sites/default/files/site-plan.pdf
+- Larimer County residential guide (plan set, two plan sets and three site plans for additions, site plan distances to property lines, applicant, parcel number, six week review, engineered foundation or soils report, verify setbacks, setback certification): https://www.larimer.gov/sites/default/files/uploads/2022/residential_guide_book.pdf
+- Larimer County site plan requirements (easements including eaves and window wells, no aerial photos, setbacks vary by zoning district): https://www.larimer.gov/sites/default/files/site-plan.pdf
 - Larimer County structural design sheet (frost depth 30 inches, ground snow load by elevation): https://www.larimer.gov/sites/default/files/uploads/2022/structural_design_information_0.pdf
 
 ## 2026-12-14 (nightly sprint, day 11 of 45)
