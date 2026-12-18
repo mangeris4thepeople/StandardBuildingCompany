@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-18 (nightly sprint, day 15 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read Dec 18): last 7 days 6 clicks, 3.58K impressions, CTR 0.2%, average position 24.8; last 28 days 12 clicks, 13.5K impressions, CTR 0.1%, average position 26.4. Live sitemap crawl: 66 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" Google 1 and Bing 1 (live checks in Doug's Chrome), GSC 7d 5.0. Tier B (GSC 7d average position): basement finishing loveland 8.9 (27 impressions; "basement finishing loveland co" 6.7, 54), curbless shower remodel loveland 3.0, timnath basement remodeling 7.5, home remodeling loveland co 9.7, whole house remodel loveland no 7d impressions. Bing live (Doug's Chrome, Loveland location): basement finishing loveland 6, whole house remodel loveland 2, curbless shower remodel loveland 3, timnath basement remodeling 4, home remodeling loveland co not in top 10. Tier C general contractor loveland co 49.1.
+
+Change
+
+1. /service-areas/windsor-co/: the permits paragraph now states that the Town of Windsor reviews new plans under the 2024 International Codes (effective January 1, 2026) and that builders cannot include a basement finish in a new-home master plan, so a basement finish takes its own permit. New FAQ "What building code applies to a remodel in Windsor?" (also in FAQPage JSON-LD): 2024 International Codes, inspections requested through SAFEbuilt, no Town contractor license, State of Colorado license required for electrical and plumbing contractors. Evidence: GSC 7d "building contractor windsor" 55 impressions at 19.0, "general contractor windsor co" 30 at 22.2, "general contractors windsor" 15 at 14.7, "exterior remodeling windsor co" 34 at 11.2 (previous log candidate 2).
+
+Source (Town of Windsor Building Permits page, read Dec 18): https://www.windsorco.gov/137/Building-Permits
+
+Not changed: Loveland basement. The Dec 18 check planned on Dec 11 found the service page on page one ("basement finishing loveland" 8.9, "basement finishing loveland co" 6.7, "loveland basement finishing companies" 7.7), so no title change between the two Loveland basement pages.
+
+Next 3 candidates
+
+1. Windsor basement: /basement-finishing/windsor-co/ could carry the same sourced Windsor permit facts if Windsor basement searches appear.
+2. "loveland basement finishing" 11.6 and "basement remodel loveland co" 21.2 (7d): watch whether they follow the other Loveland basement searches onto page one.
+3. Outside links and citations (all external links are from sister sites).
+
 ## 2026-12-15 (weekly content)
 
 Published: "Home Addition Permits in Loveland and Larimer County", https://www.standardbuildingcompany.net/insights/home-addition-permits-loveland-larimer-county/
