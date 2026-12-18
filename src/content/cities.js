@@ -212,12 +212,12 @@ export const CITIES = [
       'The town spans two counties, but the Town of Windsor handles permits inside town limits either way.',
     ],
     permits:
-      'The Town of Windsor issues building permits inside town limits and reviews new plans under the 2024 International Codes, adopted with an effective date of January 1, 2026. Builders cannot include a basement finish in a new-home master plan, so finishing the basement in a newer Windsor home takes its own permit. Many Windsor neighborhoods also have homeowner associations with design review for exterior projects, and we provide the drawings and material details they ask for.',
+      'The Town of Windsor issues building permits inside town limits and reviews new plans under the 2024 International Codes, adopted with an effective date of January 1, 2026. Builders cannot include a basement finish in a new-home master plan; it must be on a separate permit. Many Windsor neighborhoods also have homeowner associations with design review for exterior projects, and we provide the drawings and material details they ask for.',
     faqs: [
       { q: 'Will my HOA need to approve a deck in Windsor?', a: 'Most Windsor neighborhoods require HOA approval for decks, patio covers, and fences. We provide the drawings and material details the review committee asks for.' },
       { q: 'How long does a basement finish take?', a: 'It depends on size and scope, especially whether it includes a bathroom or bar. We give you a schedule with the written scope and price, and permits and inspections are built into it.' },
       { q: 'Do you fix builder punch list items in new Windsor homes?', a: 'Yes. We work through punch lists and warranty items for homeowners, and we take warranty work for builders too.' },
-      { q: 'What building code applies to a remodel in Windsor?', a: 'The 2024 International Codes. The Town of Windsor adopted them with an effective date of January 1, 2026, and reviews all new building plans under them. Building inspections inside town limits are requested through SAFEbuilt. The Town does not require a contractor license, but electrical and plumbing work must be done by contractors holding a current State of Colorado license.' },
+      { q: 'What building code applies to a remodel in Windsor?', a: 'The 2024 International Codes. The Town of Windsor adopted them with an effective date of January 1, 2026, and reviews all new building plans under them. Building inspections inside town limits are requested through SAFEbuilt. The Town does not require a contractor license, but electrical and plumbing contractors must hold a current State of Colorado license.' },
       { q: 'Does it matter which county my Windsor home is in?', a: 'Not for permits inside town limits, which the Town of Windsor issues. It can matter for properties outside town, which go through Weld or Larimer County.' },
     ],
     focus: {

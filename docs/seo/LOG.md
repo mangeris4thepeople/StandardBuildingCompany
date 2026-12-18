@@ -8,7 +8,7 @@ Numbers (Google Search Console, URL-prefix property, read Dec 18): last 7 days 6
 
 Change
 
-1. /service-areas/windsor-co/: the permits paragraph now states that the Town of Windsor reviews new plans under the 2024 International Codes (effective January 1, 2026) and that builders cannot include a basement finish in a new-home master plan, so a basement finish takes its own permit. New FAQ "What building code applies to a remodel in Windsor?" (also in FAQPage JSON-LD): 2024 International Codes, inspections requested through SAFEbuilt, no Town contractor license, State of Colorado license required for electrical and plumbing contractors. Evidence: GSC 7d "building contractor windsor" 55 impressions at 19.0, "general contractor windsor co" 30 at 22.2, "general contractors windsor" 15 at 14.7, "exterior remodeling windsor co" 34 at 11.2 (previous log candidate 2).
+1. /service-areas/windsor-co/: the permits paragraph now states that the Town of Windsor reviews new plans under the 2024 International Codes (effective January 1, 2026) and that builders cannot include a basement finish in a new-home master plan; it must be on a separate permit. New FAQ "What building code applies to a remodel in Windsor?" (also in FAQPage JSON-LD): 2024 International Codes, inspections requested through SAFEbuilt, no Town contractor license, State of Colorado license required for electrical and plumbing contractors. Evidence: GSC 7d "building contractor windsor" 55 impressions at 19.0, "general contractor windsor co" 30 at 22.2, "general contractors windsor" 15 at 14.7, "exterior remodeling windsor co" 34 at 11.2 (previous log candidate 2).
 
 Source (Town of Windsor Building Permits page, read Dec 18): https://www.windsorco.gov/137/Building-Permits
 
