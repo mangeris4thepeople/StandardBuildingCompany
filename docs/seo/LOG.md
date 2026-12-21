@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-21 (nightly sprint, day 18 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read Dec 21, data to Dec 19): last 7 days 3 clicks, 4.58K impressions, CTR 0.1%, average position 28; last 28 days 9 clicks, 15K impressions, CTR 0.1%, average position 27. Vercel Web Analytics Dec 14 to 20: 75 pageviews (google.com 3, duckduckgo.com 1). Live sitemap crawl: 66 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" Bing 1 (live check in Doug's Chrome), GSC 7d 3.3. Tier B (GSC 7d average position): basement finishing loveland 11.9 (34 impressions; "basement finishing loveland co" 7.6, 55), curbless shower remodel loveland 3.3, timnath basement remodeling 6.9, home remodeling loveland co 17.4 (8 impressions), whole house remodel loveland no 7d impressions. Bing live: basement finishing loveland 5, whole house remodel loveland 3, curbless shower remodel loveland 2, timnath basement remodeling 4, home remodeling loveland co not in top 10. Tier C general contractor loveland co 56.1.
+
+Change
+
+1. /service-areas/timnath-co/: the page now lists bathroom remodels (projects list, description, lede, and a link to /services/bathroom-remodeling/ in its services), adds the FAQ "Do you remodel bathrooms in Timnath?" (also in FAQPage JSON-LD), and the permits paragraph now says the Town of Timnath Building Services division processes permit applications, plan reviews, and building inspections. Evidence: GSC 7d "bathroom remodelers timnath" 21 impressions at 28.6 and "bathroom remodel timnath" 12 at 26.2, while the Timnath page never mentioned bathroom remodeling. The bathroom scope restates /services/bathroom-remodeling/.
+
+Source (Town of Timnath Building and Construction Services page, read Dec 21, page modified Dec 2, 2026): https://timnath.org/building-and-construction-services/
+
+Not changed: Loveland basement. "basement finishing loveland" slipped from 8.9 to 11.9 while "basement finishing loveland co" (7.6) and "loveland basement finishing" (9.5) stay on page one; one week of movement, so no title change. Commercial searches ("commercial contractor" 9.2, "commercial builder loveland co" 50.8) belong to Standard Development, not this residential site.
+
+Next 3 candidates
+
+1. Timnath bathroom: recheck "bathroom remodelers timnath" after recrawl; if it lands on the bathroom service page instead, consider a /bathroom-remodeling/timnath-co/ local page with sourced Timnath facts.
+2. Berthoud: "general contractor berthoud co" 23.7 (26 impressions) and "building contractor berthoud" 16.1 (23) on /service-areas/berthoud-co/; look for sourced Town of Berthoud permit facts.
+3. Outside links and citations (all external links are from sister sites).
+
 ## 2026-12-18 (nightly sprint, day 15 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read Dec 18): last 7 days 6 clicks, 3.58K impressions, CTR 0.2%, average position 24.8; last 28 days 12 clicks, 13.5K impressions, CTR 0.1%, average position 26.4. Live sitemap crawl: 66 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" Google 1 and Bing 1 (live checks in Doug's Chrome), GSC 7d 5.0. Tier B (GSC 7d average position): basement finishing loveland 8.9 (27 impressions; "basement finishing loveland co" 6.7, 54), curbless shower remodel loveland 3.0, timnath basement remodeling 7.5, home remodeling loveland co 9.7, whole house remodel loveland no 7d impressions. Bing live (Doug's Chrome, Loveland location): basement finishing loveland 6, whole house remodel loveland 2, curbless shower remodel loveland 3, timnath basement remodeling 4, home remodeling loveland co not in top 10. Tier C general contractor loveland co 49.1.

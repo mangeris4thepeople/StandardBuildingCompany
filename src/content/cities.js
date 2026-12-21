@@ -302,14 +302,15 @@ export const CITIES = [
     name: 'Timnath',
     county: 'Larimer County',
     description:
-      'General contractor in Timnath, CO: basement finishing, decks and covered patios, custom built-ins, new-home upgrades, and punch lists.',
-    lede: 'Basement finishes, outdoor living, and new-home upgrades in Timnath, east of Fort Collins across I-25.',
+      'General contractor in Timnath, CO: basement finishing, bathroom remodels, decks and covered patios, built-ins, new-home upgrades, and punch lists.',
+    lede: 'Basement finishes, bathroom remodels, outdoor living, and new-home upgrades in Timnath, east of Fort Collins across I-25.',
     local: [
       'Timnath has grown from a small farm town into one of the fastest-growing communities in Larimer County. Most of its homes have been built in recent years, in neighborhoods east of I-25 near Harmony Road.',
       'That makes it a town of unfinished basements and blank backyards. The most common projects are basement finishes, decks and covered patios, built-ins, and upgrades to builder-grade finishes.',
     ],
     projects: [
       { title: 'Basement finishes', body: 'Family rooms, bedrooms, bathrooms, and bars in new-construction basements.' },
+      { title: 'Bathroom remodels', body: 'Walk-in and curbless tile showers, tub-to-shower conversions, vanities, and basement bathrooms.' },
       { title: 'Decks and covered patios', body: 'Composite decks, covered patios, and pergolas built to HOA standards.' },
       { title: 'Built-ins and trim upgrades', body: 'Custom built-ins, mudroom benches, and trim and paint upgrades to builder-grade finishes.' },
       { title: 'Punch lists and warranty items', body: 'Builder punch list and warranty items for new homeowners.' },
@@ -320,14 +321,15 @@ export const CITIES = [
       'Expansive soils mean basement walls are framed to float over the slab.',
     ],
     permits:
-      'Building permits are issued by the Town of Timnath. Nearly every neighborhood has a homeowner association with design review for exterior work, and we prepare what the review committee needs.',
+      'Building permits are issued by the Town of Timnath, whose Building Services division processes permit applications, plan reviews, and building inspections. Nearly every neighborhood has a homeowner association with design review for exterior work, and we prepare what the review committee needs.',
     faqs: [
       { q: 'Can you finish my new Timnath basement?', a: 'Yes. Basement finishing is the most common project we do in Timnath. We handle the design, permit, framing, systems, and finishes.' },
+      { q: 'Do you remodel bathrooms in Timnath?', a: 'Yes. We remodel hall baths, primary suites, and basement bathrooms in Timnath, including walk-in and curbless showers and tub-to-shower conversions. When the work needs a permit, we apply to Town of Timnath Building Services and schedule the inspections.' },
       { q: 'Will my HOA need to approve a covered patio?', a: 'Almost certainly. We prepare the drawings and material information the review committee asks for.' },
       { q: 'Should I wait until my builder warranty ends to remodel?', a: 'Not necessarily. Some work can affect warranty coverage, so we review what is still covered before we touch those parts of the house.' },
     ],
     focus: {
-      residential: ['basement-finishing', 'decks-outdoor-living', 'painting-drywall-trim', 'handyman-punch-list'],
+      residential: ['basement-finishing', 'bathroom-remodeling', 'decks-outdoor-living', 'painting-drywall-trim', 'handyman-punch-list'],
     },
     nearby: ['fort-collins-co', 'windsor-co', 'wellington-co'],
   },
