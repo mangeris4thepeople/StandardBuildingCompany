@@ -8,7 +8,7 @@ Numbers (Google Search Console, URL-prefix property, read Dec 21, data to Dec 19
 
 Change
 
-1. /service-areas/timnath-co/: the page now lists bathroom remodels (projects list, description, lede, and a link to /services/bathroom-remodeling/ in its services), adds the FAQ "Do you remodel bathrooms in Timnath?" (also in FAQPage JSON-LD), and the permits paragraph now says the Town of Timnath Building Services division processes permit applications, plan reviews, and building inspections. Evidence: GSC 7d "bathroom remodelers timnath" 21 impressions at 28.6 and "bathroom remodel timnath" 12 at 26.2, while the Timnath page never mentioned bathroom remodeling. The bathroom scope restates /services/bathroom-remodeling/.
+1. /service-areas/timnath-co/: the page now lists bathroom remodels (projects list, description, lede, and a link to /services/bathroom-remodeling/ in its services), adds the FAQ "Do you remodel bathrooms in Timnath?" (also in FAQPage JSON-LD), and the permits paragraph now says the Town of Timnath Building Services division processes building permit applications and is responsible for plan reviews and building inspections (wording narrowed to the source after Fable review). Evidence: GSC 7d "bathroom remodelers timnath" 21 impressions at 28.6 and "bathroom remodel timnath" 12 at 26.2, while the Timnath page never mentioned bathroom remodeling. The bathroom scope restates /services/bathroom-remodeling/.
 
 Source (Town of Timnath Building and Construction Services page, read Dec 21, page modified Dec 2, 2026): https://timnath.org/building-and-construction-services/
 

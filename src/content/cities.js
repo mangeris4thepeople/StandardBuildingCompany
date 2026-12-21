@@ -321,10 +321,10 @@ export const CITIES = [
       'Expansive soils mean basement walls are framed to float over the slab.',
     ],
     permits:
-      'Building permits are issued by the Town of Timnath, whose Building Services division processes permit applications, plan reviews, and building inspections. Nearly every neighborhood has a homeowner association with design review for exterior work, and we prepare what the review committee needs.',
+      'Building permits are issued by the Town of Timnath, whose Building Services division processes building permit applications and is responsible for plan reviews and building inspections. Nearly every neighborhood has a homeowner association with design review for exterior work, and we prepare what the review committee needs.',
     faqs: [
       { q: 'Can you finish my new Timnath basement?', a: 'Yes. Basement finishing is the most common project we do in Timnath. We handle the design, permit, framing, systems, and finishes.' },
-      { q: 'Do you remodel bathrooms in Timnath?', a: 'Yes. We remodel hall baths, primary suites, and basement bathrooms in Timnath, including walk-in and curbless showers and tub-to-shower conversions. When the work needs a permit, we apply to Town of Timnath Building Services and schedule the inspections.' },
+      { q: 'Do you remodel bathrooms in Timnath?', a: 'Yes. We remodel hall baths, primary suites, and basement bathrooms for Timnath homeowners, including walk-in and curbless showers and tub-to-shower conversions. When the work needs a permit, we apply to Town of Timnath Building Services and schedule the inspections.' },
       { q: 'Will my HOA need to approve a covered patio?', a: 'Almost certainly. We prepare the drawings and material information the review committee asks for.' },
       { q: 'Should I wait until my builder warranty ends to remodel?', a: 'Not necessarily. Some work can affect warranty coverage, so we review what is still covered before we touch those parts of the house.' },
     ],
