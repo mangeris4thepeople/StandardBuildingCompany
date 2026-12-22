@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-22 (weekly content)
+
+Published: "Do You Need a Permit to Remodel in Loveland, CO?", https://www.standardbuildingcompany.net/insights/remodel-permit-loveland-co/
+
+Why this topic: "home remodeling loveland co" is a Tier B search (9.7 in 7 days, Dec 18 entry) and the site had permit articles for basements and additions but none for kitchens, bathrooms or general remodels, and nothing on asbestos testing. Related to whole-home-remodels, kitchen-remodeling and bathroom-remodeling, so those service pages now list it.
+
+Refreshed: "ADU Rules in Loveland, Fort Collins, and Larimer County". The Loveland paragraph now carries the city's published numbers (one per lot, up to 900 square feet, 5 foot side and rear setbacks, no off-street parking, utilities, fee waiver).
+
+Not stated on purpose: whether Loveland adopted the 2024 codes (the city page gives a March 1, 2026 date only "if adopted" and the ordinance files could not be opened), and whether Loveland requires a permit for a water heater (no city rule text found).
+
+Sources (read Dec 22):
+- Loveland permit list, homeowner affidavit, rental license rule, demolition asbestos report, 20 to 30 working days: https://lovgov.org/services/development-services/building-division/permitting
+- Loveland homeowner FAQ (windows, siding, fence, shed, deck, egress window, reroof, hot tub, fire pit gas line): https://lovgov.org/home/showpublisheddocument/60319/638627760307230000
+- Loveland residential alteration guide (toilet clearance, bath fan, arc-fault, alarms): https://lovgov.org/home/showpublisheddocument/47174/636840221682230000
+- Loveland proposed code updates: https://www.lovgov.org/services/development-services/building-division/loveland-building-code
+- Loveland Building Division phone for document help: https://www.lovgov.org/services/development-services/building-division/forms-and-applications
+- Larimer County permit required and not required lists: https://www.larimer.gov/building/codes/permit-requirements
+- Larimer County FAQ (stop work order, owner responsible): https://www.larimer.gov/building/faq
+- Colorado asbestos trigger levels, inspector, 1988 exception, notification period: https://cdphe.colorado.gov/apcd-asbestos-support
+- Loveland ADU rules: https://www.lovgov.org/services/development-services/current-planning/planning-regulations/adu-info
+- Loveland ADU incentives and parking: https://www.lovgov.org/community/affordable-housing/adus
+
 ## 2026-12-21 (nightly sprint, day 18 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read Dec 21, data to Dec 19): last 7 days 3 clicks, 4.58K impressions, CTR 0.1%, average position 28; last 28 days 9 clicks, 15K impressions, CTR 0.1%, average position 27. Vercel Web Analytics Dec 14 to 20: 75 pageviews (google.com 3, duckduckgo.com 1). Live sitemap crawl: 66 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" Bing 1 (live check in Doug's Chrome), GSC 7d 3.3. Tier B (GSC 7d average position): basement finishing loveland 11.9 (34 impressions; "basement finishing loveland co" 7.6, 55), curbless shower remodel loveland 3.3, timnath basement remodeling 6.9, home remodeling loveland co 17.4 (8 impressions), whole house remodel loveland no 7d impressions. Bing live: basement finishing loveland 5, whole house remodel loveland 3, curbless shower remodel loveland 2, timnath basement remodeling 4, home remodeling loveland co not in top 10. Tier C general contractor loveland co 56.1.
