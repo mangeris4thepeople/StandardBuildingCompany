@@ -10,6 +10,8 @@ Why this topic: "home remodeling loveland co" is a Tier B search (9.7 in 7 days,
 
 Refreshed: "ADU Rules in Loveland, Fort Collins, and Larimer County". The Loveland paragraph now carries the city's published numbers (one per lot, up to 900 square feet, 5 foot side and rear setbacks, no off-street parking, utilities, fee waiver).
 
+Reviewed by Opus (standing in for Fable): the Fable model was out of usage credits.
+
 Not stated on purpose: whether Loveland adopted the 2024 codes (the city page gives a March 1, 2026 date only "if adopted" and the ordinance files could not be opened), and whether Loveland requires a permit for a water heater (no city rule text found).
 
 Sources (read Dec 22):
