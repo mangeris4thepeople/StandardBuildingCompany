@@ -249,9 +249,10 @@ export const CITIES = [
       'Expansive soils and freeze-thaw cycles make base preparation and drainage important on slabs and foundations.',
     ],
     permits:
-      'The Town of Berthoud issues permits inside town limits. Acreage properties outside town are usually in unincorporated Larimer or Weld County, where rules for shops, barns, and accessory buildings differ. We sort out which jurisdiction applies first.',
+      'The Town of Berthoud issues permits inside town limits and has adopted the 2024 International Residential Code. Its permit list includes basement finishes, additions, decks, garages, reroofs, water heaters, furnaces, and plumbing remodels, and SAFEbuilt does the building inspections for the Town. Acreage properties outside town are usually in unincorporated Larimer or Weld County, where rules for shops, barns, and accessory buildings differ. We sort out which jurisdiction applies first.',
     faqs: [
       { q: 'Can you build a shop or barn on my Berthoud acreage?', a: 'Yes. We build detached shops, garages, and pole barns, including the slab, structure, and electrical. We check county setbacks and accessory building rules for your parcel first.' },
+      { q: 'Do I need a permit to finish a basement or build a deck in Berthoud?', a: 'Yes. The Town of Berthoud lists basement finishes and decks among the projects that need a building permit, along with additions, garages, and reroofs. One-story detached sheds, playhouses, and similar accessory buildings of 120 square feet or less, with a roof no more than 10 feet above grade, are exempt. SAFEbuilt does the building inspections for the Town, and inspections are required throughout construction.' },
       { q: 'Who issues permits for a property outside Berthoud town limits?', a: 'Usually Larimer County or Weld County, depending on which side of the county line the parcel sits. We confirm that before design.' },
       { q: 'Do you add on to older homes in Berthoud?', a: 'Yes. We handle room additions and primary suites, including structural engineering, permits, and matching the existing house.' },
       { q: 'How close are you to Berthoud?', a: 'Our office is in Loveland, a few minutes north on US 287.' },

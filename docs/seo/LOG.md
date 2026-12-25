@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-25 (nightly sprint, day 22 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read Dec 25, data to Dec 23): last 7 days 1 click, 5.32K impressions, CTR 0%, average position 27.4; last 28 days 9 clicks, 16.5K impressions, CTR 0.1%, average position 26.6. Live sitemap crawl: 67 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 1.8. Tier B (GSC 7d average position): basement finishing loveland 13.9 (34 impressions; "basement finishing loveland co" 8.3, 54; "loveland basement finishing" 9.5), curbless shower remodel loveland 3.7, timnath basement remodeling 5.1, home remodeling loveland co 30.0 (3 impressions; "home remodeling loveland" 6.2, 10), whole house remodel loveland no 7d impressions. Tier C general contractor loveland co 56.0.
+
+Change
+
+1. /service-areas/berthoud-co/: the permits paragraph now says the Town of Berthoud has adopted the 2024 International Residential Code, names work on the Town permit list (basement finishes, additions, decks, garages, reroofs, water heaters, furnaces, plumbing remodels) and that SAFEbuilt does the building inspections for the Town. New FAQ "Do I need a permit to finish a basement or build a deck in Berthoud?" (also in FAQPage JSON-LD), including the Town amendment that exempts one-story detached sheds, playhouses and similar accessory buildings of 120 square feet or less with a roof no more than 10 feet above grade. Evidence: GSC 7d Berthoud queries land on this page (256 impressions at 22.8): "general contractor berthoud co" 25 impressions at 18.2, "building contractor berthoud" 23 at 16.7, "home remodeler berthoud co" 13 at 10.8 (previous log candidate 2).
+
+Sources (read Dec 25):
+- Town of Berthoud Chapter 11 Building Regulations, 11.2 International Residential Code 2024 Edition adopted; IRC R105.2 exception 1 amended (sheds 120 square feet, 10 feet): https://berthoud.org/DocumentCenter/View/7032/2024-I-Code-Amendment-
+- Town of Berthoud "Building permits are required for the following" list: https://berthoud.org/DocumentCenter/View/6190
+- Town of Berthoud staff directory, SAFEbuilt does the building inspections, inspections required throughout construction and remodeling: https://berthoud.org/Directory.aspx?DID=11
+- Town of Berthoud new single family submittal requirements ("has adopted the 2024 IBC/IRC codes"): https://berthoud.org/DocumentCenter/View/7047
+
+Not changed: Loveland basement. 28 days of "basement finishing loveland" searches split between /services/basement-finishing/ (229 impressions at 10.1) and /basement-finishing/loveland-co/ (117 at 10.1), together 9.5; the exact query slipped to 13.9 in 7 days while the "co" and "loveland basement" forms stay near page one. Windsor: "building contractor windsor" 96 impressions at 18.8 one week after the Dec 18 Windsor permit facts; left to settle.
+
+Next 3 candidates
+
+1. Loveland basement: decide which of the two Loveland basement pages should own "basement finishing loveland" if the split continues another week (both at 10.1 over 28 days).
+2. Windsor: "building contractor windsor" 96 at 18.8 and "general contractors windsor" 60 at 26.6 (7d) on /service-areas/windsor-co/.
+3. Johnstown: "johnstown basement remodeler" 37 at 10.6 and "building contractor johnstown" 21 at 27.8 (7d).
+
 ## 2026-12-22 (weekly content)
 
 Published: "Do You Need a Permit to Remodel in Loveland, CO?", https://www.standardbuildingcompany.net/insights/remodel-permit-loveland-co/
