@@ -186,3 +186,22 @@ Next 3 candidates
 1. Outside links. Every external link is from a sister site. Citations and profiles on Houzz, BBB, the Loveland Chamber, and trade directories are the highest-impact open item.
 2. Photos. No page has an image. Real project photos (Doug to supply) for service pages and a gallery.
 3. Home additions in Loveland: "home additions loveland" sits near position 30 on about 135 impressions a month and has no town page.
+
+## 2026-12-26 (sprint day 23, extra daytime pass at Doug's request: "I need big changes everyday")
+
+Numbers (Google Search Console, URL-prefix property, 28 days to Dec 24, read 2026-12-26 in Chrome):
+- 9 clicks, 16.8K impressions, CTR 0.1%, average position 26.5.
+- Widened targets (Tier B+: 3 or more impressions at positions 8 to 35): 300 searches, 6,942 impressions. By town: Loveland 43 searches (1,144 impressions), Windsor 17 (736), Berthoud 14 (712), Johnstown 11 (310), Timnath 9 (249), Greeley 15 (237), Fort Collins 18 (138).
+- "building contractor <town>" lands on the town pages: Windsor 357 impressions at 16.9 ("building contractor windsor" alone 200 at 16.6, more than "general contractor windsor co" 112 at 27.6), Loveland 158 at 51.3, Johnstown 149 at 27.0, Greeley 103 at 35.3, Fort Collins 97 at 37.2, Berthoud 86 at 12.7, Longmont 70 at 26.8. Town page titles said only "General Contractor".
+- Loveland basement searches split between two pages: /services/basement-finishing/ 224 impressions at 10.0 and /basement-finishing/loveland-co/ 124 at 10.1 (both titled "Basement Finishing in Loveland, CO"). "basement finishing loveland co" 212 at 8.3, "basement finishing loveland" 127 at 11.3, "loveland basement finishing companies" 79 at 9.3.
+
+Changes:
+1. Town page titles (src/content/pages.js areaTitle): "General and Building Contractor in <Town>, CO" when it fits in 60 characters with a brand suffix, else the old "General Contractor in <Town>, CO". Loveland keeps its own title. Example: Windsor "General and Building Contractor in Windsor, CO | SBC" (52).
+2. Loveland basement split: /services/basement-finishing/ is now "Basement Finishing in Northern Colorado | Standard Building" with H1 "Basement Finishing in Northern Colorado" (it already links every town basement page), so the Loveland searches have one page, /basement-finishing/loveland-co/, now "Basement Finishing in Loveland, CO | Standard Building Co." (58).
+3. Town basement page titles use "Basement Finishing in <Town>, CO" with the longest brand suffix that fits 60 characters.
+No new factual statements; titles and headings only. npm run build and scripts/seo-check.mjs pass; descriptions all 155 or less.
+
+Next candidates:
+- "exterior remodeling windsor co" 78 impressions at 11.2 and "home remodeling windsor co" 46 at 14.0: check the Windsor page answers exterior work it actually offers.
+- "bathroom remodelers timnath" 94 at 32.0: Timnath page bathroom section.
+- Near me searches ("construction companies near me" 253 at 12.9, "contractors near me" 230 at 12.1) depend on the Google Business Profile.

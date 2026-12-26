@@ -44,7 +44,10 @@ export const ALL_SERVICES = [...SERVICES.residential];
 const BRANDS = [' | Standard Building Co.', ' | Standard Building', ' | SBC'];
 // Searchers in every town mostly type "general contractor <town>" or "building contractor <town>",
 // so area titles lead with that phrase.
+// "building contractor <town>" draws more impressions than "general contractor <town>" in several
+// towns (Search Console, 28 days to Dec 24, 2026: Windsor 200 vs 112), so titles carry both when they fit.
 function areaTitle(name) {
+  for (const b of BRANDS) { const t = `General and Building Contractor in ${name}, CO${b}`; if (t.length <= 60) return t; }
   for (const b of BRANDS) { const t = `General Contractor in ${name}, CO${b}`; if (t.length <= 60) return t; }
   return `General Contractor in ${name}, CO`;
 }
@@ -114,7 +117,7 @@ const localBasements = BASEMENT_LOCAL.map((b) => {
     type: 'local-basement',
     slug: a.slug,
     path: `/basement-finishing/${a.slug}/`,
-    title: `Basement Finishing ${a.name}, CO | Standard Building`.slice(0, 60),
+    title: (() => { for (const b of BRANDS) { const t = `Basement Finishing in ${a.name}, CO${b}`; if (t.length <= 60) return t; } return `Basement Finishing in ${a.name}, CO`; })(),
     description: b.description,
     h1: `Basement Finishing in ${a.name}, CO`,
     lede: b.lede,
