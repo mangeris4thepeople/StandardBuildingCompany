@@ -122,10 +122,11 @@ export const RESIDENTIAL = [
     name: 'Basement Finishing',
     short: 'Basement Finishing',
     card: 'Bedrooms, bathrooms, wet bars, and theaters, with egress and permits handled.',
-    title: 'Basement Finishing in Loveland, CO | Standard Building Company',
+    // Loveland searches belong to /basement-finishing/loveland-co/; both pages sat at position 10 for them (Dec 26, 2026).
+    title: 'Basement Finishing in Northern Colorado | Standard Building',
     description:
       'Basement finishing in Loveland, Fort Collins, Windsor, and Northern Colorado. Bedrooms, bathrooms, wet bars, egress windows, permits, and inspections.',
-    h1: 'Basement Finishing in Loveland and Northern Colorado',
+    h1: 'Basement Finishing in Northern Colorado',
     lede: 'Turn an unfinished basement into bedrooms, a bathroom, a family room, or a bar, with the framing, egress, and permits done right for Front Range soils.',
     intro: [
       'An unfinished basement is the least expensive square footage you can add to a house, because the foundation, roof, and utilities are already there. Thousands of Northern Colorado homes, especially newer ones in Loveland, Windsor, Timnath, and Johnstown, were sold with the basement left open.',
