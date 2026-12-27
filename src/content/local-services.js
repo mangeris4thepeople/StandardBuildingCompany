@@ -149,6 +149,43 @@ export const LOCAL_SERVICES = [
     ],
   },
   {
+    service: 'bathroom-remodeling',
+    area: 'timnath-co',
+    title: 'Bathroom Remodeling in Timnath, CO | Standard Building',
+    description:
+      'Bathroom remodeling in Timnath, CO: curbless and walk-in showers, tub-to-shower conversions, basement baths, and primary bath upgrades in newer homes.',
+    h1: 'Bathroom Remodeling in Timnath, CO',
+    lede: 'Curbless and walk-in showers, tub-to-shower conversions, basement bathrooms, and primary bath upgrades in Timnath, from a design-build contractor based in Loveland.',
+    sections: [
+      {
+        heading: 'Bathrooms in newer Timnath homes',
+        body: [
+          'Most Timnath homes were built in recent years, so a bathroom remodel here is rarely about failing cast iron or galvanized pipe. It is usually about upgrading builder-grade fixtures and finishes. Common projects include a tiled walk-in shower in place of a primary bath tub, a curbless entry, a double vanity, and better ventilation and lighting.',
+          'Because the homes are new, some are still inside their builder warranty. Moving plumbing or opening a wet wall can affect what the builder will still cover, so we look at the warranty terms with you before we touch those parts of the house.',
+        ],
+      },
+      {
+        heading: 'Basement bathrooms',
+        body: [
+          'Many Timnath basements were left unfinished. When the builder left a plumbing rough-in under the slab, a basement bathroom is usually planned around it, because cutting the slab to move drains adds cost and time. Where there is no rough-in, the slab can be cut for new drains, or an ejector system can be used where the drain line sits above the basement floor.',
+          'The Town of Timnath lists Basement Finish as its own permit type on its building permit application, so a new basement bathroom is normally permitted as part of finishing the basement rather than on its own.',
+        ],
+      },
+      {
+        heading: 'Permits, inspections, and utilities in Timnath',
+        body: [
+          'The Building Services division of the Town of Timnath Community Development Department processes building permit applications and is responsible for plan reviews and building inspections. The Town\'s permit application lists SAFEbuilt for inspections. On its building and construction page, the Town lists the 2024 International Building Code and 2024 International Fire Code, adopted with local amendments and effective January 1, 2026.',
+          'Electric service in Timnath comes from Xcel Energy or Poudre Valley REA, depending on the address, so a heated floor, a new steam shower, or added circuits that push the house past its existing service are coordinated with whichever utility serves your home. Several water and sanitation districts serve parts of the town. The Town\'s plan review notice names the Fort Collins-Loveland Water District and the South Fort Collins Sanitation District, and the Boxelder Sanitation District says it serves portions of Timnath.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need a permit to remodel a bathroom in Timnath?', a: 'It depends on the scope. Replacing finishes and fixtures in place is different from moving plumbing, adding circuits, or changing walls, and a bathroom in an unfinished basement is part of a basement finish, which the Town lists as its own permit type. We confirm what your scope needs with Town of Timnath Building Services and handle the application.' },
+      { q: 'Can you build a curbless shower in a newer Timnath home?', a: 'Often, yes. In a basement the shower area of the slab can be recessed. On a framed upper floor it depends on the joists and where the drain can go. We check the structure before pricing and tell you what it takes.' },
+      { q: 'Who inspects bathroom work in Timnath?', a: 'Town of Timnath Building Services is responsible for plan reviews and building inspections, and the Town\'s permit application lists SAFEbuilt for inspections. We schedule each inspection as the work reaches that stage.' },
+    ],
+  },
+  {
     service: 'concrete',
     area: 'loveland-co',
     title: 'Concrete Contractor in Loveland, CO | Standard Building Co.',

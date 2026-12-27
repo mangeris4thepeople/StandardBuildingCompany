@@ -2,6 +2,34 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-27 (nightly sprint, day 24 of 45, Sunday scoreboard)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):
+- 28 days: 9 clicks, 17.1K impressions, average position 26.1 (baseline 2026-12-04: 11 clicks, 9.88K impressions, 26.7).
+- 7 days: 1 click, 5K impressions, average position 24.3.
+- Tier B, 7 day average position (impressions): basement finishing loveland 13.2 (37), curbless shower remodel loveland 4.0 (32), timnath basement remodeling 5.4 (18), home remodeling loveland co 13.2 (4), whole house remodel loveland no 7 day row. Tier C general contractor loveland co 48.9 (82). Brand: Google live 1, Bing live 1.
+- Bing live checks in Doug's Chrome (can be personalized): basement finishing loveland 6, whole house remodel loveland 6, curbless shower remodel loveland 2, timnath basement remodeling 4, home remodeling loveland co 7. Bing Webmaster Tools: sitemap crawled 2026-12-25, 67 URLs, success.
+- Tier B+ (new Dec 26 rule): 285 searches with 3 or more impressions over 28 days at 8 to 35 (commercial and other-company searches left out; this site is residential only). 43 of them average 10 or better over 7 days.
+- Pages, 28 days: /service-areas/aspen-co/ 1,634 impressions at 14.5, /service-areas/windsor-co/ 1,379 at 25.9, /service-areas/greeley-co/ 1,303 at 21.5, /basement-finishing/loveland-co/ 644 at 23.7, /services/basement-finishing/ 527 at 24.8.
+- Live sitemap crawl (67 URLs): all 200, titles 60 or less, descriptions 110 to 155, one h1, canonical and valid JSON-LD on every page, no broken internal links.
+
+Changes
+1. /services/basement-finishing/ now targets Northern Colorado: title "Basement Finishing in Northern Colorado | Standard Building", h1 "Basement Finishing in Northern Colorado", new description. Evidence: searches containing "basement finishing loveland" split between this page (216 impressions at 9.9 over 28 days) and /basement-finishing/loveland-co/ (132 at 10.0), and "loveland basement" searches split 106 at 14.3 against 204 at 12.1. The Loveland page keeps the Loveland title and the service page still links to every town page.
+2. New page /bathroom-remodeling/timnath-co/ (about 570 words of Timnath copy including three FAQs; FAQPage JSON-LD from the template). Evidence: "bathroom remodelers timnath" 93 impressions at 30.5 and "bathroom remodel timnath" 34 at 22.3 over 28 days with no Timnath bathroom page. Facts and sources:
+   - Building Services processes permits, plan reviews and inspections; 2024 IBC and 2024 IFC with local amendments, effective January 1, 2026: https://timnath.org/building-and-construction-services/
+   - Basement Finish is its own permit type; SAFEbuilt listed for inspections: https://timnath.org/wp-content/uploads/2023/08/Building-Permit-Application-2023.pdf
+   - Xcel Energy and Poudre Valley REA, provider depends on address: https://timnath.org/public-works/
+   - Fort Collins-Loveland Water District and South Fort Collins Sanitation District named in the Town's plan review notice: https://timnath.org/wp-content/uploads/2022/01/Town-Of-Timanth-Plan-Review-Notice-rev.5-2021.pdf
+   - Boxelder Sanitation District serves portions of Timnath: https://www.boxeldersanitation.org/welcome-to-boxelder-sanitation-district
+   The page is linked from /services/bathroom-remodeling/, /service-areas/timnath-co/ and the sitemap through the existing local-service lists.
+
+Not done tonight: Bing Places import (the Google sign-in popup did not complete from the extension); Google Business Profile for this company is verified.
+
+Next 3 candidates
+1. Windsor cluster: "building contractor windsor" 202 impressions (7 day 9.1), "general contractor windsor co" 115 at 27.4, "general contractors windsor" 88 at 22.3 on /service-areas/windsor-co/ (25.9 overall).
+2. Johnstown: "building contractor johnstown" 104 at 21.9; Greeley plans searches ("residential mechanical plans greeley" 52 at 18.2).
+3. Watch the Loveland basement searches after recrawl of both pages; revert change 1 if the Loveland page does not pick them up within two weeks.
+
 ## 2026-12-25 (nightly sprint, day 22 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read Dec 25, data to Dec 23): last 7 days 1 click, 5.32K impressions, CTR 0%, average position 27.4; last 28 days 9 clicks, 16.5K impressions, CTR 0.1%, average position 26.6. Live sitemap crawl: 67 URLs, no non-200s, no title, description, canonical, h1 or JSON-LD problems, no broken internal links, no dashes. Tier A: "standard building company" GSC 7d 1.8. Tier B (GSC 7d average position): basement finishing loveland 13.9 (34 impressions; "basement finishing loveland co" 8.3, 54; "loveland basement finishing" 9.5), curbless shower remodel loveland 3.7, timnath basement remodeling 5.1, home remodeling loveland co 30.0 (3 impressions; "home remodeling loveland" 6.2, 10), whole house remodel loveland no 7d impressions. Tier C general contractor loveland co 56.0.
