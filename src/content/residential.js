@@ -180,10 +180,10 @@ export const RESIDENTIAL = [
     name: 'Home Additions',
     short: 'Home Additions',
     card: 'Room additions, second stories, bump-outs, and primary suites, designed and built by one firm.',
-    title: 'Home Additions in Loveland, CO | Standard Building Company',
+    title: 'Home Addition Contractor in Loveland, CO | Standard Building',
     description:
       'Home additions in Loveland, Fort Collins, and Berthoud. Room additions, second stories, primary suites, and bump-outs, designed and permitted.',
-    h1: 'Home Additions in Northern Colorado',
+    h1: 'Home Addition Contractor in Northern Colorado',
     lede: 'Room additions, second stories, and primary suites for owners who like where they live and need the house to catch up.',
     intro: [
       'When the lot is right and the neighborhood is right, adding on often makes more sense than moving. These are the projects where a design-build general contractor earns its keep: the drawings, the foundation, the structure, the roof tie-in, and every trade in sequence, under one contract.',

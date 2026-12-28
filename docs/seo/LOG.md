@@ -2,6 +2,30 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-28 (nightly sprint, day 25 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-28 in Chrome):
+- 28 days: 9 clicks, 17.4K impressions, CTR 0.1%, average position 25.9 (baseline 2026-12-04: 11 clicks, 9.88K impressions, 26.7).
+- 7 days: 1 click, 4.94K impressions, average position 23.6.
+- Tier B, 7 day average position (impressions): basement finishing loveland 11.4 (33), curbless shower remodel loveland 4.3 (31), timnath basement remodeling 5.7 (18), home remodeling loveland co 13.9 (7), whole house remodel loveland no 7 day row (28 days 37.0 on 3). Tier C general contractor loveland co 50.6 (84). Brand: Google live 1, Bing live 1, GSC 7 days 2.0.
+- Bing live checks (Doug's Chrome, can be personalized): basement finishing loveland 6, whole house remodel loveland 6, curbless shower remodel loveland 1, timnath basement remodeling 4, home remodeling loveland co 7.
+- Tier B+: 294 searches (9 new residential searches added tonight; commercial and other-company searches left out because this site is residential only). 48 average 10 or better over 7 days.
+- Pages, 28 days, searches containing "addition": /services/home-additions/ 163 impressions at 41.8, /service-areas/aspen-co/ 88 at 4.7, /services/whole-home-remodels/ 62 at 8.1.
+- Live sitemap crawl (68 URLs): all 200, titles 60 or less, descriptions 110 to 155, one h1, canonical and valid JSON-LD on every page, no broken internal links.
+
+Changes (titles, descriptions and one h1; no new factual claims)
+1. /service-areas/windsor-co/ title "Building and General Contractor in Windsor, CO | SBC", description opens "Building and general contractor". Evidence (28 days): building contractor windsor 202 impressions at 16.6 (7 days 9.4), general contractor windsor co 118 at 27.2, building contractors windsor 61 at 13.4.
+2. /service-areas/berthoud-co/ title "Building and General Contractor in Berthoud, CO | SBC", description to match. Evidence: building contractor berthoud 84 at 13.3, general contractor berthoud co 80 at 17.3.
+3. /service-areas/johnstown-co/ title "Building and General Contractor in Johnstown, CO | SBC", description opens "Building contractor and home remodeler". Evidence: building contractor johnstown 101 at 21.5.
+4. /service-areas/fort-collins-co/ title "General and Remodeling Contractor in Fort Collins, CO | SBC". Evidence: home remodel contractor fort collins 44 at 34.8, remodeling contractors fort collins 6 at 34.2.
+5. /services/home-additions/ title "Home Addition Contractor in Loveland, CO | Standard Building", h1 "Home Addition Contractor in Northern Colorado". Evidence: home addition contractor 89 at 8.0 (7 days 8.9) while the service page sits at 41.8 for addition searches.
+Code: area pages accept an optional per-town title in src/content/cities.js (Loveland already used one).
+
+Next 3 candidates
+1. Watch the five retitled pages after recrawl; revert any that lose position by Jan 11.
+2. Loveland basement split (change of 2026-12-27): compare both pages again on Jan 10.
+3. Greeley plans searches (residential mechanical plans greeley, structural plans greeley).
+
 ## 2026-12-27 (nightly sprint, day 24 of 45, Sunday scoreboard)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):

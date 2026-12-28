@@ -86,6 +86,7 @@ export const CITIES = [
     slug: 'fort-collins-co',
     name: 'Fort Collins',
     county: 'Larimer County',
+    title: 'General and Remodeling Contractor in Fort Collins, CO | SBC',
     description:
       'General contractor in Fort Collins, CO: kitchen and bath remodels, basements, additions, decks, and rental property updates. Based in Loveland.',
     lede: 'Home remodeling, additions, and basement finishing in Fort Collins, a short drive north of our Loveland base on US 287.',
@@ -192,8 +193,9 @@ export const CITIES = [
     slug: 'windsor-co',
     name: 'Windsor',
     county: 'Weld and Larimer counties',
+    title: 'Building and General Contractor in Windsor, CO | SBC',
     description:
-      'General contractor in Windsor, CO: basement finishing, decks and patio covers, kitchen remodels, new-home punch lists, and home additions.',
+      'Building and general contractor in Windsor, CO: basement finishing, decks and patio covers, kitchen remodels, new-home punch lists, and home additions.',
     lede: 'Basement finishes, outdoor living, and remodeling in Windsor, northeast of Loveland.',
     local: [
       'Windsor straddles the Weld and Larimer county line between Loveland, Fort Collins, and Greeley. It has been one of the fastest-growing towns in the region, with large master-planned neighborhoods spreading out from the original town.',
@@ -229,8 +231,9 @@ export const CITIES = [
     slug: 'berthoud-co',
     name: 'Berthoud',
     county: 'Larimer and Weld counties',
+    title: 'Building and General Contractor in Berthoud, CO | SBC',
     description:
-      'General contractor in Berthoud, CO: home additions, remodels, basement finishing, garages and shops, decks, and concrete.',
+      'Building and general contractor in Berthoud, CO: home additions, remodels, basement finishing, garages and shops, decks, and concrete.',
     lede: 'Remodeling, additions, shops, and garages in Berthoud, just south of Loveland on US 287.',
     local: [
       'Berthoud is a small town between Loveland and Longmont with a historic core, new neighborhoods on its edges, and a lot of rural acreage in every direction.',
@@ -266,8 +269,9 @@ export const CITIES = [
     slug: 'johnstown-co',
     name: 'Johnstown',
     county: 'Weld and Larimer counties',
+    title: 'Building and General Contractor in Johnstown, CO | SBC',
     description:
-      'Home remodeling contractor in Johnstown and Milliken, CO: basement finishing, decks, fences, flooring, new-home upgrades, and punch lists.',
+      'Building contractor and home remodeler in Johnstown and Milliken, CO: basement finishing, decks, fences, flooring, new-home upgrades, and punch lists.',
     lede: 'Basement finishes, outdoor living, and new-home upgrades in Johnstown and Milliken, southeast of Loveland along I-25 and US 34.',
     local: [
       'Johnstown spans Weld and Larimer counties and has grown quickly along the I-25 corridor, with new subdivisions spreading from the original downtown. Neighboring Milliken shares much of the same growth.',
