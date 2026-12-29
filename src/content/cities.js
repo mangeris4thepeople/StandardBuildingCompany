@@ -408,7 +408,7 @@ export const CITIES = [
     focus: {
       residential: ['decks-outdoor-living', 'exteriors', 'home-additions', 'kitchen-remodeling'],
     },
-    nearby: ['loveland-co', 'berthoud-co', 'winter-park-co'],
+    nearby: ['loveland-co', 'berthoud-co', 'grand-lake-co'],
   },
   {
     slug: 'steamboat-springs-co',
@@ -700,7 +700,7 @@ export const CITIES = [
     faqs: [
       { q: 'Who issues building permits in Kremmling?', a: 'The Town of Kremmling partners with the Grand County Community Development Department, which handles building permit questions and inspections. The Town handles zoning, including the setback inspection.' },
       { q: 'Do you take projects in Kremmling from Loveland?', a: 'Yes. Kremmling is on US 40 between the Front Range and Steamboat Springs. We take projects there with one project lead responsible for each job.' },
-      { q: 'Do you work elsewhere in Grand County?', a: 'Yes. We also take projects in Winter Park and the Fraser Valley, and we confirm which jurisdiction issues permits for your address.' },
+      { q: 'Do you work elsewhere in Grand County?', a: 'Yes. We also take projects in Granby, Grand Lake, Winter Park, and the Fraser Valley, and we confirm which jurisdiction issues permits for your address.' },
       { q: 'When should I plan an exterior project?', a: 'Plan in winter and spring so drawings, permits, and materials are ready for the summer building season. Interior remodeling can run year-round.' },
     ],
     focus: {
@@ -845,7 +845,7 @@ export const CITIES = [
     permits:
       'Projects inside town limits are permitted through the Town of Winter Park. Fraser and unincorporated Grand County have their own requirements. Structural design has to reflect local snow loads, and we coordinate the engineering that goes with it.',
     faqs: [
-      { q: 'Do you work in Fraser and Granby too?', a: 'Yes. We take projects across the Fraser Valley and Grand County, and we confirm which jurisdiction issues permits for your address.' },
+      { q: 'Do you work in Fraser, Granby, and Grand Lake too?', a: 'Yes. We take projects across the Fraser Valley and Grand County, including Granby and Grand Lake, and we confirm which jurisdiction issues permits for your address.' },
       { q: 'How do you design decks for Winter Park snow?', a: 'Framing, footings, and connections are engineered for local snow loads, and we plan where roof snow will shed so decks and entries are not buried or damaged.' },
       { q: 'When should I plan exterior work?', a: 'Plan in winter and spring so materials are ordered and permits are in hand for the summer building season.' },
       { q: 'Where is Standard Building Company based?', a: 'In Loveland. Winter Park is one of the closest ski towns to the Front Range, and we take projects there with one project lead responsible for each job.' },
@@ -853,7 +853,83 @@ export const CITIES = [
     focus: {
       residential: ['decks-outdoor-living', 'home-additions', 'exteriors', 'garages-adus'],
     },
-    nearby: ['estes-park-co', 'kremmling-co', 'steamboat-springs-co'],
+    nearby: ['granby-co', 'kremmling-co', 'steamboat-springs-co'],
+  },
+  {
+    slug: 'granby-co',
+    name: 'Granby',
+    region: 'mountain',
+    county: 'Grand County',
+    description:
+      'General contractor in Granby, CO: home remodels, kitchens and baths, additions, garages and shops, decks, and exteriors in Grand County.',
+    lede: 'Remodeling, additions, garages, and shops in Granby, the Grand County town between Winter Park and Grand Lake.',
+    local: [
+      'Granby sits at 7,935 feet in Grand County, between Winter Park to the south and Grand Lake to the north. The town was incorporated on December 11, 1905, and grew up as a logging and railroad community before it became ranch country. Ranching is still part of the town and the land around it.',
+      'Granby is a working town rather than a ski resort, and the projects we take here are the ones a working town needs: kitchens and baths, additions, whole-home updates of older houses, and garages and shops in town and on rural property. For owners who live elsewhere part of the year, we run the project with one point of contact and photo updates.',
+      'The Town of Granby lists average snowfall of 128.4 inches a year and winter temperatures in the mid-teens. Snow, cold, and a short exterior season shape every project here, from footings and roof framing to insulation and when the siding goes up.',
+      'Granby is a practical mountain market for us to reach from Loveland. In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake and Granby. Trail Ridge Road closes to through travel for the winter, so in those months the route is US 40 over Berthoud Pass and through Winter Park.',
+    ],
+    projects: [
+      { title: 'Kitchens and baths', body: 'Kitchen and bathroom remodels in year-round homes and second homes.' },
+      { title: 'Additions and whole-home remodels', body: 'Room additions and full updates of older homes, with structural design for local snow.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops in town and on rural Grand County property.' },
+      { title: 'Decks and exteriors', body: 'Decks, entries, siding, and windows built for heavy snow, cold, and strong sun.' },
+    ],
+    conditions: [
+      'With an average of about 128 inches of snow a year, roofs, decks, and entries are framed and detailed for snow load and for where snow slides and piles up.',
+      'Cold winters make insulation, air sealing, and freeze protection for plumbing central to the design.',
+      'The exterior building season is short, so foundations, framing, and exterior work are planned, permitted, and ordered well before summer.',
+    ],
+    permits:
+      'Inside town limits, building permits are issued by the Town of Granby Building Department, and applications go through the Town\'s online Cloudpermit portal. Granby took over its own permitting from the Town of Winter Park in 2026; since February 1, 2026, permits are no longer submitted to Winter Park. The Town states that it operates under the 2021 International Building Codes, with exceptions set out in Granby Municipal Code 15.05.040. Properties outside town limits follow Grand County requirements. We confirm which office covers your address and handle the submittals.',
+    faqs: [
+      { q: 'Who issues building permits in Granby?', a: 'The Town of Granby Building Department, through the Town\'s online Cloudpermit portal. Since February 1, 2026, Granby handles its own permits and inspections; before that, the Town of Winter Park processed them. Properties outside town limits follow Grand County requirements.' },
+      { q: 'Which building codes apply in Granby?', a: 'The Town of Granby states that it operates under the 2021 International Building Codes, with exceptions set out in Granby Municipal Code 15.05.040. We design to the code edition and local amendments in force when the permit is filed.' },
+      { q: 'How far is Granby from Loveland?', a: 'In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake and Granby. Trail Ridge Road closes to through travel for the winter (it closed on November 13, 2026 for the 2026 to 2027 season), so in winter the route is US 40 over Berthoud Pass. We plan crew travel and deliveries around the season.' },
+      { q: 'Do you also work in Grand Lake, Winter Park, and Kremmling?', a: 'Yes. We take projects across Grand County, including Grand Lake, Winter Park and the Fraser Valley, and Kremmling, with one project lead responsible for each job.' },
+    ],
+    focus: {
+      residential: ['kitchen-remodeling', 'home-additions', 'garages-adus', 'exteriors'],
+    },
+    nearby: ['grand-lake-co', 'winter-park-co', 'kremmling-co'],
+  },
+  {
+    slug: 'grand-lake-co',
+    name: 'Grand Lake',
+    region: 'mountain',
+    county: 'Grand County',
+    description:
+      'General contractor in Grand Lake, CO: cabin and lake home remodels, kitchens and baths, additions, decks, and exteriors near Rocky Mountain National Park.',
+    lede: 'Cabin and home remodeling, additions, decks, and exteriors in Grand Lake, on the shore of Colorado\'s largest natural lake.',
+    local: [
+      'Grand Lake is the western gateway to Rocky Mountain National Park, on the north shore of Grand Lake, the largest natural body of water in Colorado. The park surrounds the lake on three sides. Shadow Mountain Lake and Lake Granby lie just to the south, toward Granby.',
+      'The town is small: it is home to fewer than 500 full-time residents, with an influx of visitors in the warmer months. The work we take here is remodeling and renovation of cabins, lake homes, and second homes: updating kitchens and baths, adding space, replacing worn decks and exteriors, and bringing older cabins up to year-round comfort.',
+      'Many owners live elsewhere for part or all of the year, so projects are run with a single point of contact, photo updates, and a schedule built around when the owner can visit.',
+      'Grand Lake is also on our own highway. US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake when that road is open in summer and early fall. Trail Ridge Road closes to through travel for the winter, so from November to late May the route is US 40 over Berthoud Pass, then north through Granby.',
+    ],
+    projects: [
+      { title: 'Cabin and lake home remodels', body: 'Kitchens, baths, and interior renovations in cabins, lake homes, and second homes.' },
+      { title: 'Additions', body: 'Room additions and expanded living space with structural design for local snow.' },
+      { title: 'Decks and entries', body: 'Deck, porch, and entry replacements designed for heavy snow and snow shedding.' },
+      { title: 'Siding, windows, and insulation', body: 'Exterior replacements and air sealing that make older cabins comfortable through the winter.' },
+    ],
+    conditions: [
+      'Winter snow and cold drive the design of roofs, decks, and entries, and the insulation and air sealing of older cabins.',
+      'The exterior building season is short, and in winter the direct route from the Front Range over Trail Ridge Road is closed, so materials and exterior work are scheduled for the summer months.',
+      'Many owners are seasonal, so access, deliveries, and inspections are coordinated without the owner on site.',
+    ],
+    permits:
+      'Building permit applications for Grand Lake are submitted through Grand County\'s online Cloudpermit system, as the Town of Grand Lake announced in 2023, and the Town has its own planning and zoning review and a code enforcement and permit technician. Properties outside town limits go through Grand County. We confirm what your address needs, line up any Town review, and handle the submittals.',
+    faqs: [
+      { q: 'How do building permits work in Grand Lake?', a: 'The Town of Grand Lake directs building and construction permit applications to Grand County\'s online Cloudpermit system. The Town also has its own planning and zoning applications, so we confirm what your project needs before the schedule is set.' },
+      { q: 'Can you remodel my Grand Lake cabin while I am away?', a: 'Yes. We run the project with one project lead, send photo and schedule updates, and coordinate access, deliveries, and inspections while you are not on site.' },
+      { q: 'How do you reach Grand Lake from Loveland?', a: 'In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake. Trail Ridge Road closes to through travel for the winter; it typically reopens during the last week of May. In winter we travel by US 40 over Berthoud Pass and through Granby.' },
+      { q: 'When should I plan exterior work in Grand Lake?', a: 'Plan in winter and spring so drawings, permits, and materials are ready for the summer building season. Interior remodeling can run through the winter.' },
+    ],
+    focus: {
+      residential: ['kitchen-remodeling', 'bathroom-remodeling', 'home-additions', 'decks-outdoor-living'],
+    },
+    nearby: ['granby-co', 'estes-park-co', 'winter-park-co'],
   },
   {
     slug: 'copper-mountain-co',

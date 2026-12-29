@@ -2,6 +2,32 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-29 (afternoon sprint run, day 26 of 45)
+
+Context: the nightly run and Doug's daytime Steamboat session already ran today. This run had no access to Doug's computer, so no Search Console, Bing Webmaster Tools or live search checks; numbers are the nightly entry below.
+
+Live sitemap crawl (76 URLs, before this change): all 200, titles and descriptions within limits, canonicals, h1 and JSON-LD fine, no broken internal links, no dashes.
+
+Changes (next candidate 3 from the daytime entry: Granby and Grand Lake had no SBC pages; Standard Roofing has both, and "granby roofing" and "grand lake roofing" are Tier B searches there):
+
+1. New /service-areas/granby-co/ (about 1,490 words rendered) and /service-areas/grand-lake-co/ (about 1,440): local copy, permit office, conditions, FAQs (FAQPage schema), nearby links. Area pages 23 to 25; sitemap 76 to 78 URLs.
+2. Winter Park, Kremmling and Estes Park link to the new pages (nearby list or FAQ); the home page about paragraph, FAQ page, about page and pricing note name them.
+3. Both towns get the separate-pricing note used for the northwest towns (not the resort-market note).
+
+Sources for new factual statements
+- Granby elevation 7,935 feet, incorporated December 11, 1905, logging and railroad roots, ranching heritage, between Grand Lake and Winter Park, average snowfall 128.4 inches, winter temperatures mid-teens: https://townofgranby.com/about
+- Granby permits by the Town of Granby Building Department through Cloudpermit; 2021 International Building Codes with exceptions in Granby Municipal Code 15.05.040; outside town limits Grand County: https://townofgranby.com/permits
+- Granby took over permitting from the Town of Winter Park; Winter Park stopped accepting Granby permits after February 1, 2026: https://wpgov.com/building-permitting-transition-notice-for-projects-in-granby/
+- Grand Lake permit applications through Grand County's Cloudpermit system (Town news release 07-31-2023): https://townofgrandlake.com/comdev/page/grand-county-has-new-online-platform-building-permits ; Town planning and zoning applications: https://www.townofgrandlake.com/comdev/page/planning-and-zoning-applications
+- Grand Lake the largest natural body of water in Colorado, western gateway to Rocky Mountain National Park, fewer than 500 full-time residents: https://www.townofgrandlake.com/community/page/history ; park surrounds the lake on three sides, Shadow Mountain Lake and Lake Granby downstream: https://en.wikipedia.org/wiki/Grand_Lake_(Colorado) ; influx of visitors in warmer months, Shadow Mountain Lake to the south and Lake Granby further down: https://www.uncovercolorado.com/towns/grand-lake
+- Trail Ridge Road is US 34, closed to through travel Nov. 13, 2026, typically reopens the last week of May: https://www.nps.gov/romo/learn/news/trail-ridge-road-closes-to-through-travel-for-winter-2026-2027-season.htm ; CDOT lists US 34/Trail Ridge Road as typically closed November to May: https://www.codot.gov/travel/winter-driving/seasonalclosures
+- No page claims a past project in either town. No wildfire code or snow load figure was published because no dated Grand County source for them was read today.
+
+Next 3 candidates
+1. Request indexing in Google Search Console for /service-areas/granby-co/ and /service-areas/grand-lake-co/ (IndexNow runs from the GitHub Action).
+2. The seven Steamboat-area pages from the daytime session: request indexing and watch first impressions.
+3. A dated Grand County snow load or wildfire code source would let Granby and Grand Lake carry those figures.
+
 ## 2026-12-29 (daytime session with Doug: Steamboat Springs and the mountain towns)
 
 Doug's instruction: every site serves Steamboat Springs and the northern Colorado mountain towns, with a page for Steamboat and each town around it, all indexed on Google and Bing.

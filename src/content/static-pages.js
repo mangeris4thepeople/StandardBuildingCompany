@@ -52,7 +52,7 @@ export const DESIGN_BUILD_PAGE = {
     {
       heading: 'Where we work',
       body: [
-        'We are based in Loveland, Colorado and work across Northern Colorado: Fort Collins, Windsor, Berthoud, Johnstown, Greeley, Longmont, Timnath, Wellington, and Estes Park, plus the unincorporated parts of Larimer and Weld counties. We also take design-build projects in the mountain towns: Steamboat Springs and the towns around it (Hayden, Oak Creek, Yampa, Clark, Craig, Walden, and Kremmling), plus Winter Park, Copper Mountain, Avon, Vail, and Aspen, run from the Front Range with a project lead on site through every critical phase.',
+        'We are based in Loveland, Colorado and work across Northern Colorado: Fort Collins, Windsor, Berthoud, Johnstown, Greeley, Longmont, Timnath, Wellington, and Estes Park, plus the unincorporated parts of Larimer and Weld counties. We also take design-build projects in the mountain towns: Steamboat Springs and the towns around it (Hayden, Oak Creek, Yampa, Clark, Craig, Walden, and Kremmling), plus Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen, run from the Front Range with a project lead on site through every critical phase.',
       ],
     },
     {
@@ -81,7 +81,7 @@ export const DESIGN_BUILD_PAGE = {
     },
     {
       q: 'Do you work in the mountains?',
-      a: 'Yes. We take design-build projects in Estes Park, in Steamboat Springs and the towns around it (Hayden, Oak Creek, Yampa, Clark, Craig, Walden, and Kremmling), and in Winter Park, Copper Mountain, Avon, Vail, and Aspen, run from our Loveland base.',
+      a: 'Yes. We take design-build projects in Estes Park, in Steamboat Springs and the towns around it (Hayden, Oak Creek, Yampa, Clark, Craig, Walden, and Kremmling), and in Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen, run from our Loveland base.',
     },
   ],
 };
@@ -214,7 +214,7 @@ export const ABOUT_PAGE = {
       heading: 'How we are different',
       body: [
         'Most remodelers subcontract design or skip it. Most designers do not build. We do both, and the difference shows up in three places. The drawings are buildable, because a builder reviewed them. The budget is real, because the plan was priced at every stage. And when something changes, there is one firm responsible, not two pointing at each other.',
-        'We also take mountain projects that many Front Range contractors will not. Estes Park, Steamboat Springs and the Yampa Valley, Walden, Kremmling, Winter Park, Copper Mountain, Avon, Vail, and Aspen each have their own permit office, snow loads, and logistics, and the resort towns add design review. We plan for those from the first meeting and run the projects with a project lead on site through every critical phase.',
+        'We also take mountain projects that many Front Range contractors will not. Estes Park, Steamboat Springs and the Yampa Valley, Walden, Kremmling, Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen each have their own permit office, snow loads, and logistics, and the resort towns add design review. We plan for those from the first meeting and run the projects with a project lead on site through every critical phase.',
       ],
     },
     {
@@ -249,7 +249,7 @@ export const ABOUT_PAGE = {
     },
     {
       q: 'What areas do you serve?',
-      a: 'Loveland, Fort Collins, Windsor, Berthoud, Johnstown, Greeley, Longmont, Timnath, Wellington, and Estes Park, plus the mountain towns: Steamboat Springs, Hayden, Oak Creek, Yampa, Clark, Craig, Walden, Kremmling, Winter Park, Copper Mountain, Avon, Vail, and Aspen.',
+      a: 'Loveland, Fort Collins, Windsor, Berthoud, Johnstown, Greeley, Longmont, Timnath, Wellington, and Estes Park, plus the mountain towns: Steamboat Springs, Hayden, Oak Creek, Yampa, Clark, Craig, Walden, Kremmling, Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen.',
     },
   ],
 };
