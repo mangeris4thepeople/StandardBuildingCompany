@@ -141,7 +141,7 @@ function AboutBody() {
         Your home. <em>Built right.</em>
       </h2>
       <p className="about__body">
-        Standard Building Company is a residential <a href="/design-build/">design-build</a> general contractor founded in {SITE.founded} and based in Loveland, Colorado. We design and build for homeowners: <a href="/services/whole-home-remodels/">whole-home remodels</a>, <a href="/services/kitchen-remodeling/">kitchens</a>, <a href="/services/bathroom-remodeling/">bathrooms</a>, <a href="/services/basement-finishing/">basements</a>, <a href="/services/home-additions/">additions</a>, <a href="/services/custom-homes/">custom homes</a>, <a href="/services/garages-adus/">ADUs</a>, decks, and the <a href="/services/architectural-design-permitting/">architectural design and permitting</a> behind all of it. Loveland is where most of our work happens; see what we handle as a <a href="/service-areas/loveland-co/">general contractor in Loveland</a>. We also work across Northern Colorado, including <a href="/service-areas/fort-collins-co/">Fort Collins</a>, <a href="/service-areas/greeley-co/">Greeley</a>, <a href="/service-areas/longmont-co/">Longmont</a>, and the surrounding Front Range, and in the mountain towns of <a href="/service-areas/vail-co/">Vail</a>, <a href="/service-areas/avon-co/">Avon</a>, <a href="/service-areas/aspen-co/">Aspen</a>, <a href="/service-areas/winter-park-co/">Winter Park</a>, <a href="/service-areas/copper-mountain-co/">Copper Mountain</a>, and <a href="/service-areas/steamboat-springs-co/">Steamboat Springs</a>.
+        Standard Building Company is a residential <a href="/design-build/">design-build</a> general contractor founded in {SITE.founded} and based in Loveland, Colorado. We design and build for homeowners: <a href="/services/whole-home-remodels/">whole-home remodels</a>, <a href="/services/kitchen-remodeling/">kitchens</a>, <a href="/services/bathroom-remodeling/">bathrooms</a>, <a href="/services/basement-finishing/">basements</a>, <a href="/services/home-additions/">additions</a>, <a href="/services/custom-homes/">custom homes</a>, <a href="/services/garages-adus/">ADUs</a>, decks, and the <a href="/services/architectural-design-permitting/">architectural design and permitting</a> behind all of it. Loveland is where most of our work happens; see what we handle as a <a href="/service-areas/loveland-co/">general contractor in Loveland</a>. We also work across Northern Colorado, including <a href="/service-areas/fort-collins-co/">Fort Collins</a>, <a href="/service-areas/greeley-co/">Greeley</a>, <a href="/service-areas/longmont-co/">Longmont</a>, and the surrounding Front Range, and in the mountain towns: <a href="/service-areas/steamboat-springs-co/">Steamboat Springs</a> and the towns around it, including <a href="/service-areas/hayden-co/">Hayden</a>, <a href="/service-areas/oak-creek-co/">Oak Creek</a>, <a href="/service-areas/yampa-co/">Yampa</a>, <a href="/service-areas/clark-co/">Clark</a>, <a href="/service-areas/craig-co/">Craig</a>, <a href="/service-areas/walden-co/">Walden</a>, and <a href="/service-areas/kremmling-co/">Kremmling</a>, along with <a href="/service-areas/winter-park-co/">Winter Park</a>, <a href="/service-areas/vail-co/">Vail</a>, <a href="/service-areas/avon-co/">Avon</a>, <a href="/service-areas/copper-mountain-co/">Copper Mountain</a>, and <a href="/service-areas/aspen-co/">Aspen</a>.
       </p>
       <p className="about__body">
         Our leadership comes from the field. Behind SBC is a builder who has run projects from the first schedule through the subcontractors, safety, inspections, and turnover to the owner. That background is held to ICC National Standard General Building Contractor (A) certification and OSHA and MSHA 40-hour safety training, and every home we work on is run with the same discipline.
@@ -159,7 +159,7 @@ function AboutBody() {
           <span className="about__stat-label">Certified general building contractor</span>
         </div>
         <div className="about__stat">
-          <span className="about__stat-number">16</span>
+          <span className="about__stat-number">{AREAS.length}</span>
           <span className="about__stat-label">Towns served, Front Range to the mountains</span>
         </div>
       </div>
@@ -173,7 +173,7 @@ function AreasBody({ heading = 'Where we work' }) {
       <div className="areas__text">
         <h2 className="areas__headline">{heading}</h2>
         <p className="areas__body">
-          We are a <a href="/service-areas/loveland-co/">Loveland general contractor</a>, and we work across Larimer County, Weld County, and the northern Front Range, and in the mountain towns of Eagle, Pitkin, Grand, Summit, and Routt counties.
+          We are a <a href="/service-areas/loveland-co/">Loveland general contractor</a>, and we work across Larimer County, Weld County, and the northern Front Range, and in the mountain towns of Routt, Moffat, Jackson, Grand, Summit, Eagle, and Pitkin counties, from Steamboat Springs and the Yampa Valley to the I-70 corridor.
         </p>
         {AREA_REGIONS.map((r) => (
           <React.Fragment key={r.key}>
@@ -408,7 +408,7 @@ export function AreasPage({ page }) {
         <div className="container">
           <div className="prose prose--wide">
             <p>
-              Standard Building Company is a <a href="/service-areas/loveland-co/">residential general contractor based in Loveland</a> and works throughout Northern Colorado and in the mountain towns along I-70, US 40, and the Roaring Fork Valley. Building departments, soils, wind, and snow loads change from one town to the next, so each page below covers what is specific to building there.
+              Standard Building Company is a <a href="/service-areas/loveland-co/">residential general contractor based in Loveland</a> and works throughout Northern Colorado and in the mountain towns: Steamboat Springs and the Yampa Valley, North Park, Grand County, the I-70 corridor, and the Roaring Fork Valley. Building departments, soils, wind, and snow loads change from one town to the next, so each page below covers what is specific to building there.
             </p>
           </div>
           {AREA_REGIONS.map((r) => (
@@ -590,13 +590,20 @@ const PRICING_RANGES = [
 ];
 
 const MOUNTAIN_SLUGS = new Set(['aspen-co', 'vail-co', 'avon-co', 'winter-park-co', 'copper-mountain-co', 'steamboat-springs-co', 'estes-park-co']);
+// Year-round towns in northwest Colorado and North Park. Not resort markets, but too far from the Front Range for its price ranges.
+const NORTHWEST_SLUGS = new Set(['hayden-co', 'oak-creek-co', 'yampa-co', 'clark-co', 'craig-co', 'walden-co', 'kremmling-co']);
 
 function PriceSchedule({ location, slug }) {
   const isMountain = MOUNTAIN_SLUGS.has(slug);
   return (
     <>
       <h2>{location ? `Construction cost planning in ${location}` : 'Construction cost planning'}</h2>
-      {isMountain ? (
+      {NORTHWEST_SLUGS.has(slug) ? (
+        <>
+          <p><strong>{location} is priced separately from the Front Range.</strong> Front Range remodeling figures do not apply here. Trade availability, travel and lodging for crews, delivery distance, snow-load engineering, and a short exterior season all change the numbers.</p>
+          <p>We price every project in {location} from a site visit, with travel and logistics shown as their own lines so you can see what is construction and what is distance. <a href="/contact/">Request a locally scoped estimate</a> or read <a href="/insights/remodeling-mountain-towns-colorado/">what is different about remodeling in the mountain towns</a>.</p>
+        </>
+      ) : isMountain ? (
         <>
           <p><strong>Mountain resort construction is a separate pricing market.</strong> Front Range remodeling figures do not apply in {location}. Trade availability, travel and lodging for crews, delivery logistics, design review, snow-load engineering, and the finish level expected in a resort town all push costs well above Northern Colorado ranges.</p>
           <p>We price every mountain project from a site visit, with travel and logistics shown as their own lines so you can see what is construction and what is distance. <a href="/contact/">Request a locally scoped estimate</a> or read <a href="/insights/remodeling-mountain-towns-colorado/">what is different about remodeling in the mountain towns</a>.</p>
@@ -652,7 +659,7 @@ export function PricingPage({ page }) {
             <p><strong>Low-end</strong> means practical, durable finishes such as laminate (Formica-style) countertops, linoleum or sheet-vinyl flooring, stock cabinets, and standard fixtures. <strong>High-end</strong> means premium finishes such as Italian tile, granite countertops, custom cabinetry, and upgraded plumbing and lighting fixtures. The specific finish materials depend on the room and project scope.</p>
             <p>Finish quality is only one variable. Structural changes, moving plumbing, electrical upgrades, permits, site conditions, and labor can change the total even when economical materials are selected.</p>
             <h2>Mountain resort pricing is different</h2>
-            <p>Aspen, Vail, Avon, Steamboat Springs, Winter Park, Copper Mountain, and Estes Park cannot be priced using this Front Range schedule. Mountain markets require separate labor, mobilization, delivery, access, weather, and permitting budgets. See each <a href="/service-areas/">service-area page</a> or read <a href="/insights/remodeling-mountain-towns-colorado/">what is different about mountain-town remodeling</a>.</p>
+            <p>Steamboat Springs and the towns around it (Hayden, Oak Creek, Yampa, Clark, Craig, Walden, and Kremmling), along with Aspen, Vail, Avon, Winter Park, Copper Mountain, and Estes Park, cannot be priced using this Front Range schedule. Mountain markets require separate labor, mobilization, delivery, access, weather, and permitting budgets. See each <a href="/service-areas/">service-area page</a> or read <a href="/insights/remodeling-mountain-towns-colorado/">what is different about mountain-town remodeling</a>.</p>
             <h2>Other home projects</h2>
             <p>Home additions, garages, ADUs and shops, decks, siding, concrete, and structural repairs are priced from the actual scope and site conditions. We will not publish unsupported square-foot estimates for those categories. <a href="/contact/">Request a project-specific budget</a>.</p>
             <h2>What affects the price</h2>

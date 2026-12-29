@@ -144,9 +144,9 @@ const areasHub = {
   path: '/service-areas/',
   title: 'Service Areas: Northern Colorado & Mountain Towns | SBC',
   description:
-    'Design-build contractor serving Loveland, Fort Collins, Greeley, Longmont, Windsor, Estes Park, Vail, Avon, Aspen, Winter Park, and Steamboat.',
+    'Design-build contractor serving Loveland, Fort Collins, Greeley, and Northern Colorado, plus Steamboat Springs, Hayden, Craig, and the mountain towns.',
   h1: 'Northern Colorado and Mountain Town Service Areas',
-  lede: 'Based in Loveland and working across the northern Front Range and into the mountain towns of Eagle, Pitkin, Grand, Summit, and Routt counties.',
+  lede: 'Based in Loveland and working across the northern Front Range and into the mountain towns: Steamboat Springs and the Yampa Valley, North Park, Grand County, and the I-70 corridor.',
   priority: '0.8',
 };
 

@@ -411,6 +411,304 @@ export const CITIES = [
     nearby: ['loveland-co', 'berthoud-co', 'winter-park-co'],
   },
   {
+    slug: 'steamboat-springs-co',
+    name: 'Steamboat Springs',
+    region: 'mountain',
+    county: 'Routt County',
+    description:
+      'General contractor in Steamboat Springs, CO: home and condo remodels, additions, decks, garages and shops, and exteriors.',
+    lede: 'Remodeling, additions, shops, and garages in Steamboat Springs, in the Yampa Valley on US 40.',
+    local: [
+      'Steamboat Springs is the Routt County seat, at about 6,700 feet in the Yampa Valley on US 40, west of Rabbit Ears Pass. It is a working town as much as a resort: a historic downtown along Lincoln Avenue, condominiums and lodging at the base of the ski area, neighborhoods in between, and ranch land running out in every direction.',
+      'That range shows up in the work. Base-area condos need remodeling, in-town homes get additions and exterior replacements, and rural properties need shops, barns, and garages. Snowfall is heavy, so roofs, decks, and entries have to be designed for the load and for where the snow sheds.',
+      'Because so many residents live here year-round, projects include primary homes as well as second homes and rentals.',
+      'Steamboat is also the hub for the rest of the valley. We take projects in the towns around it: Hayden and Craig to the west on US 40, Oak Creek, Stagecoach, and Yampa to the south on Colorado 131, Clark and North Routt up the Elk River, and Walden and Kremmling on the roads back toward the Front Range.',
+    ],
+    projects: [
+      { title: 'In-town kitchens and baths', body: 'Kitchen and bath remodels in the year-round neighborhoods between downtown and the mountain.' },
+      { title: 'Base-area condo remodels', body: 'Kitchens, baths, and interior renovations in condominiums near the ski area.' },
+      { title: 'Ranch shops, barns, and garages', body: 'Detached shops, barns, and garages on rural Routt County properties.' },
+      { title: 'Additions and exteriors', body: 'Room additions, decks, and siding on in-town homes.' },
+    ],
+    conditions: [
+      'Heavy snowfall drives the design of roofs, decks, and entries, including where snow sheds.',
+      'Rural parcels bring well, septic, and access questions worth settling before design.',
+      'Exterior work and foundations are scheduled for the snow-free months.',
+    ],
+    permits:
+      'Building permits for Steamboat Springs and the rest of Routt County are issued by the Routt County Regional Building Department, with planning review handled by the city inside city limits and by the county outside them. We confirm what your address needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Steamboat Springs?', a: 'The Routt County Regional Building Department issues building permits for the city and the county, with planning review by the city inside city limits and by the county outside them.' },
+      { q: 'Can you build a shop or barn on my Routt County ranch?', a: 'Yes. We build shops, barns, and garages on rural property, and we check county planning requirements, access, and utilities first.' },
+      { q: 'Do you remodel condos near the ski area?', a: 'Yes. We coordinate with associations and property managers and schedule work around building rules and peak seasons.' },
+      { q: 'Do you work in the towns around Steamboat Springs?', a: 'Yes. We take projects in Hayden, Oak Creek, Stagecoach, Yampa, Clark, and the rest of Routt County, in Craig in Moffat County, and in Walden and Kremmling. Each has its own page with the permit office and the conditions that apply there.' },
+      { q: 'Where is Standard Building Company based?', a: 'In Loveland. We take projects in Steamboat Springs and the Yampa Valley with one project lead responsible for each job.' },
+    ],
+    focus: {
+      residential: ['home-additions', 'kitchen-remodeling', 'decks-outdoor-living', 'garages-adus'],
+    },
+    nearby: ['hayden-co', 'oak-creek-co', 'clark-co', 'craig-co', 'yampa-co', 'walden-co', 'kremmling-co'],
+  },
+  {
+    slug: 'hayden-co',
+    name: 'Hayden',
+    region: 'mountain',
+    county: 'Routt County',
+    description:
+      'General contractor in Hayden, CO: home remodels, additions, garages and shops, decks, and exteriors in the Yampa Valley west of Steamboat Springs.',
+    lede: 'Remodeling, additions, garages, and shops in Hayden, on US 40 between Steamboat Springs and Craig.',
+    local: [
+      'Hayden is a Routt County town on the Yampa River, on US 40 about 25 miles west of Steamboat Springs and about 17 miles east of Craig, with Yampa Valley Regional Airport just outside town. It was incorporated in 1906 and grew up on ranching, farming, and coal. It is a town where people live year-round, not a resort.',
+      'That shapes the work. Homes here are mostly primary residences: older houses near Jefferson Avenue, which is US 40 through town, newer homes on the edges, and ranch and acreage properties in the valley around it. Projects lean toward additions, kitchens and baths, garages, and shops more than resort condo renovations.',
+      'Winters are long and snowy, so roofs, decks, and entries are engineered for the snow load the building department assigns to the site, and foundations and exterior work are scheduled for the warmer months.',
+    ],
+    projects: [
+      { title: 'Additions and whole-home remodels', body: 'Room additions, primary suites, and full updates of older homes, with the structural engineering and permits handled.' },
+      { title: 'Kitchens and baths', body: 'Kitchen and bathroom remodels in year-round homes, including the electrical and plumbing upgrades older houses usually need.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops on town lots and on acreage in the valley around Hayden.' },
+      { title: 'Decks and exteriors', body: 'Deck replacement, siding, and windows built for snow, sun, and wide temperature swings.' },
+    ],
+    conditions: [
+      'Snow loads drive the framing of roofs, decks, and covered entries, and where roof snow sheds has to be planned.',
+      'Rural parcels bring well, septic, and access questions that are worth settling before design.',
+      'Routt County exempts only true agricultural buildings from permits. A shop, or a building that stores vehicles, RVs, or boats, needs one.',
+    ],
+    permits:
+      'The Town of Hayden contracts with the Routt County Regional Building Department for building permits and inspections, so a Hayden project goes through the same department that serves Steamboat Springs and the rest of the county. Zoning and land use questions go to the Town of Hayden inside town limits and to Routt County outside them. We confirm what your address needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Hayden?', a: 'The Town of Hayden contracts with the Routt County Regional Building Department, which issues building permits and performs inspections. Zoning questions inside town limits go to the Town of Hayden.' },
+      { q: 'Do you take projects in Hayden from Loveland?', a: 'Yes. We are based in Loveland and take projects in Hayden and across the Yampa Valley, with one project lead responsible for each job. Travel and logistics are shown as their own lines in the price.' },
+      { q: 'Can you build a shop or garage on my property near Hayden?', a: 'Yes. We build detached garages and shops in town and on acreage. Outside town limits we check Routt County planning requirements, access, and utilities before design starts.' },
+      { q: 'When is the best time to start an exterior project in Hayden?', a: 'Plan in winter and spring so drawings, permits, and materials are ready for the snow-free months. Interior remodeling can run year-round.' },
+    ],
+    focus: {
+      residential: ['home-additions', 'kitchen-remodeling', 'garages-adus', 'exteriors'],
+    },
+    nearby: ['steamboat-springs-co', 'craig-co', 'oak-creek-co'],
+  },
+  {
+    slug: 'oak-creek-co',
+    name: 'Oak Creek',
+    region: 'mountain',
+    county: 'Routt County',
+    description:
+      'General contractor in Oak Creek and Stagecoach, CO: remodels of older homes, additions, garages, decks, and exteriors in South Routt County.',
+    lede: 'Remodeling, additions, garages, and decks in Oak Creek and Stagecoach, on Colorado 131 south of Steamboat Springs.',
+    local: [
+      'Oak Creek sits at about 7,400 feet in South Routt County, on Colorado 131 about 20 miles south of Steamboat Springs. It was incorporated in 1907 as a coal mining town, and it took its name from the scrub oak that grew near the original town site. Stagecoach State Park and its reservoir are about four miles away.',
+      'A town that old has houses that old. Updating a home from the mining decades usually means work behind the finishes: wiring, plumbing, insulation, and sometimes the foundation or framing, before the kitchen or bath that started the conversation. Around the reservoir at Stagecoach, the homes are newer and sit on larger, sloped lots.',
+      'Many of the people who live here work in Steamboat Springs, so these are primary homes and the work is planned around a household that is living in the house.',
+    ],
+    projects: [
+      { title: 'Older home updates', body: 'Kitchens, baths, and systems upgrades in older in-town houses, with structural repairs where they are needed.' },
+      { title: 'Additions', body: 'Room additions and primary suites, including the engineering and the tie-in to the existing house.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops in town and on rural lots around Oak Creek and Stagecoach.' },
+      { title: 'Decks and exteriors', body: 'Decks, siding, and windows built for deep snow and long winters.' },
+    ],
+    conditions: [
+      'Older houses often need electrical, plumbing, and insulation upgrades once walls are open, so we price those possibilities up front.',
+      'At about 7,400 feet, snow load governs roofs, decks, and entries, and the exterior season is short.',
+      'Lots at Stagecoach and outside town can mean well, septic, steep access, and county planning review.',
+    ],
+    permits:
+      'Building permits and inspections for Oak Creek, Stagecoach, and the rest of South Routt County are handled by the Routt County Regional Building Department. Zoning questions go to the Town of Oak Creek inside town limits and to Routt County for Stagecoach and other unincorporated areas. We confirm what your address needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Oak Creek?', a: 'The Routt County Regional Building Department issues building permits and performs inspections for Oak Creek. Zoning questions inside town limits go to the Town of Oak Creek.' },
+      { q: 'Do you work at Stagecoach?', a: 'Yes. Stagecoach is unincorporated Routt County, so planning questions go to the county and building permits go through the Routt County Regional Building Department.' },
+      { q: 'Can you remodel an older Oak Creek house?', a: 'Yes. We start with a walkthrough of the structure, wiring, plumbing, and insulation, because what is behind the walls of an older house decides the scope and the price.' },
+      { q: 'Where is Standard Building Company based?', a: 'In Loveland. We take projects in Oak Creek, Stagecoach, and the Yampa Valley with one project lead responsible for each job.' },
+    ],
+    focus: {
+      residential: ['whole-home-remodels', 'kitchen-remodeling', 'home-additions', 'decks-outdoor-living'],
+    },
+    nearby: ['steamboat-springs-co', 'yampa-co', 'hayden-co'],
+  },
+  {
+    slug: 'yampa-co',
+    name: 'Yampa',
+    region: 'mountain',
+    county: 'Routt County',
+    description:
+      'General contractor in Yampa, CO: home remodels, additions, garages, shops, and exteriors in South Routt County, near the Flat Tops.',
+    lede: 'Remodeling, additions, garages, and shops in Yampa and South Routt County, on Colorado 131.',
+    local: [
+      'Yampa is a small Routt County town at about 7,900 feet on Colorado 131, about 30 miles south of Steamboat Springs. It was incorporated in 1907, had 399 residents at the 2020 census, and sits where the road into the Flat Tops leaves the highway.',
+      'This is ranch country. The work here is practical: keeping older houses sound and warm, adding a room or a bath, and building the garages and shops that a rural property needs. Phippsburg and Toponas, the neighboring communities along the highway, are unincorporated and fall under the county.',
+      'At this elevation winter is long. Snow load, insulation, air sealing, and freeze protection for plumbing matter more here than they do on the Front Range, and exterior work has to fit a short summer.',
+    ],
+    projects: [
+      { title: 'Home remodels', body: 'Kitchens, baths, and interior updates in year-round homes, with insulation and systems upgrades where the house needs them.' },
+      { title: 'Additions', body: 'Room additions and primary suites engineered for local snow loads.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops on town lots and ranch properties.' },
+      { title: 'Exteriors', body: 'Siding, windows, and decks chosen for snow, cold, and sun at nearly 8,000 feet.' },
+    ],
+    conditions: [
+      'Snow load and cold drive the structure, the insulation, and the plumbing layout.',
+      'Rural properties bring well, septic, and access questions worth settling before design.',
+      'Routt County exempts only true agricultural buildings from permits. A shop, or a building that stores vehicles, needs one.',
+    ],
+    permits:
+      'Building permits and inspections for Yampa and the rest of South Routt County are handled by the Routt County Regional Building Department. Zoning questions go to the Town of Yampa inside town limits and to Routt County outside them, which includes Phippsburg and Toponas. We confirm what your address needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Yampa?', a: 'The Routt County Regional Building Department issues building permits and performs inspections for Yampa. Zoning questions inside town limits go to the Town of Yampa.' },
+      { q: 'Does a ranch building near Yampa need a permit?', a: 'It depends on the use. Routt County exempts buildings used only for agricultural implements, farm products, livestock, or poultry. A workshop, or a building that stores passenger vehicles, RVs, or boats, is not exempt. We check with the building department before design.' },
+      { q: 'Do you work in Phippsburg and Toponas?', a: 'Yes. Both are unincorporated Routt County, so planning goes through the county and building permits go through the Routt County Regional Building Department.' },
+      { q: 'Where is Standard Building Company based?', a: 'In Loveland. We take projects in Yampa and South Routt County with one project lead responsible for each job.' },
+    ],
+    focus: {
+      residential: ['home-additions', 'garages-adus', 'exteriors', 'kitchen-remodeling'],
+    },
+    nearby: ['oak-creek-co', 'steamboat-springs-co', 'kremmling-co'],
+  },
+  {
+    slug: 'clark-co',
+    name: 'Clark',
+    region: 'mountain',
+    county: 'Routt County',
+    description:
+      'General contractor in Clark and North Routt, CO: cabin and home remodels, additions, garages, decks, and exteriors up the Elk River from Steamboat.',
+    lede: 'Cabin and home remodeling, additions, garages, and decks in Clark and North Routt, up County Road 129 from Steamboat Springs.',
+    local: [
+      'Clark is an unincorporated community in North Routt County, at about 7,260 feet in the Elk River valley on County Road 129, roughly 19 miles north of Steamboat Springs. Steamboat Lake and Pearl Lake state parks and Hahns Peak Village are a few miles farther up the road.',
+      'Homes here are a mix of year-round houses, cabins, and ranch properties, many of them on acreage at the end of a long driveway. The work is remodeling and adding on to those homes, replacing decks and exteriors, and building garages and outbuildings.',
+      'North Routt is known for deep snow. Roofs, decks, and entries have to be engineered for the load and laid out for where the snow slides and piles up, and winter access for crews and deliveries has to be planned, not assumed.',
+    ],
+    projects: [
+      { title: 'Cabin and home remodels', body: 'Kitchens, baths, and interior updates in cabins and year-round homes.' },
+      { title: 'Additions', body: 'Room additions engineered for North Routt snow loads and tied into the existing structure.' },
+      { title: 'Garages and outbuildings', body: 'Detached garages, shops, and storage buildings on rural lots.' },
+      { title: 'Decks and exteriors', body: 'Decks, covered entries, siding, and windows built for deep snow and wildfire exposure.' },
+    ],
+    conditions: [
+      'Deep snow drives the structure and the layout of roofs, decks, and entries.',
+      'Forested lots carry wildfire exposure, which shapes siding, vent, and decking choices.',
+      'Well, septic, long driveways, and winter access all have to be worked out before a schedule is set.',
+    ],
+    permits:
+      'Clark is unincorporated, so there is no town building office. Building permits and inspections go through the Routt County Regional Building Department, and planning and zoning questions go to Routt County. We confirm what your parcel needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Clark?', a: 'The Routt County Regional Building Department. Clark is unincorporated, so planning and zoning questions go to Routt County.' },
+      { q: 'Do you work near Steamboat Lake and Hahns Peak?', a: 'Yes. We take projects up County Road 129 through Clark to the Steamboat Lake and Hahns Peak area, and we plan access and deliveries around the season.' },
+      { q: 'Can you remodel my cabin while I am away?', a: 'Yes. We send photo updates and schedule notes, and one project lead is responsible for the job from start to finish.' },
+      { q: 'Where is Standard Building Company based?', a: 'In Loveland. We take projects in Clark, North Routt, and the rest of the Yampa Valley with one project lead responsible for each job.' },
+    ],
+    focus: {
+      residential: ['home-additions', 'decks-outdoor-living', 'exteriors', 'garages-adus'],
+    },
+    nearby: ['steamboat-springs-co', 'hayden-co', 'walden-co'],
+  },
+  {
+    slug: 'craig-co',
+    name: 'Craig',
+    region: 'mountain',
+    county: 'Moffat County',
+    description:
+      'General contractor in Craig, CO: home remodels, kitchens and baths, additions, garages and shops, and exteriors in Moffat County.',
+    lede: 'Remodeling, additions, garages, and shops in Craig, the Moffat County seat, on US 40 west of Steamboat Springs.',
+    local: [
+      'Craig is the Moffat County seat, at about 6,200 feet where US 40 meets Colorado 13, roughly 42 miles west of Steamboat Springs. It was incorporated in 1908 and had 9,060 residents at the 2020 census, which makes it the largest town in the northwest corner of the state.',
+      'Craig grew quickly in the 1970s and early 1980s, when a large power plant and several coal mines were built nearby. Homes from those decades, along with the older houses near downtown, are the kind that come due for kitchens, baths, windows, and siding. Around town, ranch and acreage properties need shops and garages.',
+      'Craig is a working town of primary homes, so projects are scoped for year-round living and a practical budget, and they are planned around a family that is staying in the house.',
+    ],
+    projects: [
+      { title: 'Kitchens and baths', body: 'Kitchen and bathroom remodels in existing homes, including the electrical and plumbing updates that come with them.' },
+      { title: 'Whole-home remodels and additions', body: 'Floor plan changes, room additions, and full updates, designed and built under one contract.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops in town and on acreage in Moffat County.' },
+      { title: 'Siding, windows, and decks', body: 'Exterior replacements built for cold winters, wind, and strong sun.' },
+    ],
+    conditions: [
+      'Cold winters make insulation, air sealing, and window performance a large part of an exterior project.',
+      'Rural parcels bring well, septic, and access questions worth settling before design.',
+      'Moffat County does not require a building permit for buildings used only to shelter livestock or poultry or to store farm implements and products. A shop or a garage needs one.',
+    ],
+    permits:
+      'Craig and Moffat County share one office: the Regional Building Department, which combines the city and county building departments and works out of Craig City Hall. It issues building permits and performs inspections for addresses inside city limits and in the unincorporated county. We confirm what your address needs and handle the submittal.',
+    faqs: [
+      { q: 'Who issues building permits in Craig?', a: 'The Regional Building Department, which combines the City of Craig and Moffat County building departments and is located at Craig City Hall. It handles permits and inspections for the city and the county.' },
+      { q: 'Do you take projects in Craig from Loveland?', a: 'Yes. We are based in Loveland and take projects in Craig and the Yampa Valley, with one project lead responsible for each job. Travel and logistics are shown as their own lines in the price.' },
+      { q: 'Does a farm building in Moffat County need a permit?', a: 'Moffat County does not require a building permit for agricultural buildings used only to shelter livestock or poultry or to store farm implements and products. Other buildings, including shops and garages, do. We confirm with the building department before design.' },
+      { q: 'Can you remodel while we live in the house?', a: 'Yes. We phase the work, protect the rest of the home, and keep a working kitchen or bathroom available wherever the scope allows.' },
+    ],
+    focus: {
+      residential: ['kitchen-remodeling', 'bathroom-remodeling', 'home-additions', 'garages-adus'],
+    },
+    nearby: ['hayden-co', 'steamboat-springs-co', 'oak-creek-co'],
+  },
+  {
+    slug: 'walden-co',
+    name: 'Walden',
+    region: 'mountain',
+    county: 'Jackson County',
+    description:
+      'General contractor in Walden, CO: home and cabin remodels, additions, garages and shops, and exteriors in North Park and Jackson County.',
+    lede: 'Remodeling, additions, garages, and shops in Walden and North Park, on Colorado 14 between the Front Range and Steamboat Springs.',
+    local: [
+      'Walden is the Jackson County seat and the county\'s only incorporated town, at about 8,100 feet in the middle of North Park, the wide, open valley between the Park Range and the Medicine Bow Mountains. Colorado 14 and Colorado 125 meet here. It was incorporated in 1890 and had 606 residents at the 2020 census.',
+      'Colorado 14 is also the road from Fort Collins over Cameron Pass to US 40 and Steamboat Springs, so Walden is on our way to the Yampa Valley. North Park is ranch country, and the work is practical: keeping older houses tight and warm, remodeling kitchens and baths, and building shops and garages.',
+      'At this elevation the building season is short and the winters are cold and windy. Insulation, air sealing, freeze protection for plumbing, and early ordering of materials matter as much as the finishes.',
+    ],
+    projects: [
+      { title: 'Home and cabin remodels', body: 'Kitchens, baths, and interior updates, with insulation and systems upgrades where the house needs them.' },
+      { title: 'Additions', body: 'Room additions engineered for local snow and wind.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops in town and on ranch properties in Jackson County.' },
+      { title: 'Exteriors', body: 'Siding, windows, and doors chosen for cold, wind, and sun at 8,100 feet.' },
+    ],
+    conditions: [
+      'Jackson County publishes design snow loads by locality, and lists 52 pounds per square foot for Walden.',
+      'Cold and wind make air sealing, insulation, and freeze protection for plumbing central to the design.',
+      'The short season means exterior work and foundations are planned and ordered well ahead of summer.',
+    ],
+    permits:
+      'Inside town limits, the Town of Walden has its own building department and building inspector. Outside town, building permits go through Jackson County. The county states that electrical permits are handled through the State and plumbing permits by the County. We confirm which office covers your address and handle the submittals.',
+    faqs: [
+      { q: 'Who issues building permits in Walden?', a: 'The Town of Walden has its own building department and building inspector for addresses inside town limits. Properties elsewhere in North Park are permitted through Jackson County.' },
+      { q: 'What snow load do you design for in Walden?', a: 'Jackson County publishes design snow loads by locality and lists 52 pounds per square foot for Walden. Other parts of the county have their own values, and the structural design follows the figure for the site.' },
+      { q: 'Do you take projects in North Park from Loveland?', a: 'Yes. Walden is on Colorado 14, the route from Fort Collins over Cameron Pass toward Steamboat Springs. We take projects there with one project lead responsible for each job.' },
+      { q: 'Can you build a shop on my ranch near Walden?', a: 'Yes. We build shops and garages on rural property, and we check Jackson County requirements, access, and utilities before design starts.' },
+    ],
+    focus: {
+      residential: ['home-additions', 'garages-adus', 'exteriors', 'kitchen-remodeling'],
+    },
+    nearby: ['steamboat-springs-co', 'clark-co', 'kremmling-co'],
+  },
+  {
+    slug: 'kremmling-co',
+    name: 'Kremmling',
+    region: 'mountain',
+    county: 'Grand County',
+    description:
+      'General contractor in Kremmling, CO: home remodels, kitchens and baths, additions, garages and shops, and exteriors in west Grand County.',
+    lede: 'Remodeling, additions, garages, and shops in Kremmling, where US 40 meets Colorado 9 on the upper Colorado River.',
+    local: [
+      'Kremmling is a Grand County town between 7,300 and 7,400 feet on the upper Colorado River, near where the Blue River and Muddy Creek come in. US 40 and Colorado 9 meet here, which puts the town on the road between the Front Range and Steamboat Springs, about 50 miles southeast of Steamboat over Rabbit Ears Pass. It was incorporated in 1904 and had 1,509 residents at the 2020 census.',
+      'Kremmling is a ranching and working town with year-round homes, not a ski resort. The work here is remodeling and adding on to those homes, replacing exteriors, and building garages and shops in town and on the ranch land around it.',
+      'Winters are cold and the summer building season is short, so insulation, air sealing, and freeze protection matter, and exterior work is planned and ordered early.',
+    ],
+    projects: [
+      { title: 'Kitchens and baths', body: 'Kitchen and bathroom remodels in year-round homes.' },
+      { title: 'Additions and whole-home remodels', body: 'Room additions and full updates of older homes, with engineering and permits handled.' },
+      { title: 'Garages and shops', body: 'Detached garages and shops in town and on rural Grand County property.' },
+      { title: 'Siding, windows, and decks', body: 'Exterior replacements built for cold winters and strong sun.' },
+    ],
+    conditions: [
+      'Cold winters put insulation, air sealing, and plumbing freeze protection at the center of the design.',
+      'A project inside town limits involves two offices: the Town for zoning and setbacks, and Grand County for building inspections.',
+      'The short summer season means exterior work has to be planned and ordered early.',
+    ],
+    permits:
+      'The Town of Kremmling partners with the Grand County Community Development Department for new construction and building inspections, and the Town handles the zoning side of a building permit, including the setback inspection. Properties outside town limits go through Grand County. We confirm what your address needs and handle the submittals.',
+    faqs: [
+      { q: 'Who issues building permits in Kremmling?', a: 'The Town of Kremmling partners with the Grand County Community Development Department, which handles building permit questions and inspections. The Town handles zoning, including the setback inspection.' },
+      { q: 'Do you take projects in Kremmling from Loveland?', a: 'Yes. Kremmling is on US 40 between the Front Range and Steamboat Springs. We take projects there with one project lead responsible for each job.' },
+      { q: 'Do you work elsewhere in Grand County?', a: 'Yes. We also take projects in Winter Park and the Fraser Valley, and we confirm which jurisdiction issues permits for your address.' },
+      { q: 'When should I plan an exterior project?', a: 'Plan in winter and spring so drawings, permits, and materials are ready for the summer building season. Interior remodeling can run year-round.' },
+    ],
+    focus: {
+      residential: ['kitchen-remodeling', 'home-additions', 'garages-adus', 'exteriors'],
+    },
+    nearby: ['steamboat-springs-co', 'winter-park-co', 'yampa-co'],
+  },
+  {
     slug: 'vail-co',
     name: 'Vail',
     region: 'mountain',
@@ -555,7 +853,7 @@ export const CITIES = [
     focus: {
       residential: ['decks-outdoor-living', 'home-additions', 'exteriors', 'garages-adus'],
     },
-    nearby: ['estes-park-co', 'copper-mountain-co', 'steamboat-springs-co'],
+    nearby: ['estes-park-co', 'kremmling-co', 'steamboat-springs-co'],
   },
   {
     slug: 'copper-mountain-co',
@@ -593,42 +891,5 @@ export const CITIES = [
       residential: ['kitchen-remodeling', 'bathroom-remodeling', 'flooring', 'exteriors'],
     },
     nearby: ['vail-co', 'avon-co', 'winter-park-co'],
-  },
-  {
-    slug: 'steamboat-springs-co',
-    name: 'Steamboat Springs',
-    region: 'mountain',
-    county: 'Routt County',
-    description:
-      'General contractor in Steamboat Springs, CO: home and condo remodels, additions, decks, garages and shops, and exteriors.',
-    lede: 'Remodeling, additions, shops, and garages in Steamboat Springs, in the Yampa Valley on US 40.',
-    local: [
-      'Steamboat Springs is the Routt County seat, at about 6,700 feet in the Yampa Valley on US 40, west of Rabbit Ears Pass. It is a working town as much as a resort: a historic downtown along Lincoln Avenue, condominiums and lodging at the base of the ski area, neighborhoods in between, and ranch land running out in every direction.',
-      'That range shows up in the work. Base-area condos need remodeling, in-town homes get additions and exterior replacements, and rural properties need shops, barns, and garages. Snowfall is heavy, so roofs, decks, and entries have to be designed for the load and for where the snow sheds.',
-      'Because so many residents live here year-round, projects include primary homes as well as second homes and rentals.',
-    ],
-    projects: [
-      { title: 'In-town kitchens and baths', body: 'Kitchen and bath remodels in the year-round neighborhoods between downtown and the mountain.' },
-      { title: 'Base-area condo remodels', body: 'Kitchens, baths, and interior renovations in condominiums near the ski area.' },
-      { title: 'Ranch shops, barns, and garages', body: 'Detached shops, barns, and garages on rural Routt County properties.' },
-      { title: 'Additions and exteriors', body: 'Room additions, decks, and siding on in-town homes.' },
-    ],
-    conditions: [
-      'Heavy snowfall drives the design of roofs, decks, and entries, including where snow sheds.',
-      'Rural parcels bring well, septic, and access questions worth settling before design.',
-      'Exterior work and foundations are scheduled for the snow-free months.',
-    ],
-    permits:
-      'Building permits for Steamboat Springs and the rest of Routt County are issued by the Routt County Regional Building Department, with planning review handled by the city inside city limits and by the county outside them. We confirm what your address needs and handle the submittal.',
-    faqs: [
-      { q: 'Who issues building permits in Steamboat Springs?', a: 'The Routt County Regional Building Department issues building permits for the city and the county, with planning review by the city inside city limits and by the county outside them.' },
-      { q: 'Can you build a shop or barn on my Routt County ranch?', a: 'Yes. We build shops, barns, and garages on rural property, and we check county planning requirements, access, and utilities first.' },
-      { q: 'Do you remodel condos near the ski area?', a: 'Yes. We coordinate with associations and property managers and schedule work around building rules and peak seasons.' },
-      { q: 'Where is Standard Building Company based?', a: 'In Loveland. We take projects in Steamboat Springs and the Yampa Valley with one project lead responsible for each job.' },
-    ],
-    focus: {
-      residential: ['home-additions', 'kitchen-remodeling', 'decks-outdoor-living', 'garages-adus'],
-    },
-    nearby: ['winter-park-co', 'aspen-co', 'vail-co'],
   },
 ];

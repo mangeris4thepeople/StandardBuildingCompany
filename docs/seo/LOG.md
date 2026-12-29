@@ -2,6 +2,36 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-29 (daytime session with Doug: Steamboat Springs and the mountain towns)
+
+Doug's instruction: every site serves Steamboat Springs and the northern Colorado mountain towns, with a page for Steamboat and each town around it, all indexed on Google and Bing.
+
+Changes
+
+1. Seven new service-area pages in src/content/cities.js: /service-areas/hayden-co/, /oak-creek-co/, /yampa-co/, /clark-co/, /craig-co/, /walden-co/, /kremmling-co/. Each has its own local copy, permit office, conditions, FAQs (FAQPage schema) and nearby links. Area pages go from 16 to 23; the sitemap goes from 69 to 76 URLs.
+2. Steamboat Springs now leads the mountain list, links to all seven towns, and has a new paragraph and FAQ on the towns around it. Winter Park links to Kremmling.
+3. Copy that named the mountain towns now names the new ones: home page about paragraph, service areas hub (description and lede), about page, FAQ page, pricing page. The home page stat reads from the number of area pages (23) instead of a fixed 16.
+4. Pricing note: the seven new towns get their own note (priced separately from the Front Range, travel and logistics as their own lines) instead of the resort-market wording.
+5. No basement or other local service pages were added for these towns (the Dec 6 decision to keep those to the Front Range stands).
+
+Sources for new factual statements
+
+- Routt County Regional Building Department serves the county and its municipalities; agricultural exemption covers only buildings used solely for implements, farm products, livestock or poultry (workshops and vehicle storage are not exempt): https://extension.colostate.edu/routt/?p=317
+- Town of Hayden contracts with the Routt County Building Department: https://haydencolorado.com/?p=153
+- Routt County wildland-urban interface sections (Class A roofs, noncombustible gutters and downspouts, quarter inch vent mesh; countywide across municipal jurisdictions; residential and commercial; new work, additions, alterations, repairs, replacements): https://www.steamboatpilot.com/news/several-wildfire-resilient-building-codes-start-jan-1
+- Earlier Routt amendment ending untreated wood shingle roofs (unincorporated county, Steamboat Springs, Hayden, Yampa, Oak Creek): https://www.steamboatpilot.com/news/flammable-roofing-materials-will-soon-be-banned-throughout-routt-county/
+- Craig and Moffat County Regional Building Department at Craig City Hall, 2018 IBC and IRC, agricultural building exemption: https://moffatcounty.colorado.gov/government/departments/building-department
+- Jackson County: electrical permits through the State, plumbing by the County: https://jacksoncounty.colorado.gov/building-inspector ; Walden design snow load 52 psf: https://jacksoncounty.colorado.gov/snow-loads ; Town of Walden building department and inspector: https://townofwaldenco.com/pages/public-library
+- Town of Kremmling partners with Grand County Community Development for new construction and inspections; Town handles zoning; 2015 codes by Ordinance 709: https://townofkremmling.colorado.gov/i-want-to/apply-for-a-license-or-permit/building-permit
+- Town facts (county, incorporation dates, 2020 census, highways, elevation): Wikipedia pages for Hayden, Oak Creek, Yampa, Clark, Craig, Walden and Kremmling, Colorado; distances and Stagecoach, Steamboat Lake and Hahns Peak from https://uncovercolorado.com/towns/hayden , /oak-creek and /clark. Published elevations for Hayden differ by source (6,348 to 6,585 feet), so copy says "about 6,400 feet"; Kremmling is given as "between 7,300 and 7,400 feet" for the same reason.
+- No page claims a past project in any of these towns. Distance from Loveland is stated plainly on every page.
+
+Next 3 candidates
+
+1. Request indexing in Google Search Console for the seven new URLs and watch for first impressions on "general contractor <town>" searches.
+2. Google Business Profile service areas: add Steamboat Springs, Hayden, Oak Creek, Yampa, Craig, Walden and Kremmling.
+3. Granby and Grand Lake have no SBC pages yet (Standard Roofing has both).
+
 ## 2026-12-29 (nightly sprint, day 26 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-29 in Chrome, data to Dec 27):
