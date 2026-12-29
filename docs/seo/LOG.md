@@ -2,6 +2,29 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-29 (nightly sprint, day 26 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-29 in Chrome, data to Dec 27):
+- 28 days: 9 clicks, 17.5K impressions, CTR 0.1%, average position 25.7 (baseline 2026-12-04: 11 clicks, 9.88K impressions, 26.7).
+- 7 days: 1 click, 5.05K impressions, average position 22.8.
+- Tier B, 7 day average position (impressions): basement finishing loveland 11.1 (33), curbless shower remodel loveland 4.2 (25), timnath basement remodeling 6.6 (19), home remodeling loveland co 13.9 (9), whole house remodel loveland no row. Tier C general contractor loveland co 51.0 (83). Brand: GSC 7 days 2.0.
+- Bing live checks (Doug's Chrome, can be personalized): brand 1, basement finishing loveland 4, whole house remodel loveland 6, curbless shower remodel loveland 1, timnath basement remodeling not in the top 10, home remodeling loveland co 7, deck builder loveland not in the top 10.
+- Tier B+: 11 new residential searches added (best deck company in loveland 26 at 33.2, new custom home punch list denver, window replacement loveland, remodeling contractors, kitchen remodeling contractors loveland co, remodeling loveland co, custom home site prep winter park, greeley basement finishing, remodeling fort collins colorado company, home renovation loveland co, exterior contractor). "roof contractors estes park" left out (roofing is the sister company's work).
+- Live sitemap crawl (68 URLs): all 200, titles 60 or less, descriptions 110 to 155, one h1, canonical and valid JSON-LD on every page, no broken internal links, no dashes.
+
+Changes
+1. New page /decks-outdoor-living/loveland-co/ "Deck Builder in Loveland, CO" (about 560 words of Loveland copy plus three FAQs in FAQPage JSON-LD; linked from the deck service page, the Loveland area page and the sitemap through the local-service lists). Evidence (28 days, no Loveland deck page): deck contractor loveland 43 impressions at 68.3, deck builder loveland 33 at 53.8, best deck company in loveland 26 at 33.2, deck builders loveland co 24 at 18.5, deck construction loveland 20 at 55.8, top deck repair company in loveland 19 at 43.8. Facts and sources:
+   - Design criteria: ground snow load 30 psf, wind 130 mph 3-second gust Exposure C, frost depth 30 inches: https://www.lovgov.org/services/development-services/building-division/loveland-building-code
+   - Deck permit needed unless a small freestanding deck (under 200 sq ft, under 30 in above grade, not attached, not serving the main entry); a deck carrying a hot tub must be engineered: https://lovgov.org/home/showpublisheddocument/60319/638627760307230000
+   - Deck submittal (building guide, permit application, one plot plan with lot lines and easements, plan and elevation views with dimensions; 5 business day review once accepted): https://lovgov.org/home/showpublisheddocument/57651/638059192689500000
+2. /services/decks-outdoor-living/ title now "Deck Builder in Northern Colorado" so the new Loveland page owns the Loveland deck searches (same split as the basement pages on 2026-12-27).
+3. All ten town basement pages: title "Basement Finishing and Remodeling in <Town>, CO | SBC" and matching h1. Evidence (28 days): "remodel" and "renovation" variants rank below the "finishing" searches on the same pages: johnstown basement remodel 80 at 8.4, basement renovation contractors berthoud co 67 at 8.7, berthoud basement remodeling 66 at 8.7, berthoud basement remodel 62 at 8.1, loveland basement remodel 58 at 11.5, basement remodel loveland co 58 at 14.1, johnstown basement remodeler 46 at 12.1, basement remodeling timnath 34 at 16.8, loveland basement remodeling 32 at 14.1.
+
+Next 3 candidates
+1. Watch the new Loveland deck page and the basement titles after recrawl; revert the basement titles if the "finishing" searches lose position by Jan 12.
+2. Greeley plans searches (residential mechanical plans greeley 50 at 18.4).
+3. Windsor exterior remodeling (exterior remodeling windsor co 76 at 10.9).
+
 ## 2026-12-28 (nightly sprint, day 25 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-28 in Chrome):

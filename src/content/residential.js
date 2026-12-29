@@ -361,7 +361,7 @@ export const RESIDENTIAL = [
     name: 'Decks, Fences, and Outdoor Living',
     short: 'Decks & Outdoor Living',
     card: 'Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fences.',
-    title: 'Deck Builder in Loveland, CO | Standard Building Company',
+    title: 'Deck Builder in Northern Colorado | Standard Building Company',
     description:
       'Deck builder in Loveland, Fort Collins, and Northern Colorado. Composite and wood decks, covered patios, pergolas, outdoor kitchens, and fences.',
     h1: 'Decks, Fences, and Outdoor Living in Northern Colorado',

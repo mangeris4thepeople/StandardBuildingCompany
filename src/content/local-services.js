@@ -186,6 +186,43 @@ export const LOCAL_SERVICES = [
     ],
   },
   {
+    service: 'decks-outdoor-living',
+    area: 'loveland-co',
+    title: 'Deck Builder in Loveland, CO | Standard Building Company',
+    description:
+      'Deck builder in Loveland, CO: composite and wood decks, covered patios, and railings, framed for the City design loads and permitted through Loveland.',
+    h1: 'Deck Builder in Loveland, CO',
+    lede: 'New decks, deck rebuilds, covered patios, stairs, and railings in Loveland, framed for the loads the City lists and permitted through the City of Loveland building division.',
+    sections: [
+      {
+        heading: 'When a Loveland deck needs a permit',
+        body: [
+          'The City of Loveland building FAQ says a deck needs a building permit. The exception is a small freestanding deck: under 200 square feet, less than 30 inches above grade, not attached to the house, and not serving the main entry. An attached deck off a kitchen or a walkout level falls on the permit side of that line.',
+          'For a single-family deck the City asks for a completed deck building guide, a building permit application, one plot plan, and plan and elevation views of the deck with dimensions. The plot plan shows the house and any detached garage, the lot dimensions and easements, and the distance from each edge of the deck to each lot line. The City states that once a full submittal is accepted, review takes 5 business days. We prepare the drawings and the plot plan and submit them for you.',
+        ],
+      },
+      {
+        heading: 'Snow, wind, and frost in Loveland',
+        body: [
+          'The City of Loveland lists its design criteria as a 30 psf ground snow load, a 130 mph wind speed (3-second gust, Exposure C), and a frost depth of 30 inches. Those numbers shape the deck before any boards are picked: footings go below the frost depth so the deck does not heave in winter, joists and beams are sized for the loads the code requires, including snow, and covered patios and pergolas are connected so wind cannot lift them.',
+          'The connection to the house matters as much as the footings. The ledger is flashed so water running down the wall stays out of the rim board, and it is fastened to the house frame, not to siding or trim. On an older deck, a rotted ledger is one reason the deck may have to be rebuilt instead of resurfaced.',
+        ],
+      },
+      {
+        heading: 'Hot tubs, covered patios, and rebuilds',
+        body: [
+          'A hot tub changes the structure. The City FAQ states that if a hot tub is to be placed on a deck, the deck must be engineered, so we bring the engineering into the design from the first drawing instead of adding it later.',
+          'A deck that has taken years of sun and hail does not always need a full rebuild. If the frame and footings are sound, new composite or wood decking, railings, and stairs can go on the existing structure. If they are not, we tell you before pricing a resurface. If your neighborhood has an HOA with design review, we supply the drawings and material details it asks for.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need a permit to build a deck in Loveland?', a: 'Usually, yes. The City of Loveland building FAQ says a deck needs a permit unless it is a small freestanding deck under 200 square feet, less than 30 inches above grade, not attached to the house, and not serving the main entry. We prepare the drawings and plot plan and submit them to the City.' },
+      { q: 'How deep do deck footings go in Loveland?', a: 'The City of Loveland lists a frost depth of 30 inches, so footings are set at least that deep, and deeper where the soil or the deck design calls for it.' },
+      { q: 'Can I put a hot tub on my Loveland deck?', a: 'Yes, with an engineered deck. The City FAQ states that a deck carrying a hot tub must be engineered, so we design the framing and footings for that load from the start.' },
+    ],
+  },
+  {
     service: 'concrete',
     area: 'loveland-co',
     title: 'Concrete Contractor in Loveland, CO | Standard Building Co.',

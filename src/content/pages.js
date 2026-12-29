@@ -114,9 +114,9 @@ const localBasements = BASEMENT_LOCAL.map((b) => {
     type: 'local-basement',
     slug: a.slug,
     path: `/basement-finishing/${a.slug}/`,
-    title: `Basement Finishing ${a.name}, CO | Standard Building`.slice(0, 60),
+    title: `Basement Finishing and Remodeling in ${a.name}, CO | SBC`,
     description: b.description,
-    h1: `Basement Finishing in ${a.name}, CO`,
+    h1: `Basement Finishing and Remodeling in ${a.name}, CO`,
     lede: b.lede,
     priority: '0.7',
   };
