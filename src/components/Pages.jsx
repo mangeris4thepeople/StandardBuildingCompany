@@ -590,7 +590,7 @@ const PRICING_RANGES = [
 ];
 
 const MOUNTAIN_SLUGS = new Set(['aspen-co', 'vail-co', 'avon-co', 'winter-park-co', 'copper-mountain-co', 'steamboat-springs-co', 'estes-park-co']);
-// Smaller mountain towns in northwest Colorado, North Park, and Grand County. Not resort markets, but too far from the Front Range for its price ranges.
+// Smaller mountain towns in northwest Colorado, North Park, and Grand County, priced separately from the Front Range ranges.
 const NORTHWEST_SLUGS = new Set(['hayden-co', 'oak-creek-co', 'yampa-co', 'clark-co', 'craig-co', 'walden-co', 'kremmling-co', 'granby-co', 'grand-lake-co']);
 
 function PriceSchedule({ location, slug }) {

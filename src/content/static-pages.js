@@ -214,7 +214,7 @@ export const ABOUT_PAGE = {
       heading: 'How we are different',
       body: [
         'Most remodelers subcontract design or skip it. Most designers do not build. We do both, and the difference shows up in three places. The drawings are buildable, because a builder reviewed them. The budget is real, because the plan was priced at every stage. And when something changes, there is one firm responsible, not two pointing at each other.',
-        'We also take mountain projects that many Front Range contractors will not. Estes Park, Steamboat Springs and the Yampa Valley, Walden, Kremmling, Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen each have their own permit office, snow loads, and logistics, and the resort towns add design review. We plan for those from the first meeting and run the projects with a project lead on site through every critical phase.',
+        'We also take mountain projects that many Front Range contractors will not. Estes Park, Steamboat Springs and the Yampa Valley, Walden, Kremmling, Granby, Grand Lake, Winter Park, Copper Mountain, Avon, Vail, and Aspen each have their own permit process, snow loads, and logistics, and the resort towns add design review. We plan for those from the first meeting and run the projects with a project lead on site through every critical phase.',
       ],
     },
     {

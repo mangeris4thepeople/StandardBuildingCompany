@@ -864,8 +864,8 @@ export const CITIES = [
       'General contractor in Granby, CO: home remodels, kitchens and baths, additions, garages and shops, decks, and exteriors in Grand County.',
     lede: 'Remodeling, additions, garages, and shops in Granby, the Grand County town between Winter Park and Grand Lake.',
     local: [
-      'Granby sits at 7,935 feet in Grand County, between Winter Park to the south and Grand Lake to the north. The town was incorporated on December 11, 1905, and grew up as a logging and railroad community before it became ranch country. Ranching is still part of the town and the land around it.',
-      'Granby is a working town rather than a ski resort, and the projects we take here are the ones a working town needs: kitchens and baths, additions, whole-home updates of older houses, and garages and shops in town and on rural property. For owners who live elsewhere part of the year, we run the project with one point of contact and photo updates.',
+      'Granby sits at 7,935 feet in Grand County, between Winter Park to the south and Grand Lake to the north. The town was incorporated on December 11, 1905. It has its roots as a logging and railroad community and keeps a ranching heritage.',
+      'The projects we take in Granby are kitchens and baths, additions, whole-home updates of older houses, and garages and shops in town and on rural property. For owners who live elsewhere part of the year, we run the project with one point of contact and photo updates.',
       'The Town of Granby lists average snowfall of 128.4 inches a year and winter temperatures in the mid-teens. Snow, cold, and a short exterior season shape every project here, from footings and roof framing to insulation and when the siding goes up.',
       'Granby is a practical mountain market for us to reach from Loveland. In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake and Granby. Trail Ridge Road closes to through travel for the winter, so in those months the route is US 40 over Berthoud Pass and through Winter Park.',
     ],
@@ -885,7 +885,7 @@ export const CITIES = [
     faqs: [
       { q: 'Who issues building permits in Granby?', a: 'The Town of Granby Building Department, through the Town\'s online Cloudpermit portal. Since February 1, 2026, Granby handles its own permits and inspections; before that, the Town of Winter Park processed them. Properties outside town limits follow Grand County requirements.' },
       { q: 'Which building codes apply in Granby?', a: 'The Town of Granby states that it operates under the 2021 International Building Codes, with exceptions set out in Granby Municipal Code 15.05.040. We design to the code edition and local amendments in force when the permit is filed.' },
-      { q: 'How far is Granby from Loveland?', a: 'In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake and Granby. Trail Ridge Road closes to through travel for the winter (it closed on November 13, 2026 for the 2026 to 2027 season), so in winter the route is US 40 over Berthoud Pass. We plan crew travel and deliveries around the season.' },
+      { q: 'How do you reach Granby from Loveland?', a: 'In summer and early fall, US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake and Granby. Trail Ridge Road closes to through travel for the winter (it closed on November 13, 2026 for the 2026 to 2027 season), so in winter the route is US 40 over Berthoud Pass. We plan crew travel and deliveries around the season.' },
       { q: 'Do you also work in Grand Lake, Winter Park, and Kremmling?', a: 'Yes. We take projects across Grand County, including Grand Lake, Winter Park and the Fraser Valley, and Kremmling, with one project lead responsible for each job.' },
     ],
     focus: {
@@ -904,7 +904,7 @@ export const CITIES = [
     local: [
       'Grand Lake is the western gateway to Rocky Mountain National Park, on the north shore of Grand Lake, the largest natural body of water in Colorado. The park surrounds the lake on three sides. Shadow Mountain Lake and Lake Granby lie just to the south, toward Granby.',
       'The town is small: it is home to fewer than 500 full-time residents, with an influx of visitors in the warmer months. The work we take here is remodeling and renovation of cabins, lake homes, and second homes: updating kitchens and baths, adding space, replacing worn decks and exteriors, and bringing older cabins up to year-round comfort.',
-      'Many owners live elsewhere for part or all of the year, so projects are run with a single point of contact, photo updates, and a schedule built around when the owner can visit.',
+      'For owners who live elsewhere for part or all of the year, projects are run with a single point of contact, photo updates, and a schedule built around when the owner can visit.',
       'Grand Lake is also on our own highway. US 34 runs from Loveland through Estes Park and over Trail Ridge Road to Grand Lake when that road is open in summer and early fall. Trail Ridge Road closes to through travel for the winter, so from November to late May the route is US 40 over Berthoud Pass, then north through Granby.',
     ],
     projects: [
@@ -916,7 +916,7 @@ export const CITIES = [
     conditions: [
       'Winter snow and cold drive the design of roofs, decks, and entries, and the insulation and air sealing of older cabins.',
       'The exterior building season is short, and in winter the direct route from the Front Range over Trail Ridge Road is closed, so materials and exterior work are scheduled for the summer months.',
-      'Many owners are seasonal, so access, deliveries, and inspections are coordinated without the owner on site.',
+      'For seasonal owners, access, deliveries, and inspections are coordinated without the owner on site.',
     ],
     permits:
       'Building permit applications for Grand Lake are submitted through Grand County\'s online Cloudpermit system, as the Town of Grand Lake announced in 2023, and the Town has its own planning and zoning review and a code enforcement and permit technician. Properties outside town limits go through Grand County. We confirm what your address needs, line up any Town review, and handle the submittals.',
