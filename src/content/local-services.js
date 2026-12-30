@@ -235,13 +235,13 @@ export const LOCAL_SERVICES = [
         heading: 'Permits for siding and windows in Loveland',
         body: [
           'The City of Loveland building FAQ answers the two questions most homeowners ask first. A building permit is not required to install new exterior siding on a house; the City says to follow the manufacturer\'s installation requirements and to use corrosion-resistant flashing. A permit is not required to replace windows either, provided the rough openings are not changed.',
-          'Replacement windows still have to meet code. The same FAQ lists a minimum U-value of 0.30 for new windows and requires safety glazing where the code calls for it. Changing the wall is a different job: enlarging an opening, adding a window, or cutting a basement egress window means permit drawings. For an egress window the City asks for a building permit, a design by a Colorado structural engineer, and a licensed contractor. Homes outside city limits go through Larimer County instead, and we confirm which applies to your address before pricing.',
+          'Replacement windows still have to meet code. The same FAQ lists a U-value of 0.30 for replacement windows and requires safety glazing where the code calls for it. The no-permit answer applies only when the rough openings are not changed. For a new basement egress window the City asks for a building permit, a design by a Colorado structural engineer, and a licensed contractor. If an opening is being enlarged or added, we confirm the permit requirement with the City before pricing. Homes outside city limits go through Larimer County instead, and we confirm which applies to your address before pricing.',
         ],
       },
       {
         heading: 'Wind, hail, and the wall behind the siding',
         body: [
-          'The City of Loveland lists a design wind speed of 130 mph (3-second gust, Exposure C). Siding and trim are fastened to the spacing and fastener type the manufacturer requires, because a panel that is nailed short is the one that lifts in a west wind. Fiber cement and engineered wood siding stand up to hail better than vinyl, which is why many Loveland owners replacing hail-damaged vinyl move to one of them.',
+          'The City of Loveland lists a design wind speed of 130 mph (3-second gust, Exposure C). Siding and trim are fastened to the spacing and fastener type the manufacturer requires, because a panel that is nailed short is the one that lifts in a west wind. Fiber cement and engineered wood siding stand up to hail better than vinyl.',
           'What is under the siding decides whether the wall stays dry. With the old siding off we can see the sheathing and weather barrier, replace soft or water-stained sheathing, and lap new housewrap so water drains down and out. Many homes around Lake Loveland and in the older neighborhoods near downtown were built from the 1950s through the 1970s, and those walls often need more of this work than a newer house on the east side.',
         ],
       },
@@ -255,7 +255,7 @@ export const LOCAL_SERVICES = [
     ],
     faqs: [
       { q: 'Do I need a permit to replace siding in Loveland?', a: 'Not inside city limits. The City of Loveland building FAQ says a permit is not required to install new exterior siding on a house, and that installation should follow the manufacturer\'s requirements with corrosion-resistant flashing. Homes in unincorporated Larimer County follow county rules.' },
-      { q: 'Do I need a permit to replace windows in Loveland?', a: 'Not if the rough openings stay the same size. The City FAQ says no permit is required for window replacement when the openings are not changed, and lists a minimum U-value of 0.30. Enlarging an opening or adding an egress window needs a permit.' },
+      { q: 'Do I need a permit to replace windows in Loveland?', a: 'Not if the rough openings stay the same size. The City FAQ says no permit is required for window replacement when the openings are not changed, and lists a U-value of 0.30 for replacement windows. A new basement egress window needs a building permit.' },
       { q: 'Should I replace siding and windows at the same time?', a: 'If both are near the end of their life, doing them together lets each window be flashed into the new weather barrier, and it keeps one crew responsible for the whole wall. If only one needs replacing, we tell you that instead.' },
     ],
   },
