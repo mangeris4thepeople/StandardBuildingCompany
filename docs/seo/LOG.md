@@ -2,6 +2,31 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-30 (sprint day 27 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-30 in Chrome, data to about Dec 28):
+- 28 days: 9 clicks, 17.8K impressions, CTR 0.1%, average position 25.1 (938 queries).
+- 7 days: 1 click, 5.24K impressions, average position 21.5.
+- Tier B, 7 day (28 day) average position: curbless shower remodel loveland 4.0 (4.1), timnath basement remodeling 6.5 (6.6), basement finishing loveland 11.1 (11.0), home remodeling loveland co 14.0 (11.9), whole house remodel loveland no row.
+- Tier B+ on page one (7 day average 10 or better): 53 of 305.
+- Live sitemap crawl before tonight (78 URLs): all 200, titles and descriptions within limits, canonical, one h1, valid JSON-LD, no broken internal links, no dashes.
+
+Changes
+1. New page /exteriors/loveland-co/ (Siding Contractor in Loveland, CO, about 1,430 words rendered): Loveland permit rules for siding and window replacement, the City design wind speed, the wall behind the siding, siding and windows as one job, 3 FAQs (FAQPage schema). Evidence: a Loveland siding cluster with impressions and no matching town page: "siding replacement loveland" 32 impressions at 19.0, "siding loveland" 18 at 19.2, "siding company loveland" 16 at 18.9, "loveland siding" 15 at 17.0, "siding contractor loveland co" 10 at 21.7, "siding repair loveland" 10 at 31.5, "window replacement loveland" 13 at 30.1 (28 days). It is linked automatically from /services/exteriors/ and /service-areas/loveland-co/. Sitemap 78 to 79 URLs.
+2. /services/exteriors/ title from "Siding, Windows & Doors in Loveland, CO" to "Siding and Window Contractor in Northern Colorado", so the town page owns the Loveland searches (same pattern as the deck pages on Dec 29).
+3. /bathroom-remodeling/timnath-co/ title "Bathroom Remodelers in Timnath, CO | Standard Building" (was Bathroom Remodeling). Evidence: "bathroom remodelers timnath" 104 impressions at 24.0, "bathroom remodel timnath" 39 at 17.0.
+
+Sources for new factual statements
+- No permit to install new exterior siding (follow the manufacturer's installation requirements, corrosion-resistant flashing); no permit for window replacement when rough openings are not changed; minimum U-value 0.30; safety glazing; egress window needs a permit, a Colorado structural engineer's design and a licensed contractor: City of Loveland building FAQ, https://lovgov.org/home/showpublisheddocument/60319/638627760307230000
+- Design wind speed 130 mph, 3-second gust, Exposure C: https://lovgov.org/services/development-services/building-division/loveland-building-code
+- Older Loveland housing stock (1950s to 1970s near Lake Loveland and downtown), hail performance of fiber cement and engineered wood, and the one-wall-one-contractor approach restate copy the site already publishes (kitchen Loveland page and /services/exteriors/).
+- No page claims a past project.
+
+Next 3 candidates
+1. Watch the new siding page and the exteriors retitle; request indexing after merge.
+2. Greeley plans searches ("residential mechanical plans greeley" 49 at 18.6, "structural plans greeley" 11 at 23.4).
+3. "general contractor milliken co" 73 impressions at 33.9 with no Milliken page.
+
 ## 2026-12-29 (afternoon sprint run, day 26 of 45)
 
 Context: the nightly run and Doug's daytime Steamboat session already ran today. This run had no access to Doug's computer, so no Search Console, Bing Webmaster Tools or live search checks; numbers are the nightly entry below.

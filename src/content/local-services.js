@@ -151,7 +151,7 @@ export const LOCAL_SERVICES = [
   {
     service: 'bathroom-remodeling',
     area: 'timnath-co',
-    title: 'Bathroom Remodeling in Timnath, CO | Standard Building',
+    title: 'Bathroom Remodelers in Timnath, CO | Standard Building',
     description:
       'Bathroom remodeling in Timnath, CO: curbless and walk-in showers, tub-to-shower conversions, basement baths, and primary bath upgrades in newer homes.',
     h1: 'Bathroom Remodeling in Timnath, CO',
@@ -220,6 +220,43 @@ export const LOCAL_SERVICES = [
       { q: 'Do I need a permit to build a deck in Loveland?', a: 'Usually, yes. The City of Loveland building FAQ says a deck needs a permit unless it is a small freestanding deck under 200 square feet, less than 30 inches above grade, not attached to the house, and not serving the main entry. We prepare the drawings and plot plan and submit them to the City.' },
       { q: 'How deep do deck footings go in Loveland?', a: 'The City of Loveland lists a frost depth of 30 inches, so footings are set at least that deep, and deeper where the soil or the deck design calls for it.' },
       { q: 'Can I put a hot tub on my Loveland deck?', a: 'Yes, with an engineered deck. The City FAQ states that a deck carrying a hot tub must be engineered, so we design the framing and footings for that load from the start.' },
+    ],
+  },
+  {
+    service: 'exteriors',
+    area: 'loveland-co',
+    title: 'Siding Contractor in Loveland, CO | Standard Building Company',
+    description:
+      'Siding contractor in Loveland, CO: siding replacement and repair, window replacement, and exterior doors, flashed into one weather barrier by one crew.',
+    h1: 'Siding Contractor in Loveland, CO',
+    lede: 'Siding replacement and repair, window replacement, and exterior doors in Loveland, with the weather barrier, flashing, and trim handled as one job by one general contractor.',
+    sections: [
+      {
+        heading: 'Permits for siding and windows in Loveland',
+        body: [
+          'The City of Loveland building FAQ answers the two questions most homeowners ask first. A building permit is not required to install new exterior siding on a house; the City says to follow the manufacturer\'s installation requirements and to use corrosion-resistant flashing. A permit is not required to replace windows either, provided the rough openings are not changed.',
+          'Replacement windows still have to meet code. The same FAQ lists a minimum U-value of 0.30 for new windows and requires safety glazing where the code calls for it. Changing the wall is a different job: enlarging an opening, adding a window, or cutting a basement egress window means permit drawings. For an egress window the City asks for a building permit, a design by a Colorado structural engineer, and a licensed contractor. Homes outside city limits go through Larimer County instead, and we confirm which applies to your address before pricing.',
+        ],
+      },
+      {
+        heading: 'Wind, hail, and the wall behind the siding',
+        body: [
+          'The City of Loveland lists a design wind speed of 130 mph (3-second gust, Exposure C). Siding and trim are fastened to the spacing and fastener type the manufacturer requires, because a panel that is nailed short is the one that lifts in a west wind. Fiber cement and engineered wood siding stand up to hail better than vinyl, which is why many Loveland owners replacing hail-damaged vinyl move to one of them.',
+          'What is under the siding decides whether the wall stays dry. With the old siding off we can see the sheathing and weather barrier, replace soft or water-stained sheathing, and lap new housewrap so water drains down and out. Many homes around Lake Loveland and in the older neighborhoods near downtown were built from the 1950s through the 1970s, and those walls often need more of this work than a newer house on the east side.',
+        ],
+      },
+      {
+        heading: 'Siding and windows as one job',
+        body: [
+          'Most leaks start where one material meets the next: the window, the trim around it, and the siding. When siding and windows are replaced together, each window is flashed and tied into the new weather barrier, and the trim is sized to the new wall instead of patched around an old one. One crew lead is responsible for the whole wall, so there is one schedule and no gap between trades.',
+          'If your neighborhood has an HOA with design review, we supply the color, material, and trim details it asks for before ordering. You get a written scope and price before any siding comes off, and we walk the finished wall with you at the end.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need a permit to replace siding in Loveland?', a: 'Not inside city limits. The City of Loveland building FAQ says a permit is not required to install new exterior siding on a house, and that installation should follow the manufacturer\'s requirements with corrosion-resistant flashing. Homes in unincorporated Larimer County follow county rules.' },
+      { q: 'Do I need a permit to replace windows in Loveland?', a: 'Not if the rough openings stay the same size. The City FAQ says no permit is required for window replacement when the openings are not changed, and lists a minimum U-value of 0.30. Enlarging an opening or adding an egress window needs a permit.' },
+      { q: 'Should I replace siding and windows at the same time?', a: 'If both are near the end of their life, doing them together lets each window be flashed into the new weather barrier, and it keeps one crew responsible for the whole wall. If only one needs replacing, we tell you that instead.' },
     ],
   },
   {

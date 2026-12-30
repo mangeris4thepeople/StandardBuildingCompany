@@ -471,7 +471,7 @@ export const RESIDENTIAL = [
     name: 'Siding, Windows, and Doors',
     short: 'Siding, Windows & Doors',
     card: 'Siding, window replacement, exterior doors, and trim.',
-    title: 'Siding, Windows & Doors in Loveland, CO | Standard Building Company',
+    title: 'Siding and Window Contractor in Northern Colorado | Standard Building Company',
     description:
       'Siding, window replacement, exterior doors, and exterior trim in Loveland, Fort Collins, and Northern Colorado from one general contractor.',
     h1: 'Siding, Window, and Door Replacement',
