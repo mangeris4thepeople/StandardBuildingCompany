@@ -152,7 +152,7 @@ export const CITIES = [
     focus: {
       residential: ['garages-adus', 'concrete', 'kitchen-remodeling', 'exteriors'],
     },
-    nearby: ['windsor-co', 'johnstown-co', 'loveland-co', 'timnath-co'],
+    nearby: ['windsor-co', 'johnstown-co', 'milliken-co', 'loveland-co'],
   },
   {
     slug: 'longmont-co',
@@ -300,7 +300,46 @@ export const CITIES = [
     focus: {
       residential: ['basement-finishing', 'decks-outdoor-living', 'handyman-punch-list', 'flooring'],
     },
-    nearby: ['loveland-co', 'windsor-co', 'greeley-co', 'berthoud-co'],
+    nearby: ['milliken-co', 'loveland-co', 'windsor-co', 'greeley-co'],
+  },
+  {
+    slug: 'milliken-co',
+    name: 'Milliken',
+    county: 'Weld County',
+    title: 'General Contractor in Milliken, CO | Standard Building',
+    description:
+      'General contractor in Milliken, CO: basement finishing, home additions, decks and patio covers, remodels, and new-home punch lists in Weld County.',
+    lede: 'Basement finishes, additions, decks, and remodels in Milliken, the Weld County town next to Johnstown, southeast of Loveland.',
+    local: [
+      'Milliken is a statutory town in Weld County with 8,386 residents at the 2020 Census. It began as Hillsboro, a trading post from the 1860s, and on October 1, 1910 it annexed Hillsboro and was recognized by the State as the Town of Milliken, named for Judge John David Milliken of the Northwestern Land and Iron Company.',
+      'The town grew up around the railroad and farming. The Town lists sugar beets, potatoes, corn, and wheat among its crops, and Weld County history notes that the sugar beet industry kept Milliken a hub of sugar commerce on the old rail line.',
+      'The work we take in Milliken is basement finishes, room additions, decks and patio covers, kitchen and bath remodels, and punch lists for owners of new homes. Johnstown sits right next door and issues its own permits, so we confirm which town a property is in before anything is drawn.',
+      'Milliken is a short drive from our Loveland office, so we can walk the project, draw it, permit it, and build it with one project lead from start to finish.',
+    ],
+    projects: [
+      { title: 'Basement finishes', body: 'Bedrooms, bathrooms, family rooms, and egress windows in the unfinished basements of newer Milliken homes.' },
+      { title: 'Additions and remodels', body: 'Room additions, primary suites, and kitchen and bath remodels, with plans drawn for the Town\'s plan review.' },
+      { title: 'Decks and patio covers', body: 'Decks, patio covers, and enclosed patios, with HOA drawings where a neighborhood requires them.' },
+      { title: 'New-home punch lists', body: 'Builder punch list and warranty items, flooring upgrades, and finish work for new homeowners.' },
+    ],
+    conditions: [
+      'Milliken is out on the plains east of the foothills, so wind and hail are design factors for decks, patio covers, siding, and windows.',
+      'Most newer neighborhoods have HOA design review for decks, fences, and exterior changes, which runs alongside the Town permit.',
+      'Additions and detached garages go through Town plan review, which lists a turnaround of 10 to 14 business days after a full submittal, so the drawings are finished before the schedule is set.',
+    ],
+    permits:
+      'The Town of Milliken issues building permits inside town limits. Its building codes page lists the 2018 International Residential Code, the 2018 International Building Code, the 2018 International Existing Building Code, the 2020 National Electrical Code, and the 2012 International Energy Conservation Code, adopted by Ordinance 775. The Town contracts out its building inspection services, and the contracted company acts as the Town\'s Building Official for plan review and inspections. Reroofs, siding, and window replacement are counter permits; remodels, additions, basement finishes, decks, patio covers, and detached garages go through residential plan review. Every contractor must register with the Town and hold a Town of Milliken contractor license to pull a building permit.',
+    faqs: [
+      { q: 'Do I need a permit to finish a basement or build a deck in Milliken?', a: 'Yes. The Town of Milliken lists basement finishes, decks, patio covers, enclosed patios, remodels, additions, and detached garages under residential plan review, which it lists at 10 to 14 business days from a full submittal. Sheds of 200 square feet or less only need land use approval.' },
+      { q: 'Which building codes apply in Milliken?', a: 'The Town\'s building codes page lists the 2018 International Residential Code and International Building Code, the 2020 National Electrical Code, and the 2012 International Energy Conservation Code, adopted by Ordinance 775. We design to the editions and amendments in force when the permit is filed.' },
+      { q: 'Does a contractor need a Milliken license?', a: 'Yes. The Town requires every contractor to register under Milliken Municipal Code Section 6-4-10, and a Town of Milliken contractor license is required to pull a building permit. Electrical and plumbing work must be done by a Colorado-licensed electrician or plumber, unless a homeowner does it on their own home with a notarized homeowner affidavit.' },
+      { q: 'What do I need for a remodel or addition permit in Milliken?', a: 'For residential plan review the Town asks for the online application, the recorded deed, two plot plans to scale showing setbacks and distances to existing structures, and two sets of building plans to scale. We prepare the drawings and the submittal.' },
+      { q: 'Is Milliken the same permit office as Johnstown?', a: 'No. The Town of Milliken and the Town of Johnstown each issue their own building permits, so the address decides which town reviews the work.' },
+    ],
+    focus: {
+      residential: ['basement-finishing', 'home-additions', 'decks-outdoor-living', 'handyman-punch-list'],
+    },
+    nearby: ['johnstown-co', 'greeley-co', 'loveland-co', 'windsor-co'],
   },
   {
     slug: 'timnath-co',

@@ -53,7 +53,7 @@ export const GROUPS = {
 };
 
 // Towns we serve that do not have their own page yet.
-export const OTHER_AREAS = ['Milliken', 'Evans', 'Severance', 'Laporte', 'Masonville', 'Mead'];
+export const OTHER_AREAS = ['Evans', 'Severance', 'Laporte', 'Masonville', 'Mead'];
 
 export const PROCESS = {
   residential: [

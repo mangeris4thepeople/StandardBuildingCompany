@@ -2,6 +2,36 @@
 
 Newest entry first. One entry per working session.
 
+## 2026-12-31 (sprint day 28 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-31 in Chrome):
+- 28 days: 10 clicks, 17.9K impressions, average position 24.7 (948 queries).
+- 7 days: 1 click, 5.24K impressions, average position 20.8.
+- Tier B, 7 day (28 day) average position, then live Bing rank: curbless shower remodel loveland 3.7 (4.1), Bing 2; timnath basement remodeling 6.2 (6.6), Bing 5; basement finishing loveland 10.5 (11.0), Bing 8; home remodeling loveland co 17.8 (13.0), Bing 10; whole house remodel loveland no row, Bing 6.
+- Tier B+ on page one (7 day average 10 or better): 53 of 320. Brand: Google 1, Bing 1.
+- Bing's AI answer for "standard building company" still describes the company as a commercial general contractor, from an old home page title; the residential home page was resubmitted by IndexNow on deploy.
+- Live sitemap crawl before tonight (79 URLs): all 200, titles and descriptions within limits, canonical, one h1, valid JSON-LD, no broken internal links, no dashes.
+
+Changes
+1. New page /service-areas/milliken-co/ (General Contractor in Milliken, CO): Town history, the Town's adopted codes, contracted building official, counter permits versus residential plan review (10 to 14 business days), contractor registration and license, residential submittal items, 5 FAQs (FAQPage schema). Evidence: "general contractor milliken co" 73 impressions at 33.9 over 28 days with no Milliken page (Milliken was only named on the Johnstown page and in the "also serving" list).
+2. Milliken removed from the "also serving" list (it now has a page); the Johnstown and Greeley pages list it under nearby towns.
+
+Sources for new factual statements
+- Statutory town in Weld County, 8,386 residents at the 2020 Census, Hillsboro trading post from the 1860s: https://en.wikipedia.org/wiki/Milliken,_Colorado
+- October 1, 1910 annexation of Hillsboro and recognition as the Town of Milliken, named for Judge John David Milliken of the Northwestern Land and Iron Company, sugar beets, potatoes, corn and wheat: https://millikenco.gov/our_community/history_of_milliken.php
+- Sugar beet industry kept Milliken a hub of sugar commerce on the former rail line: https://history.weld.gov/County-150/Weld-County-Towns/Incorporated-Towns-of-Weld-County
+- 2018 IRC, IBC and IEBC, 2020 NEC, 2012 IECC, Ordinance 775: https://millikenco.gov/town_services/building/building_codes.php
+- Counter permits (re-roof, siding, window replacement), residential plan review list and 10 to 14 business days, contractor license needed to pull a permit, sheds 200 square feet or less need only land use approval, submittal items, homeowner affidavit for electrical and plumbing: https://millikenco.gov/town_services/building/building_process.php
+- All contractors register under Milliken Municipal Code Section 6-4-10: https://www.millikenco.gov/town_services/building_process/milliken_contractor_license.php
+- Contracted building inspection company acts as the Town's Building Official: https://www.millikenco.gov/town_services/building_inspection_services/
+- Wind and hail on the plains, HOA design review, and Johnstown issuing its own permits restate copy the site already publishes (Johnstown page).
+- No page claims a past project or a Milliken contractor license held by the company.
+
+Next 3 candidates
+1. Request indexing for the Milliken page; watch "general contractor milliken co".
+2. "building contractor windsor" 191 impressions at 17.4 (7 day 11.0) and "home addition contractor" 103 at 8.5.
+3. Greeley plans searches ("residential mechanical plans greeley").
+
 ## 2026-12-30 (sprint day 27 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-30 in Chrome, data to about Dec 28):
