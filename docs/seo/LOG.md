@@ -17,13 +17,13 @@ Changes
 2. Milliken removed from the "also serving" list (it now has a page); the Johnstown and Greeley pages list it under nearby towns.
 
 Sources for new factual statements
-- Statutory town in Weld County, 8,386 residents at the 2020 Census, Hillsboro trading post from the 1860s: https://en.wikipedia.org/wiki/Milliken,_Colorado
-- October 1, 1910 annexation of Hillsboro and recognition as the Town of Milliken, named for Judge John David Milliken of the Northwestern Land and Iron Company, sugar beets, potatoes, corn and wheat: https://millikenco.gov/our_community/history_of_milliken.php
+- Statutory town in Weld County, 8,386 residents at the 2020 Census: https://en.wikipedia.org/wiki/Milliken,_Colorado
+- Trading post in the 1860s, recognized as the Hillsboro community in 1905, October 1, 1910 annexation of Hillsboro and recognition as the Town of Milliken, named for Judge John David Milliken of the Northwestern Land and Iron Company, sugar beets, potatoes, corn and wheat: https://www.millikenco.gov/231/History-of-Milliken
 - Sugar beet industry kept Milliken a hub of sugar commerce on the former rail line: https://history.weld.gov/County-150/Weld-County-Towns/Incorporated-Towns-of-Weld-County
-- 2018 IRC, IBC and IEBC, 2020 NEC, 2012 IECC, Ordinance 775: https://millikenco.gov/town_services/building/building_codes.php
-- Counter permits (re-roof, siding, window replacement), residential plan review list and 10 to 14 business days, contractor license needed to pull a permit, sheds 200 square feet or less need only land use approval, submittal items, homeowner affidavit for electrical and plumbing: https://millikenco.gov/town_services/building/building_process.php
-- All contractors register under Milliken Municipal Code Section 6-4-10: https://www.millikenco.gov/town_services/building_process/milliken_contractor_license.php
-- Contracted building inspection company acts as the Town's Building Official: https://www.millikenco.gov/town_services/building_inspection_services/
+- 2024 IRC, IBC, IEBC and IECC, 2023 NEC, Ordinance 834; contracted company acts as the Town's Building Official: https://www.millikenco.gov/163/Inspections-Building-Codes
+- Counter permits (re-roof, siding, window replacement), residential plan review list and 10 to 14 business days, no permit until the contractor holds the required license, sheds of 120 square feet or less need no building permit, CommunityCore submittal items, homeowner affidavit or Colorado licensed electrician and plumber: https://www.millikenco.gov/161/Building-Application-Process-Submittal-R
+- All contractors register under Milliken Municipal Code Section 6-4-10: https://www.millikenco.gov/162/Contractor-Licenses
+- Fable review found the Town had moved its website and updated its codes (2018 to 2024); the page was corrected to the live pages before merge.
 - Wind and hail on the plains, HOA design review, and Johnstown issuing its own permits restate copy the site already publishes (Johnstown page).
 - No page claims a past project or a Milliken contractor license held by the company.
 
