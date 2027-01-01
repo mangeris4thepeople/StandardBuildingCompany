@@ -122,6 +122,7 @@ export const CITIES = [
     slug: 'greeley-co',
     name: 'Greeley',
     county: 'Weld County',
+    title: 'General Contractor in Greeley and Weld County, CO | SBC',
     description:
       'Home remodeling contractor in Greeley and Weld County, CO: kitchens and baths, basements, concrete, siding, garages, and shops on acreage.',
     lede: 'Home remodeling, concrete, garages, and shops in Greeley and Weld County, east of Loveland on US 34.',
@@ -132,7 +133,7 @@ export const CITIES = [
     ],
     projects: [
       { title: 'Shops and garages on acreage', body: 'Detached garages, workshops, and pole barns on rural Weld County parcels, including slabs and electrical.' },
-      { title: 'Older-home remodels', body: 'Kitchens, baths, and systems updates in the established neighborhoods near downtown and the university.' },
+      { title: 'Kitchen and bath remodels', body: 'Kitchens, baths, and systems updates in the established neighborhoods near downtown and the university, and in homes across Weld County.' },
       { title: 'Basements on the west side', body: 'Basement finishes in the newer neighborhoods on Greeley\'s west side.' },
       { title: 'Concrete and siding', body: 'Driveways, patios, and wind- and hail-ready siding, in town and on acreage.' },
     ],
@@ -142,11 +143,13 @@ export const CITIES = [
       'Expansive soils and freeze-thaw cycles make base preparation and drainage important on driveways, patios, and slabs.',
     ],
     permits:
-      'Projects inside city limits are permitted through the City of Greeley. Evans, Garden City, and unincorporated Weld County each have their own requirements. Weld County covers a large rural area where agricultural and accessory building rules often apply.',
+      'Projects inside city limits are permitted through the City of Greeley, which lists the 2021 International Residential Code and the 2023 National Electrical Code among its adopted codes and takes applications and plans through its eTRAKiT system. The City\'s building permit page says a contractor license is required for permits in Greeley starting January 1, 2027. Evans, Garden City, and unincorporated Weld County each have their own requirements. Weld County enforces the 2024 International Codes, including the International Residential Code, in unincorporated areas, effective June 15, 2026, and covers a large rural area where agricultural and accessory building rules often apply.',
     faqs: [
       { q: 'Do you build shops and garages in Weld County?', a: 'Yes. Detached garages, shops, and pole barns are a regular part of our work, including the slab, structure, and electrical. We check county setbacks and accessory building rules first.' },
       { q: 'Do you finish basements in Greeley?', a: 'Yes. We handle the design, permit, framing, systems, and finishes, including bedrooms, bathrooms, and egress.' },
       { q: 'Do you work in Evans and Garden City too?', a: 'Yes. We work across the Greeley area, including Evans, Garden City, Milliken, and unincorporated Weld County.' },
+      { q: 'Do I need a permit to remodel a kitchen or bathroom in Greeley?', a: 'Often, yes. The City of Greeley lists home remodels, and electrical, gas, or plumbing installations or modifications, among the work that may require a permit, and says painting does not. The City gives a typical plan review time of 10 working days for a residential addition or remodel, and asks you to contact Building Inspection before starting work if you are not sure. We confirm the permit scope before we price the work.' },
+      { q: 'What permits does a kitchen or bath remodel need in unincorporated Weld County?', a: 'Weld County issues them, under the 2024 International Residential Code in effect since June 15, 2026. The County\'s permit handout lists painting, tiling, carpeting, cabinets, counter tops, and similar finish work as exempt from a building permit, but says separate plumbing, electrical, and mechanical permits may still be required.' },
       { q: 'Who issues permits for a property outside Greeley city limits?', a: 'Unincorporated properties are permitted through Weld County. We confirm the jurisdiction for your address before we price the work.' },
     ],
     focus: {

@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per working session.
 
+## 2027-01-01 (sprint day 29 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):
+- 28 days: 10 clicks, 18K impressions, average position 24.4 (957 queries).
+- 7 days: 1 click, 5.13K impressions, average position 20.6.
+- Tier B, 7 day average position: curbless shower remodel loveland 4.0; timnath basement remodeling 6.2; basement finishing loveland 10.4; home remodeling loveland co and whole house remodel loveland no 7 day rows.
+- Tier B+ on page one (7 day average 10 or better): 49 of 325. 7 new Tier B+ searches added (kitchen renovation in weld county, kitchen remodel companies in weld county, winter park contractors, siding replacement estes park, home builders in loveland co, greeley general contractor, driveway contractors berthoud). Commercial searches are not added (residential only).
+- Search Console page split, 28 days, queries containing "weld county": /service-areas/greeley-co/ 453 impressions at 10.1; the kitchen and bath service pages 9 and 8 impressions at 84 and 70. Weld County kitchen and bath searches (kitchen remodelers in weld county 23 at 20.0, custom kitchen remodel in weld county 14 at 12.4, kitchen remodeling in weld county 14 at 20.5, custom bathroom remodel in weld county 14 at 22.6, bathroom remodel companies in weld county 16 at 18.6, and about 10 more) land on the Greeley page, which said nothing specific about permits for that work.
+
+Changes
+1. /service-areas/greeley-co/: title "General Contractor in Greeley and Weld County, CO | SBC" (was "General Contractor in Greeley, CO | Standard Building Co."); the permits paragraph now names the City of Greeley's adopted codes (2021 IRC, 2023 NEC), eTRAKiT submittal, the contractor license required for permits from January 1, 2027, and unincorporated Weld County's 2024 International Codes effective June 15, 2026; the project card "Older-home remodels" is now "Kitchen and bath remodels" and covers homes across Weld County; two new FAQs (also in FAQPage JSON-LD): "Do I need a permit to remodel a kitchen or bathroom in Greeley?" and "What permits does a kitchen or bath remodel need in unincorporated Weld County?".
+
+Sources for new factual statements (read 2027-01-01)
+- Greeley adopted codes (2021 IRC and IBC, 2023 NEC), permits may be required for home additions and remodels and for electrical, gas, or plumbing installation or modifications, painting needs no permit, eTRAKiT submittal, typical review 10 working days for a residential addition or remodel, contact Building Inspection if unsure, banner "Contractor License Required for Permits in Greeley Starting January 1, 2027": https://greeleyco.gov/Business/Construction-and-Growth/Building-Permits-and-Inspections
+- Weld County adopted the 2024 IBC, IRC, IMC, IPC and IECC for unincorporated Weld County, effective June 15, 2026: https://www.weld.gov/Newsroom/2026-News/Weld-County-updates-building-code
+- Weld County permit handout: painting, papering, tiling, carpeting, cabinets, counter tops and similar finish work exempt from a building permit; separate plumbing, electrical and mechanical permits may be required: https://www.weld.gov/files/sharedassets/public/v/8/departments/building/documents/bldg-permit-needed-handout.pdf
+
+Next 3 candidates
+1. Request indexing for the Greeley page; watch the Weld County kitchen and bath searches.
+2. "building contractor windsor" 190 impressions at 17.5 and "general contractors windsor" 110 at 19.9 on the Windsor page.
+3. "home addition contractor" 108 at 8.7: the home additions service page.
+
 ## 2026-12-31 (sprint day 28 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-31 in Chrome):
