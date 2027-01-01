@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { SITE, GROUPS, PROCESS, SOCIAL, THUMBTACK } from '../content/site.js';
+import { SITE, GROUPS, PROCESS, SOCIAL } from '../content/site.js';
 import { SERVICES, CORE_SERVICES, AREAS, AREA_REGIONS } from '../content/pages.js';
 import { track } from '../track.js';
 
@@ -410,21 +410,6 @@ export function Contact({
             <a href={`mailto:${SITE.email}`} className="contact__email">{SITE.email}</a>
             <p className="contact__location">{SITE.addressDisplay}</p>
             <p className="contact__location">Serving Northern Colorado and the mountain towns</p>
-            <a
-              href={THUMBTACK.url}
-              className="contact__thumbtack"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => track('thumbtack_click', { link_url: THUMBTACK.url, placement: 'contact' })}
-            >
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
-                {SOCIAL_ICONS.thumbtack}
-              </svg>
-              <span>
-                <strong>Prefer Thumbtack?</strong>
-                <em>Request a quote from Standard Building Company there</em>
-              </span>
-            </a>
           </div>
           <div className="contact__form-wrap">
             {status === 'sent' ? (

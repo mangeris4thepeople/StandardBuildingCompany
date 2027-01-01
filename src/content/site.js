@@ -39,10 +39,6 @@ export const SOCIAL = [
   { name: 'Thumbtack', key: 'thumbtack', url: 'https://www.thumbtack.com/co/loveland/general-contractors/standard-building-company/service/597255911557922828' },
 ];
 
-// Thumbtack pro profile. Linked from the contact section on every page so homeowners
-// can request a quote there, and listed in sameAs so search engines tie the two together.
-export const THUMBTACK = SOCIAL.find((s) => s.key === 'thumbtack');
-
 export const GROUPS = {
   residential: {
     slug: 'services',
