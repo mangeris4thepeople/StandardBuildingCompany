@@ -195,6 +195,8 @@ export const CITIES = [
   {
     slug: 'windsor-co',
     name: 'Windsor',
+    // Matches the title; searchers here type "building contractor windsor" and "general contractor windsor".
+    h1: 'Building and General Contractor in Windsor, CO',
     county: 'Weld and Larimer counties',
     title: 'Building and General Contractor in Windsor, CO | SBC',
     description:
@@ -233,6 +235,8 @@ export const CITIES = [
   {
     slug: 'berthoud-co',
     name: 'Berthoud',
+    // Matches the title; searchers here type "building contractor berthoud" and "general contractor berthoud".
+    h1: 'Building and General Contractor in Berthoud, CO',
     county: 'Larimer and Weld counties',
     title: 'Building and General Contractor in Berthoud, CO | SBC',
     description:
@@ -271,6 +275,8 @@ export const CITIES = [
   {
     slug: 'johnstown-co',
     name: 'Johnstown',
+    // Matches the title; searchers here type "building contractor johnstown" and "general contractor johnstown".
+    h1: 'Building and General Contractor in Johnstown, CO',
     county: 'Weld and Larimer counties',
     title: 'Building and General Contractor in Johnstown, CO | SBC',
     description:

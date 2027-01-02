@@ -2,6 +2,29 @@
 
 Newest entry first. One entry per working session.
 
+## 2027-01-02 (sprint day 30 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-02 in Chrome):
+- 28 days: 11 clicks, 18.3K impressions, average position 24 (978 queries).
+- 7 days: 2 clicks, 5.25K impressions, average position 19.9.
+- Tier B, 7 day average position: curbless shower remodel loveland 3.5; timnath basement remodeling 6.1; basement finishing loveland 10.8; home remodeling loveland co 18.4; whole house remodel loveland no 7 day row. Tier C general contractor loveland co 50.3. Brand standard building company 2.0.
+- Tier B+ on page one (7 day average 10 or better): 60 of 344. 12 new Tier B+ searches added (siding contractor loveland, construction companies, general contractors for home remodeling, general contractors in greeley, home additions longmont, concrete contractor berthoud co, wellington fence builder, window company near me, estes park deck ceiling systems, colorado building and construction, standard home, standard drywall). Commercial and roofing searches are not added (residential only).
+- Page split, 28 days: queries containing "windsor" land on /service-areas/windsor-co/ (1,148 impressions at 24.1): building contractor windsor 190 at 17.5, general contractors windsor 114 at 19.6, general contractor windsor co 112 at 25.1, building contractors windsor 78 at 13.8. Queries containing "basement": /basement-finishing/loveland-co/ 673 at 14.1, /services/basement-finishing/ 373 at 23.3. Also building contractor johnstown 98 at 19.9, building contractor berthoud 71 at 14.8.
+- Live sitemap crawl (80 URLs): all 200, titles and descriptions within limits, one canonical and one h1 each, valid JSON-LD, no thin pages, no broken internal links, no dashes.
+
+Changes
+1. /service-areas/windsor-co/, /service-areas/johnstown-co/, /service-areas/berthoud-co/: h1 now "Building and General Contractor in <Town>, CO" (was "General Contractor and Home Remodeling in <Town>, CO"), matching each page's title and the building contractor searches above. No new factual statement.
+2. /basement-finishing/loveland-co/: new FAQ "What does the City of Loveland need for a basement finish permit?" (visible and in FAQPage JSON-LD): a permit application and a scaled floor plan showing room dimensions and uses, outlets, smoke and carbon monoxide detectors, emergency escape windows and wells, changes to posts, beams or joists, and insulation values; the City processes submittals electronically.
+
+Sources for new factual statements (read 2027-01-02)
+- Basement finish is listed among residential projects that require a building permit; forms are emailed to the City: https://lovgov.org/services/development-services/building-division/permitting
+- City of Loveland basement finish guide: 1 floor plan, room dimensions and labeled uses, outlets, smoke and CO detectors, emergency escape and rescue windows and wells, post, beam or joist changes, insulation values; "The City of Loveland processes all permit submittals electronically": https://lovgov.org/home/showpublisheddocument/47178/636840221688630000
+
+Next 3 candidates
+1. Request indexing for the three town pages and the Loveland basement page; watch building contractor windsor and basement finishing loveland.
+2. "home addition contractor" 113 at 9.0 and "home renovation contractor near me" 75 at 10.3.
+3. Berthoud basement searches split between /service-areas/berthoud-co/ (306 at 9.6) and /basement-finishing/berthoud-co/ (31 at 3.8): stronger link from the town page to the basement page.
+
 ## 2027-01-01 (sprint day 29 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):

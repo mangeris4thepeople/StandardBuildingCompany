@@ -29,6 +29,7 @@ export const BASEMENT_LOCAL = [
     faqs: [
       { q: 'My older Loveland basement has a low ceiling. Can it still be finished?', a: 'Often part of it can. Finished rooms generally need 7 feet of ceiling height, with allowances under beams and ducts. We measure at the walkthrough and show you which areas qualify as rooms and which are better left as storage or mechanical space.' },
       { q: 'Who issues a basement finish permit in Loveland?', a: 'The City of Loveland building department inside city limits, and Larimer County for homes in the unincorporated areas around the city. We confirm which applies to your address and prepare the submittal.' },
+      { q: 'What does the City of Loveland need for a basement finish permit?', a: 'A building permit application and a floor plan drawn to scale. The City\'s basement finish guide asks the plan to show each room\'s dimensions and use, the locations of outlets and of smoke and carbon monoxide detectors, the emergency escape windows and window wells, any changes to posts, beams, or joists, and the insulation values. The City processes permit submittals electronically. We draw the plan and submit it for you.' },
       { q: 'Will finishing my basement require an electrical service upgrade?', a: 'Only if the added circuits exceed what the existing panel and service can carry. We check the panel at the walkthrough. If an upgrade is needed, it is coordinated with Loveland Water and Power and priced as its own line.' },
     ],
   },
